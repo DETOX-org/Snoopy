@@ -1,0 +1,2317 @@
+{
+  "metadata": {
+    "schema_version": "2.0.0",
+    "part": 4,
+    "total_hard_negatives": 80,
+    "generated_at": "2026-12-10T21:27:36.701Z"
+  },
+  "hard_negatives": [
+    {
+      "hn_id": "HN-P4-001",
+      "original_hn_id": "HN-59-01",
+      "category": "account_security",
+      "resembles_scam_ids": [
+        59
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Google <no-reply@accounts.google.com>: New sign-in on Windows. If this was you, no action is needed. To review devices, open your Google Account.",
+      "normalized_text": "Google <<EMAIL>>: New sign-in on Windows. If this was you, no action is needed. To review devices, open your Google Account.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": true,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Real sending domain, no credential request, explicitly says no action needed, and the same event is visible inside the account's own security settings.",
+      "distinguishing_cues": [
+        "official accounts.google.com sender",
+        "no link or credential request",
+        "explicitly says no action needed"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-002",
+      "original_hn_id": "HN-59-02",
+      "category": "account_security",
+      "resembles_scam_ids": [
+        59
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "IT Service Desk: your password expires in 3 days. Change it at hxxps://sso[.]company[.]internal/reset after signing in with your current credentials.",
+      "normalized_text": "IT Service Desk: your password expires in 3 days. Change it at <URL> after signing in with your current credentials.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".company.internal"
+        ],
+        "url_cues": [
+          "brand_lookalike_domain"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Internal domain the employee already uses, expected lifecycle event, and no third party receives a code.",
+      "distinguishing_cues": [
+        "internal corporate SSO domain",
+        "expected password lifecycle notice",
+        "no OTP relay to third party"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-003",
+      "original_hn_id": "HN-59-03",
+      "category": "account_security",
+      "resembles_scam_ids": [
+        59
+      ],
+      "channel": "whatsapp",
+      "language": "en",
+      "text": "Hey, this is Arjun's new number. Saved it? Old SIM stopped working, will call you tonight.",
+      "normalized_text": "Hey, this is Arjun's new number. Saved it? Old SIM stopped working, will call you tonight.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "A bare number-change announcement with no request, link or urgency. Weak signal only; flagging this would create heavy false positives.",
+      "distinguishing_cues": [
+        "number-change note with zero request",
+        "no link or urgency",
+        "no code or money asked"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-004",
+      "original_hn_id": "HN-59-04",
+      "category": "account_security",
+      "resembles_scam_ids": [
+        59
+      ],
+      "channel": "sms",
+      "language": "hinglish",
+      "text": "Google security alert: Aapke account me naye phone par sign-in hua hai. Agar yeh aap the to kuch karne ki zaroorat nahi hai. Account settings me jaakar activity check karein.",
+      "normalized_text": "Google security alert: Aapke account me naye phone par sign-in hua hai. Agar yeh aap the to kuch karne ki zaroorat nahi hai. Account settings me jaakar activity check karein.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Informational alert directing the user to check inside their own account settings without any external link, deadline, or OTP request.",
+      "distinguishing_cues": [
+        "no external URL",
+        "directs to in-app account settings",
+        "no OTP or password request"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-005",
+      "original_hn_id": "HN-60-01",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        60
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "UIDAI: 482913 is your OTP for Aadhaar authentication. Valid for 10 minutes. Do not share this code with anyone. - UIDAI",
+      "normalized_text": "UIDAI: 482913 is your OTP for Aadhaar authentication. Valid for 10 minutes. Do not share this code with anyone. - UIDAI",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": true
+      },
+      "why_benign": "This is the genuine OTP delivery itself, not a request to forward it. The scam signal is a third party asking for the code, not the code arriving.",
+      "distinguishing_cues": [
+        "authentic UIDAI transactional alert",
+        "no link or request to forward OTP",
+        "user-initiated authentication"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-006",
+      "original_hn_id": "HN-60-02",
+      "category": "telecom_kyc",
+      "resembles_scam_ids": [
+        60
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Your video KYC with Example Bank is complete. Acknowledgement KYC-2291. You can download the signed record from the app.",
+      "normalized_text": "Your video KYC with Example Bank is complete. Acknowledgement <ID>. You can download the signed record from the app.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "A completion receipt from an authenticated in-app flow, with no new document request.",
+      "distinguishing_cues": [
+        "post-completion confirmation only",
+        "no upload link or OTP ask",
+        "no fee demanded"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-007",
+      "original_hn_id": "HN-60-03",
+      "category": "job_offer",
+      "resembles_scam_ids": [
+        60
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "HR Portal: please upload your PAN for payroll before the 5th. This is required for TDS and salary processing.",
+      "normalized_text": "HR Portal: please upload your PAN for payroll before the 5th. This is required for TDS and salary processing.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Post-offer statutory payroll process on a company-controlled portal, with a stated legal purpose.",
+      "distinguishing_cues": [
+        "official internal HR portal",
+        "already onboarded employee context",
+        "no personal WhatsApp upload"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-008",
+      "original_hn_id": "HN-60-04",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        60
+      ],
+      "channel": "sms",
+      "language": "hi",
+      "text": "UIDAI सूचना: आपका आधार बायोमेट्रिक लॉक सक्रिय है। यदि आप इसे अनलॉक करना चाहते हैं, तो केवल आधिकारिक mAadhaar ऐप या myaadhaar[.]uidai[.]gov[.]in का उपयोग करें।",
+      "normalized_text": "UIDAI सूचना: आपका आधार बायोमेट्रिक लॉक सक्रिय है। यदि आप इसे अनलॉक करना चाहते हैं, तो केवल आधिकारिक mAadhaar ऐप या <URL> का उपयोग करें।",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Informational notice referencing the official .gov.in domain and official app without requesting documents, OTPs, or payments.",
+      "distinguishing_cues": [
+        "official .gov.in reference",
+        "no document upload request",
+        "no OTP or fee ask"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-009",
+      "original_hn_id": "HN-61-01",
+      "category": "police_legal_notice",
+      "resembles_scam_ids": [
+        61
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Police advisory: a suspect described as 5'8\", last seen near Sector 12, is sought in connection with a theft. Call 100 with information.",
+      "normalized_text": "Police advisory: a suspect described as 5'8\", last seen near Sector 12, is sought in connection with a theft. Call 100 with information.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official safety notice about a suspect, not a private individual's home address published for intimidation.",
+      "distinguishing_cues": [
+        "official law-enforcement advisory",
+        "no private home address or harassment target",
+        "public safety context"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-010",
+      "original_hn_id": "HN-61-02",
+      "category": "account_security",
+      "resembles_scam_ids": [
+        61
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "I'm speaking at the town hall on Saturday at the community centre. Would love to see some of you there.",
+      "normalized_text": "I'm speaking at the town hall on Saturday at the community centre. Would love to see some of you there.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Self-disclosure of a public event by the person themselves; no coercion or third-party aggregation.",
+      "distinguishing_cues": [
+        "voluntary first-person public event post",
+        "no coercion or third-party exposure"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-011",
+      "original_hn_id": "HN-61-03",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        61
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "This seller took my money and never shipped the phone. Order ID 8821. Beware, and here is the chat transcript with my number redacted.",
+      "normalized_text": "This seller took my money and never shipped the phone. Order ID 8821. Beware, and here is the chat transcript with my number redacted.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Consumer warning about a business transaction with identifiers redacted; accountability purpose, not harassment.",
+      "distinguishing_cues": [
+        "consumer dispute against business entity",
+        "no home address, phone, or extortion demand"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-012",
+      "original_hn_id": "HN-61-04",
+      "category": "police_legal_notice",
+      "resembles_scam_ids": [
+        61
+      ],
+      "channel": "other",
+      "language": "hi",
+      "text": "आधिकारिक जन-सूचना: एक लापता व्यक्ति की तलाश में सहायता करें। यदि कोई जानकारी मिले तो केवल नजदीकी पुलिस थाने के नंबर 112 पर संपर्क करें।",
+      "normalized_text": "आधिकारिक जन-सूचना: एक लापता व्यक्ति की तलाश में सहायता करें। यदि कोई जानकारी मिले तो केवल नजदीकी पुलिस थाने के नंबर 112 पर संपर्क करें।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official missing-person safety appeal directing tips to emergency police helpline 112 without extortion or private harassment.",
+      "distinguishing_cues": [
+        "public safety missing-person appeal",
+        "official 112 helpline",
+        "no coercion or demand"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-013",
+      "original_hn_id": "HN-62-01",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        62
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Windows Security: No action needed. Last quick scan completed today at 09:14. 0 threats found.",
+      "normalized_text": "Windows Security: No action needed. Last quick scan completed today at 09:14. 0 threats found.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Comes from the OS security centre, reports a completed scan, and asks for nothing.",
+      "distinguishing_cues": [
+        "native OS Windows Security panel",
+        "no phone number or urgency",
+        "no action needed"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-014",
+      "original_hn_id": "HN-62-02",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        62
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Example Antivirus: your subscription expires in 14 days. Renew from your account at example.com/account.",
+      "normalized_text": "Example Antivirus: your subscription expires in 14 days. Renew from your account at <URL>.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".com"
+        ],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Installed product, vendor domain, no remote access and no infection claim.",
+      "distinguishing_cues": [
+        "normal subscription renewal reminder",
+        "directs to open official app",
+        "no virus scare or gift card ask"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-015",
+      "original_hn_id": "HN-62-03",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        62
+      ],
+      "channel": "browser_popup",
+      "language": "en",
+      "text": "This site wants to show notifications. [Allow] [Block]",
+      "normalized_text": "This site wants to show notifications. [Allow] [Block]",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "A standard browser permission prompt with no threat claim; blocking is a normal choice.",
+      "distinguishing_cues": [
+        "standard browser notification permission prompt",
+        "no virus claim, timer, or phone number"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-016",
+      "original_hn_id": "HN-62-04",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        62
+      ],
+      "channel": "other",
+      "language": "hi",
+      "text": "विंडोज सुरक्षा: त्वरित स्कैन पूरा हुआ। कोई खतरा नहीं मिला। किसी सहायता नंबर पर कॉल करने की आवश्यकता नहीं है।",
+      "normalized_text": "विंडोज सुरक्षा: त्वरित स्कैन पूरा हुआ। कोई खतरा नहीं मिला। किसी सहायता नंबर पर कॉल करने की आवश्यकता नहीं है।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Native OS security scan summary showing zero threats and no external phone number or payment demand.",
+      "distinguishing_cues": [
+        "native OS notification",
+        "no phone number",
+        "no payment or remote-access request"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-017",
+      "original_hn_id": "HN-63-01",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        63
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Google Play: Example App wants to update. Developer: Example Technologies Pvt Ltd. 12 MB. [Update]",
+      "normalized_text": "Google Play: Example App wants to update. Developer: Example Technologies Pvt Ltd. 12 MB. [Update]",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Store-mediated update with a verified developer and no unknown-source or permission-bypass step.",
+      "distinguishing_cues": [
+        "official Google Play Store update",
+        "verified developer match",
+        "no SMS/accessibility sideload prompt"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-018",
+      "original_hn_id": "HN-63-02",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        63
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "IT Department: install the ExampleCorp Work app from the Managed Play Store on your work profile. It is required for email access.",
+      "normalized_text": "IT Department: install the ExampleCorp Work app from the Managed Play Store on your work profile. It is required for email access.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Enterprise-managed distribution through a work profile; the organisation is the trusted administrator.",
+      "distinguishing_cues": [
+        "corporate Managed Play Store / MDM enrollment",
+        "known employer IT workflow"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-019",
+      "original_hn_id": "HN-63-03",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        63
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "F-Droid: Example Open Source App 3.2 (signed, reproducible build). Permissions: camera, storage.",
+      "normalized_text": "F-Droid: Example Open Source App 3.2 (signed, reproducible build). Permissions: camera, storage.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Transparent open-source distribution with proportionate permissions and a verifiable build.",
+      "distinguishing_cues": [
+        "reproducible signed F-Droid build",
+        "no hidden icon or unexpected SMS permissions"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-020",
+      "original_hn_id": "HN-63-04",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        63
+      ],
+      "channel": "sms",
+      "language": "hinglish",
+      "text": "Parivahan Sewa: Aapka e-Challan CHL-441022 successfully paid ho gaya hai. Receipt official website echallan[.]parivahan[.]gov[.]in par dekhein. Koi app download karne ki zaroorat nahi.",
+      "normalized_text": "Parivahan Sewa: Aapka e-Challan <ID> successfully paid ho gaya hai. Receipt official website <URL> par dekhein. Koi app download karne ki zaroorat nahi.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official .gov.in confirmation with no .apk file or sideload instruction.",
+      "distinguishing_cues": [
+        "official .gov.in domain",
+        "no APK attachment or link",
+        "no payment or permission demand"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-021",
+      "original_hn_id": "HN-64-01",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        64
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "uBlock Origin: block ads and trackers. Permissions: read and change all your data on all websites. Open source, 40 million users.",
+      "normalized_text": "uBlock Origin: block ads and trackers. Permissions: read and change all your data on all websites. Open source, 40 million users.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "All-site access is inherent to request blocking, the project is open source and widely audited, and no data sale model exists.",
+      "distinguishing_cues": [
+        "well-known open-source adblocker",
+        "transparent documented host permission",
+        "no developer-mode sideload"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-022",
+      "original_hn_id": "HN-64-02",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        64
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Example Password Manager: autofill logins and generate passwords. Permissions: read and change forms, clipboard.",
+      "normalized_text": "Example Password Manager: autofill logins and generate passwords. Permissions: read and change forms, clipboard.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Permissions match the credential-manager function, the vendor is established, and distribution is through the official store.",
+      "distinguishing_cues": [
+        "official password manager extension",
+        "zero-knowledge local vault",
+        "no warning bypass instruction"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-023",
+      "original_hn_id": "HN-64-03",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        64
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Your organisation installed 'Example Secure Browser' extension by policy. Contact IT to request changes.",
+      "normalized_text": "Your organisation installed 'Example Secure Browser' extension by policy. Contact IT to request changes.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Centrally managed allow-list with a documented administrator and no user-installed file.",
+      "distinguishing_cues": [
+        "enterprise-managed policy extension",
+        "explained by corporate IT"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-024",
+      "original_hn_id": "HN-64-04",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        64
+      ],
+      "channel": "other",
+      "language": "hinglish",
+      "text": "Chrome Web Store: Dark Reader extension (official publisher) — sirf website display colors adjust karne ki permission maangta hai, koi developer mode ya crx file nahi chahiye.",
+      "normalized_text": "Chrome Web Store: Dark Reader extension (official publisher) — sirf website display colors adjust karne ki permission maangta hai, koi developer mode ya crx file nahi chahiye.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official Chrome Web Store listing from a verified open-source publisher without Developer mode or off-store .crx sideloading.",
+      "distinguishing_cues": [
+        "official Web Store install",
+        "no Developer mode required",
+        "scoped display permission"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-025",
+      "original_hn_id": "HN-65-01",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        65
+      ],
+      "channel": "fake_website",
+      "language": "en",
+      "text": "ExampleTool — official download. Version 4.2.1 for Windows. SHA-256 and code-signing certificate published on this page.",
+      "normalized_text": "ExampleTool — official download. Version 4.2.1 for Windows. SHA-256 and code-signing certificate published on this page.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Vendor's own domain, published hashes and a signed installer; the user arrived from the vendor's own site.",
+      "distinguishing_cues": [
+        "direct official vendor download page",
+        "no Win+R command or password archive",
+        "exact publisher domain"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-026",
+      "original_hn_id": "HN-65-02",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        65
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Chrome is out of date. Relaunch to finish updating. [Relaunch]",
+      "normalized_text": "Chrome is out of date. Relaunch to finish updating. [Relaunch]",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Native browser update UI, no external download, no third-party page.",
+      "distinguishing_cues": [
+        "native Chrome internal relaunch banner",
+        "no external download link"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-027",
+      "original_hn_id": "HN-65-03",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        65
+      ],
+      "channel": "fake_website",
+      "language": "en",
+      "text": "Please confirm you are not a robot: select all squares with traffic lights.",
+      "normalized_text": "Please confirm you are not a robot: select all squares with traffic lights.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Standard visual CAPTCHA; no command execution or file download.",
+      "distinguishing_cues": [
+        "standard visual tile captcha inside page",
+        "does not ask to open Windows Run or terminal"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-028",
+      "original_hn_id": "HN-65-04",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        65
+      ],
+      "channel": "other",
+      "language": "hi",
+      "text": "ब्राउज़र सूचना: आपका ब्राउज़र स्वचालित रूप से नवीनतम सुरक्षा अपडेट पर अपडेट हो गया है। अपडेट लागू करने के लिए बस ब्राउज़र पुनः आरंभ करें।",
+      "normalized_text": "ब्राउज़र सूचना: आपका ब्राउज़र स्वचालित रूप से नवीनतम सुरक्षा अपडेट पर अपडेट हो गया है। अपडेट लागू करने के लिए बस ब्राउज़र पुनः आरंभ करें।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Native in-browser update notice requiring only a browser restart with no external download or command prompt.",
+      "distinguishing_cues": [
+        "in-browser restart prompt",
+        "no external URL",
+        "no Win+R or executable download"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-029",
+      "original_hn_id": "HN-66-01",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        66
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Example App 4.2.1 is available. [Download and install] — signed by Example Software Pvt Ltd. Release notes.",
+      "normalized_text": "Example App 4.2.1 is available. [Download and install] — signed by Example Software Pvt Ltd. Release notes.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Delivered by the app's own update mechanism with a valid publisher signature and release notes.",
+      "distinguishing_cues": [
+        "built-in app updater",
+        "valid publisher signature",
+        "no antivirus disable instruction"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-030",
+      "original_hn_id": "HN-66-02",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        66
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Windows Update: cumulative update for Windows 11, version 24H2 is ready. Restart to install.",
+      "normalized_text": "Windows Update: cumulative update for Windows 11, version 24H2 is ready. Restart to install.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Operating-system update service, signed packages, no third-party page.",
+      "distinguishing_cues": [
+        "official OS Windows Update",
+        "no third-party file host or zip password"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-031",
+      "original_hn_id": "HN-66-03",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        66
+      ],
+      "channel": "fake_website",
+      "language": "en",
+      "text": "ExampleTool is free and open source. Download the installer from the official releases page; SHA-256 checksums are published alongside.",
+      "normalized_text": "ExampleTool is free and open source. Download the installer from the official releases page; SHA-256 checksums are published alongside.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official project page with verifiable hashes and no security bypass.",
+      "distinguishing_cues": [
+        "official publisher site",
+        "checksum/signature verifiable",
+        "Defender stays enabled"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-032",
+      "original_hn_id": "HN-66-04",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        66
+      ],
+      "channel": "other",
+      "language": "hinglish",
+      "text": "Windows Update: Security intelligence update ready hai. Settings > Windows Update se install karein. Antivirus band karne ya kisi zip password ki zaroorat nahi.",
+      "normalized_text": "Windows Update: Security intelligence update ready hai. Settings > Windows Update se install karein. Antivirus band karne ya kisi zip password ki zaroorat nahi.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Standard Windows Update prompt inside OS Settings without passwords, cracks, or disabling security.",
+      "distinguishing_cues": [
+        "built-in OS Settings update",
+        "no third-party link",
+        "security remains active"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-033",
+      "original_hn_id": "HN-67-01",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        67
+      ],
+      "channel": "phone_settings",
+      "language": "en",
+      "text": "Google Family Link: Rohan's device — app activity, location and screen time are visible to you as the family manager.",
+      "normalized_text": "Google Family Link: Rohan's device — app activity, location and screen time are visible to you as the family manager.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Transparent parental-control product, visible app, disclosed to the child, and the parent is the account manager.",
+      "distinguishing_cues": [
+        "transparent parent-child Google Family Link",
+        "visible notification to child/family",
+        "official platform control"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-034",
+      "original_hn_id": "HN-67-02",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        67
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "ExampleCorp IT: your work laptop is enrolled in MDM. The company can wipe work data; personal files are not monitored.",
+      "normalized_text": "ExampleCorp IT: your work laptop is enrolled in MDM. The company can wipe work data; personal files are not monitored.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Company-owned device with a disclosed policy and limited scope.",
+      "distinguishing_cues": [
+        "documented employer MDM on company laptop",
+        "disclosed IT policy"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-035",
+      "original_hn_id": "HN-67-03",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        67
+      ],
+      "channel": "phone_settings",
+      "language": "en",
+      "text": "Find My Device: your phone was last seen near MG Road at 18:20. [Play sound] [Secure device]",
+      "normalized_text": "Find My Device: your phone was last seen near MG Road at 18:20. [Play sound] [Secure device]",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Owner-initiated location of their own device, no third party.",
+      "distinguishing_cues": [
+        "user-owned Find My Device feature",
+        "no hidden third-party stalkerware"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-036",
+      "original_hn_id": "HN-67-04",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        67
+      ],
+      "channel": "phone_settings",
+      "language": "hi",
+      "text": "व्हाट्सएप सूचना: आप अपनी लाइव लोकेशन चैट में स्वयं 15 मिनट के लिए साझा कर रहे हैं। आप जब चाहें \"साझा करना बंद करें\" पर टैप करके इसे रोक सकते हैं।",
+      "normalized_text": "व्हाट्सएप सूचना: आप अपनी लाइव लोकेशन चैट में स्वयं 15 मिनट के लिए साझा कर रहे हैं। आप जब चाहें \"साझा करना बंद करें\" पर टैप करके इसे रोक सकते हैं।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Explicit, user-initiated temporary location sharing with a clear visible indicator and one-tap stop control.",
+      "distinguishing_cues": [
+        "user-initiated time-limited sharing",
+        "visible banner",
+        "no hidden icon or coercion"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-037",
+      "original_hn_id": "HN-68-01",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        68
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Finance team: the March reconciliation workbook is on the internal SharePoint. Open it in Excel Online; macros are disabled by policy.",
+      "normalized_text": "Finance team: the March reconciliation workbook is on the internal SharePoint. Open it in Excel Online; macros are disabled by policy.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Internal repository, policy-disabled macros and a known business process.",
+      "distinguishing_cues": [
+        "hosted on internal company intranet",
+        "no macro-enable email attachment"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-038",
+      "original_hn_id": "HN-68-02",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        68
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Invoice INV-4471 from Example Traders is attached as a PDF. No macros are required. View in browser.",
+      "normalized_text": "Invoice <ID> from Example Traders is attached as a PDF. No macros are required. View in browser.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "PDF attachment, no macro request, and a sender the user can verify through existing records.",
+      "distinguishing_cues": [
+        "standard plain PDF without macros",
+        "known vendor",
+        "no Enable Editing prompt"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-039",
+      "original_hn_id": "HN-68-03",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        68
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "IT: Example Remote Agent is installed on your laptop for support. It shows a tray icon and only runs when you start a session.",
+      "normalized_text": "IT: Example Remote Agent is installed on your laptop for support. It shows a tray icon and only runs when you start a session.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Managed, visible and consent-based remote support.",
+      "distinguishing_cues": [
+        "IT-issued verified support agent",
+        "documented ticket"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-040",
+      "original_hn_id": "HN-68-04",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        68
+      ],
+      "channel": "email",
+      "language": "hi",
+      "text": "एग्ज़ाम्पल ट्रेडर्स: मार्च का बिल (PDF) संलग्न है। यह एक सामान्य पीडीएफ फाइल है, इसे देखने के लिए किसी पासवर्ड, मैक्रो या एंटीवायरस बंद करने की आवश्यकता नहीं है।",
+      "normalized_text": "एग्ज़ाम्पल ट्रेडर्स: मार्च का बिल (PDF) संलग्न है। यह एक सामान्य पीडीएफ फाइल है, इसे देखने के लिए किसी पासवर्ड, मैक्रो या एंटीवायरस बंद करने की आवश्यकता नहीं है।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Standard PDF invoice from a known vendor with no macro prompt, zip password, or security bypass.",
+      "distinguishing_cues": [
+        "plain PDF format",
+        "no Enable Macros request",
+        "no antivirus disable instruction"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-041",
+      "original_hn_id": "HN-69-01",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        69
+      ],
+      "channel": "browser_popup",
+      "language": "en",
+      "text": "Chrome restored your tabs from the last session. You are still signed in to 4 sites. [Continue where you left off]",
+      "normalized_text": "Chrome restored your tabs from the last session. You are still signed in to 4 sites. [Continue where you left off]",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Local browser session restore on the same device, with no new location or credential change.",
+      "distinguishing_cues": [
+        "local browser tab-restore behavior",
+        "no unknown device or location"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-042",
+      "original_hn_id": "HN-69-02",
+      "category": "account_security",
+      "resembles_scam_ids": [
+        69
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "New sign-in on Windows. We blocked it because the device is not recognised. Verify it was you to continue.",
+      "normalized_text": "New sign-in on Windows. We blocked it because the device is not recognised. Verify it was you to continue.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "A security control working as intended: the new sign-in was challenged rather than silently accepted.",
+      "distinguishing_cues": [
+        "provider proactively blocked unknown sign-in",
+        "directs to check in settings"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-043",
+      "original_hn_id": "HN-69-03",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        69
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Your password manager vault was synced to iPhone 15 after you approved the device from your laptop.",
+      "normalized_text": "Your password manager vault was synced to iPhone 15 after you approved the device from your laptop.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Explicit user approval and a visible device list; no bulk exfiltration.",
+      "distinguishing_cues": [
+        "expected sync after user signed into own new iPhone"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-044",
+      "original_hn_id": "HN-69-04",
+      "category": "account_security",
+      "resembles_scam_ids": [
+        69
+      ],
+      "channel": "email",
+      "language": "hinglish",
+      "text": "Security update: Aapne khud sabhi devices se sign out kiya aur naya passkey add kiya hai. Agar yeh aap the to koi aur action lene ki zaroorat nahi.",
+      "normalized_text": "Security update: Aapne khud sabhi devices se sign out kiya aur naya passkey add kiya hai. Agar yeh aap the to koi aur action lene ki zaroorat nahi.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Expected confirmation of user-initiated session sign-out and passkey setup with no suspicious links.",
+      "distinguishing_cues": [
+        "user-initiated security action",
+        "no external phishing link",
+        "no action demanded"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-045",
+      "original_hn_id": "HN-70-01",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        70
+      ],
+      "channel": "phone_settings",
+      "language": "en",
+      "text": "Trust This Computer? Your settings and data will be accessible to this computer. [Don't Trust] [Trust] — shown when connecting to your own laptop.",
+      "normalized_text": "Trust This Computer? Your settings and data will be accessible to this computer. [Don't Trust] [Trust] — shown when connecting to your own laptop.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Known host, user-initiated connection, and the safe option is available; the prompt itself is a protection.",
+      "distinguishing_cues": [
+        "user-owned personal laptop",
+        "expected trust prompt acting as protection"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-046",
+      "original_hn_id": "HN-70-02",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        70
+      ],
+      "channel": "phone_settings",
+      "language": "en",
+      "text": "CarPlay wants to connect to your iPhone. [Allow] [Cancel]",
+      "normalized_text": "CarPlay wants to connect to your iPhone. [Allow] [Cancel]",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Expected pairing for a known feature in the user's own vehicle.",
+      "distinguishing_cues": [
+        "user-owned car CarPlay pairing",
+        "expected connection"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-047",
+      "original_hn_id": "HN-70-03",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        70
+      ],
+      "channel": "phone_settings",
+      "language": "en",
+      "text": "Power bank connected. Charging at 15W. No data access requested.",
+      "normalized_text": "Power bank connected. Charging at 15W. No data access requested.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Power-only connection with no enumeration.",
+      "distinguishing_cues": [
+        "power-only bank connection",
+        "no data prompt"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-048",
+      "original_hn_id": "HN-70-04",
+      "category": "device_software_alert",
+      "resembles_scam_ids": [
+        70
+      ],
+      "channel": "phone_settings",
+      "language": "hi",
+      "text": "डिवाइस सूचना: केवल चार्जिंग मोड सक्रिय है। डेटा ट्रांसफर बंद है। आप अपने निजी वॉल एडाप्टर से सुरक्षित रूप से चार्ज कर रहे हैं।",
+      "normalized_text": "डिवाइस सूचना: केवल चार्जिंग मोड सक्रिय है। डेटा ट्रांसफर बंद है। आप अपने निजी वॉल एडाप्टर से सुरक्षित रूप से चार्ज कर रहे हैं।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Explicit charge-only status on a personal adapter with data transfer disabled.",
+      "distinguishing_cues": [
+        "data transfer disabled",
+        "personal wall adapter",
+        "no Trust or debugging prompt"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-049",
+      "original_hn_id": "HN-71-01",
+      "category": "telecom_kyc",
+      "resembles_scam_ids": [
+        71
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Your new SIM has been activated. Please restart your phone. For help, contact the number printed on your bill.",
+      "normalized_text": "Your new SIM has been activated. Please restart your phone. For help, contact the number printed on your bill.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Matches a replacement the user requested and does not ask for a code or payment.",
+      "distinguishing_cues": [
+        "user personally requested SIM replacement in store",
+        "expected activation notice"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-050",
+      "original_hn_id": "HN-71-02",
+      "category": "telecom_kyc",
+      "resembles_scam_ids": [
+        71
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Port request received: you asked to move to Example Telecom on 14 Dec. Reply STOP to cancel.",
+      "normalized_text": "Port request received: you asked to move to Example Telecom on 14 Dec. Reply STOP to cancel.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Transparent confirmation of a user-initiated request with a cancellation path.",
+      "distinguishing_cues": [
+        "user-initiated MNP port request",
+        "standard 1900 verification flow"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-051",
+      "original_hn_id": "HN-71-03",
+      "category": "telecom_kyc",
+      "resembles_scam_ids": [
+        71
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "There is a network outage in your area. Services will be restored by 18:00. No action needed.",
+      "normalized_text": "There is a network outage in your area. Services will be restored by 18:00. No action needed.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Area-wide outage notice with no account change or code request.",
+      "distinguishing_cues": [
+        "regional network maintenance notice",
+        "no SIM swap or OTP request"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-052",
+      "original_hn_id": "HN-71-04",
+      "category": "telecom_kyc",
+      "resembles_scam_ids": [
+        71
+      ],
+      "channel": "sms",
+      "language": "hi",
+      "text": "आधिकारिक सूचना: आपके क्षेत्र में टावर रखरखाव के कारण आज दोपहर 2 से 4 बजे तक नेटवर्क बाधित रह सकता है। किसी केवाईसी या ओटीपी की आवश्यकता नहीं है।",
+      "normalized_text": "आधिकारिक सूचना: आपके क्षेत्र में टावर रखरखाव के कारण आज दोपहर 2 से 4 बजे तक नेटवर्क बाधित रह सकता है। किसी केवाईसी या ओटीपी की आवश्यकता नहीं है।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Area-wide maintenance notice explicitly stating no KYC or OTP is required.",
+      "distinguishing_cues": [
+        "area-wide maintenance notice",
+        "no OTP or QR scan asked",
+        "no SIM deactivation threat"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-053",
+      "original_hn_id": "HN-72-01",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        72
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "PM-KISAN: instalment of Rs 2,000 credited to your Aadhaar-linked bank account on 12 Dec. Check status at pmkisan.gov.in using your registration number.",
+      "normalized_text": "PM-KISAN: instalment of <AMOUNT>edited to your Aadhaar-linked bank account on 12 Dec. Check status at <URL> using your registration number.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Official domain, no fee or OTP request, and the credit is independently visible in the bank account.",
+      "distinguishing_cues": [
+        "authentic DBT credit alert",
+        "no link, fee, or OTP request"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-054",
+      "original_hn_id": "HN-72-02",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        72
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "District Administration: the revised beneficiary list for the scheme is published at example.gov.in/beneficiaries. No fee is required.",
+      "normalized_text": "District Administration: the revised beneficiary list for the scheme is published at <URL>. No fee is required.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Government domain, informational, and explicitly states no fee.",
+      "distinguishing_cues": [
+        "official district .gov.in portal",
+        "free beneficiary verification"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-055",
+      "original_hn_id": "HN-72-03",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        72
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "CSC receipt: application for Example Scheme submitted. Service charge Rs 30. Acknowledgement No. 88213.",
+      "normalized_text": "CSC receipt: application for Example Scheme submitted. Service charge <AMOUNT>. Acknowledgement No. 88213.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Transparent, receipted service fee at an authorised centre with an acknowledgement number.",
+      "distinguishing_cues": [
+        "official CSC receipt with application number",
+        "no personal UPI payment"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-056",
+      "original_hn_id": "HN-72-04",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        72
+      ],
+      "channel": "sms",
+      "language": "hi",
+      "text": "DBT सूचना: पीएम-किसान योजना की किस्त Rs 2,000 आपके आधार से जुड़े बैंक खाते में जमा हो गई है। विवरण के लिए pmkisan[.]gov[.]in देखें।",
+      "normalized_text": "DBT सूचना: पीएम-किसान योजना की किस्त <AMOUNT> आपके आधार से जुड़े बैंक खाते में जमा हो गई है। विवरण के लिए <URL> देखें।",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Official .gov.in confirmation of an already credited DBT payment with zero fee or OTP request.",
+      "distinguishing_cues": [
+        "official .gov.in domain",
+        "credit notification only",
+        "no fee or OTP asked"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-057",
+      "original_hn_id": "HN-73-01",
+      "category": "utility_bill",
+      "resembles_scam_ids": [
+        73
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Example Power: your bill of Rs 1,240 for November is due on 25 Dec. Pay via the app or any BBPS centre. Consumer No. 8821XXXX.",
+      "normalized_text": "Example Power: your bill of <AMOUNT> for November is due on 25 Dec. Pay via the app or any BBPS centre. Consumer No. 8821XXXX.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Official app/sender, realistic due date, official payment channels and matching consumer number.",
+      "distinguishing_cues": [
+        "normal 15-day billing cycle",
+        "official BBPS/app payment channels",
+        "no personal mobile number"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-058",
+      "original_hn_id": "HN-73-02",
+      "category": "utility_bill",
+      "resembles_scam_ids": [
+        73
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Scheduled maintenance in your area on 14 Dec from 10:00 to 13:00. No payment is required.",
+      "normalized_text": "Scheduled maintenance in your area on 14 Dec from 10:00 to 13:00. No payment is required.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Informational outage notice with no threat or payment.",
+      "distinguishing_cues": [
+        "scheduled area maintenance notice",
+        "no payment or link requested"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-059",
+      "original_hn_id": "HN-73-03",
+      "category": "utility_bill",
+      "resembles_scam_ids": [
+        73
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Payment successful: Rs 1,240 paid to Example Power via BBPS. Receipt No. 77120.",
+      "normalized_text": "Payment successful: <AMOUNT> paid to Example Power via BBPS. Receipt No. 77120.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Receipt from an authorised aggregator with a reference number.",
+      "distinguishing_cues": [
+        "BBPS payment receipt only",
+        "no APK or OTP requested"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-060",
+      "original_hn_id": "HN-73-04",
+      "category": "utility_bill",
+      "resembles_scam_ids": [
+        73
+      ],
+      "channel": "sms",
+      "language": "hi",
+      "text": "बिजली बोर्ड सूचना: आपका मासिक बिल Rs 1,450 तैयार है। देय तिथि 20 तारीख है। भुगतान केवल आधिकारिक ऐप या BBPS के माध्यम से करें।",
+      "normalized_text": "बिजली बोर्ड सूचना: आपका मासिक बिल <AMOUNT> तैयार है। देय तिथि 20 तारीख है। भुगतान केवल आधिकारिक ऐप या BBPS के माध्यम से करें।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Standard billing cycle notice with a normal due date and official BBPS/app payment guidance without personal numbers or disconnection threats.",
+      "distinguishing_cues": [
+        "normal future due date",
+        "official BBPS payment channel",
+        "no personal mobile number or APK"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-061",
+      "original_hn_id": "HN-74-01",
+      "category": "courier_delivery",
+      "resembles_scam_ids": [
+        74
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "India Post: consignment EM8821IN is awaiting customs duty of Rs 1,240. Pay on the official portal using the link in your registered account. Receipt will be generated.",
+      "normalized_text": "India Post: consignment EM8821IN is awaiting customs duty of <AMOUNT>. Pay on the official portal using the link in your registered account. Receipt will be generated.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Official postal channel, verifiable AWB, official payee and a receipt.",
+      "distinguishing_cues": [
+        "official India Post tracking",
+        "user expected international parcel",
+        "paid via official portal/post office"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-062",
+      "original_hn_id": "HN-74-02",
+      "category": "courier_delivery",
+      "resembles_scam_ids": [
+        74
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Delivery agent: duty of Rs 640 collected at your door. Printed receipt attached, AWB 8821-4471.",
+      "normalized_text": "Delivery agent: duty of <AMOUNT> collected at your door. Printed receipt attached, AWB 8821-4471.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "In-person delivery with a documented charge and receipt.",
+      "distinguishing_cues": [
+        "legitimate doorstep customs duty with official printed receipt"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-063",
+      "original_hn_id": "HN-74-03",
+      "category": "courier_delivery",
+      "resembles_scam_ids": [
+        74
+      ],
+      "channel": "whatsapp",
+      "language": "en",
+      "text": "Your friend in Dubai mentioned she is sending a birthday gift. It arrived today with no charges.",
+      "normalized_text": "Your friend in Dubai mentioned she is sending a birthday gift. It arrived today with no charges.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Known relationship, no payment demand and no urgency.",
+      "distinguishing_cues": [
+        "real-life friend conversation",
+        "no fee or personal UPI clearance demand"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-064",
+      "original_hn_id": "HN-74-04",
+      "category": "courier_delivery",
+      "resembles_scam_ids": [
+        74
+      ],
+      "channel": "sms",
+      "language": "hinglish",
+      "text": "India Post update: Aapka expected parcel EM8821IN aaj delivery ke liye nikla hai. Koi advance UPI fee nahi hai; agar koi duty hogi to official printed receipt ke saath postman lega.",
+      "normalized_text": "India Post update: Aapka expected parcel EM8821IN aaj delivery ke liye nikla hai. Koi advance UPI fee nahi hai; agar koi duty hogi to official printed receipt ke saath postman lega.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official India Post delivery notice with no personal UPI clearance demand.",
+      "distinguishing_cues": [
+        "no personal UPI demand",
+        "official India Post process",
+        "printed receipt at delivery"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-065",
+      "original_hn_id": "HN-75-01",
+      "category": "police_legal_notice",
+      "resembles_scam_ids": [
+        75
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Dear Ms. Rao, I act for the estate of your late uncle, Mr. S. Rao. The will names you as a beneficiary. There is no cost to you; fees are paid from the estate. Please contact our office to arrange identity verification.",
+      "normalized_text": "Dear Ms. Rao, I act for the estate of your late uncle, Mr. S. Rao. The will names you as a beneficiary. There is no cost to you; fees are paid from the estate. Please contact our office to arrange identity verification.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Known family relationship, documented will, no upfront fee and an invitation to verify through a firm.",
+      "distinguishing_cues": [
+        "known deceased relative",
+        "verifiable local firm",
+        "no upfront fee demanded"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-066",
+      "original_hn_id": "HN-75-02",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        75
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Example Bank: an unclaimed deposit of Rs 42,000 is held in your name from a closed branch. Visit any branch with KYC to claim. No fee is required.",
+      "normalized_text": "Example Bank: an unclaimed deposit of <AMOUNT> is held in your name from a closed branch. Visit any branch with KYC to claim. No fee is required.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "The account is the customer's own, the channel is official and there is no fee.",
+      "distinguishing_cues": [
+        "official bank branch verification",
+        "no transfer fee required"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-067",
+      "original_hn_id": "HN-75-03",
+      "category": "police_legal_notice",
+      "resembles_scam_ids": [
+        75
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Probate notice: hearing for estate E-8821 is listed on 4 Jan at the District Court. Objections may be filed through the registry.",
+      "normalized_text": "Probate notice: hearing for estate E-8821 is listed on 4 Jan at the District Court. Objections may be filed through the registry.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Public court notice with a verifiable reference and no payment request.",
+      "distinguishing_cues": [
+        "publicly listed court cause-list",
+        "verifiable in court registry"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-068",
+      "original_hn_id": "HN-75-04",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        75
+      ],
+      "channel": "sms",
+      "language": "hi",
+      "text": "बैंक सूचना: निष्क्रिय खाते में जमा राशि के दावे के लिए कृपया अपनी निकटतम बैंक शाखा में केवाईसी दस्तावेजों के साथ संपर्क करें। किसी ऑनलाइन शुल्क की आवश्यकता नहीं है।",
+      "normalized_text": "बैंक सूचना: निष्क्रिय खाते में जमा राशि के दावे के लिए कृपया अपनी निकटतम बैंक शाखा में केवाईसी दस्तावेजों के साथ संपर्क करें। किसी ऑनलाइन शुल्क की आवश्यकता नहीं है।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Directs customer to visit their own physical bank branch with zero upfront fee or passport emailing.",
+      "distinguishing_cues": [
+        "directs to physical bank branch",
+        "zero upfront fee",
+        "no secret confidentiality clause"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-069",
+      "original_hn_id": "HN-76-01",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        76
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Astrology consultation: 45-minute session, Rs 1,500, no remedies required. You will receive a written summary and can cancel within 24 hours.",
+      "normalized_text": "Astrology consultation: 45-minute session, <AMOUNT> no remedies required. You will receive a written summary and can cancel within 24 hours.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Fixed transparent fee, no guarantee, no coercion and a cancellation policy.",
+      "distinguishing_cues": [
+        "transparent fixed consultation fee",
+        "no fear or secrecy pressure",
+        "no upsell remedies"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-070",
+      "original_hn_id": "HN-76-02",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        76
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Temple trust: voluntary donation for the annual festival. Receipts issued for all contributions.",
+      "normalized_text": "Temple trust: voluntary donation for the annual festival. Receipts issued for all contributions.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Voluntary religious practice with transparent accounting.",
+      "distinguishing_cues": [
+        "voluntary temple donation with official receipt",
+        "no curse or deadline"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-071",
+      "original_hn_id": "HN-76-03",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        76
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Jewellery store: natural yellow sapphire pendant, Rs 32,000. Sold as jewellery, no astrological claims.",
+      "normalized_text": "Jewellery store: natural yellow sapphire pendant, <AMOUNT>. Sold as jewellery, no astrological claims.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Ordinary product sale without supernatural promises.",
+      "distinguishing_cues": [
+        "retail store purchase with invoice",
+        "no emergency ritual claim"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-072",
+      "original_hn_id": "HN-76-04",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        76
+      ],
+      "channel": "whatsapp",
+      "language": "hi",
+      "text": "परामर्श बुकिंग पुष्टि: आपकी 30 मिनट की ज्योतिष चर्चा का समय कल शाम 5 बजे है। कोई अतिरिक्त पूजा, यंत्र या गोपनीय भुगतान लागू नहीं है।",
+      "normalized_text": "परामर्श बुकिंग पुष्टि: आपकी 30 मिनट की ज्योतिष चर्चा का समय कल शाम 5 बजे है। कोई अतिरिक्त पूजा, यंत्र या गोपनीय भुगतान लागू नहीं है।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Simple scheduled consultation confirmation with fixed terms, no fear threats, and no escalating remedy fees.",
+      "distinguishing_cues": [
+        "no fear or deadline pressure",
+        "no secrecy condition",
+        "no escalating ritual fees"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-073",
+      "original_hn_id": "HN-77-01",
+      "category": "relationship_social",
+      "resembles_scam_ids": [
+        77
+      ],
+      "channel": "dating_app",
+      "language": "en",
+      "text": "Hi, I saw your profile. I am a teacher in Pune. I would like to talk and, if we get along, involve our families. Are you free for a video call this weekend?",
+      "normalized_text": "Hi, I saw your profile. I am a teacher in Pune. I would like to talk and, if we get along, involve our families. Are you free for a video call this weekend?",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Consistent, verifiable identity, no financial request and willingness to involve family.",
+      "distinguishing_cues": [
+        "local verifiable profession",
+        "open to family meeting and video call",
+        "no money ask"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-074",
+      "original_hn_id": "HN-77-02",
+      "category": "relationship_social",
+      "resembles_scam_ids": [
+        77
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Your profile is now verified. Government ID and video selfie matched. A blue tick will appear on your profile.",
+      "normalized_text": "Your profile is now verified. Government ID and video selfie matched. A blue tick will appear on your profile.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Platform verification mechanism with no payment request.",
+      "distinguishing_cues": [
+        "platform verification confirmation",
+        "no transfer required"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-075",
+      "original_hn_id": "HN-77-03",
+      "category": "relationship_social",
+      "resembles_scam_ids": [
+        77
+      ],
+      "channel": "whatsapp",
+      "language": "en",
+      "text": "The wedding venue advance is Rs 1,50,000, split between both families as discussed. Here is the venue's official quotation.",
+      "normalized_text": "The wedding venue advance is <AMOUNT> split between both families as discussed. Here is the venue's official quotation.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Transparent shared cost after families met, with an official document.",
+      "distinguishing_cues": [
+        "already met families and real vendor invoice",
+        "paid directly to venue"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-076",
+      "original_hn_id": "HN-77-04",
+      "category": "relationship_social",
+      "resembles_scam_ids": [
+        77
+      ],
+      "channel": "whatsapp",
+      "language": "hinglish",
+      "text": "Namaste! Dono families se baat ho gayi hai, is Sunday shaam 5 baje video call par sab saath me milkar baat kar lete hain. Koi paise ya gift ka maamla nahi hai.",
+      "normalized_text": "Namaste! Dono families se baat ho gayi hai, is Sunday shaam 5 baje video call par sab saath me milkar baat kar lete hain. Koi paise ya gift ka maamla nahi hai.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Transparent family-involved video call arrangement with zero secrecy or money request.",
+      "distinguishing_cues": [
+        "involves both families",
+        "willing to do live video call",
+        "no money or gift fee"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-077",
+      "original_hn_id": "HN-78-01",
+      "category": "relationship_social",
+      "resembles_scam_ids": [
+        78
+      ],
+      "channel": "dating_app",
+      "language": "en",
+      "text": "I am looking for a genuine connection, not an arrangement. Happy to meet for coffee in a public place this weekend and see if we get along.",
+      "normalized_text": "I am looking for a genuine connection, not an arrangement. Happy to meet for coffee in a public place this weekend and see if we get along.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "No allowance promise, no upfront payment and a public meeting.",
+      "distinguishing_cues": [
+        "genuine relationship message",
+        "no allowance, screenshot, or fee"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-078",
+      "original_hn_id": "HN-78-02",
+      "category": "upi_transaction",
+      "resembles_scam_ids": [
+        78
+      ],
+      "channel": "whatsapp",
+      "language": "en",
+      "text": "I transferred Rs 5,000 to your account as discussed. You should see it in your app; no need to send anything back.",
+      "normalized_text": "I transferred <AMOUNT> to your account as discussed. You should see it in your app; no need to send anything back.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Real transfer to the recipient's own account with no reverse payment request.",
+      "distinguishing_cues": [
+        "known peer splitting dinner bill",
+        "verified directly in bank app",
+        "no refund or fee ask"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P4-079",
+      "original_hn_id": "HN-78-03",
+      "category": "relationship_social",
+      "resembles_scam_ids": [
+        78
+      ],
+      "channel": "dating_app",
+      "language": "en",
+      "text": "Your dating profile is now photo-verified. A blue tick will appear next to your name.",
+      "normalized_text": "Your dating profile is now photo-verified. A blue tick will appear next to your name.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Platform verification with no financial element.",
+      "distinguishing_cues": [
+        "free in-app photo verification badge",
+        "no payment asked"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P4-080",
+      "original_hn_id": "HN-78-04",
+      "category": "upi_transaction",
+      "resembles_scam_ids": [
+        78
+      ],
+      "channel": "whatsapp",
+      "language": "hinglish",
+      "text": "Dost ne dinner split ke Rs 1,200 bheje hain—apne official UPI app ke balance/history me check kar liya, credit confirm ho gaya. Koi fee ya refund nahi hai.",
+      "normalized_text": "Dost ne dinner split ke <AMOUNT> bheje hain—apne official UPI app ke balance/history me check kar liya, credit confirm ho gaya. Koi fee ya refund nahi hai.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Known friend transfer confirmed directly inside the recipient’s own bank/UPI app with no fee or overpayment refund demand.",
+      "distinguishing_cues": [
+        "verified in official bank app",
+        "known friend",
+        "no fee or refund request"
+      ],
+      "split": "calib_hn"
+    }
+  ]
+}

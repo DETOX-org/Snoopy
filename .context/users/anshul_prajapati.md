@@ -55,3 +55,22 @@
 - [x] Initialized active session context: [.context/sessions/anshul_prajapati_session.md](file:///c:/Users/anshul%20prajapati/OneDrive/Desktop/Snoopy/.context/sessions/anshul_prajapati_session.md).
 
 ---
+
+### [2026-12-11 02:39:33] Session 2: Multi-Agent Dataset Audit, Vector-Embedding Plan & Unified 1–78 Scam Dataset Build
+
+#### 1. User Prompt (Summary & Key Requirements):
+- Unify, complete, and optimize the 4 separate Snoopy scam dataset files covering scams **1 to 78** (`scams_1_19.json`, `scams_20_40.json`, `snoopy_scam_dataset_41-58_combined.json`, `snoopy_scams_59_78.json`) into a single full, optimized dataset, finishing anything incomplete in any part.
+- Orchestrate a structured multi-agent workflow before building:
+  1. **Agent 1 (Dataset Style Reviewer)**: Review the style of all 4 dataset parts by sampling ~5 items from every part (without reading full datasets).
+  2. **Agent 2 (Project Brief Reviewer)**: Review what we are building (Project Snoopy brief, dual-target architecture, vector embeddings, rule layer, next-step prediction, plain-language warnings).
+  3. **Top Agent (Lead Architect)**: Receive both reports and design a comprehensive plan for what the unified dataset should contain and how it should support vector embeddings.
+  4. **4 Part-Inspector Agents**: Simultaneously inspect all 4 dataset parts in full detail as required and report detailed findings back to the Top Agent.
+  5. **Plan Upgrade**: Top Agent upgrades the plan based on the 4 part-inspector reports.
+  6. **Build Unified Dataset (1–78)**: Execute the finalized plan via agents to complete missing items, normalize schemas, optimize for multilingual vector embeddings + rule layer + next-step stage flow + warnings, and produce the unified 1–78 dataset.
+
+#### 2. Key Architectural & Safety Constraints from Project Brief:
+- Multilingual support: English, Hinglish, Hindi.
+- URLs must be defanged placeholders (`hxxp://`, `[.]`) normalized to `<URL>` / `<PHONE>` before embedding, preserving TLD and keyword features separately.
+- Always include and test against `hard_negatives` to minimize false positives.
+- Outputs are pattern-match confidence + advice, never definitive verdicts; short, calm, plain-language warnings with clear actions for non-technical/elderly users.
+- Synthetic/detection-prevention data only (no working scam scripts, phishing pages, or malware).

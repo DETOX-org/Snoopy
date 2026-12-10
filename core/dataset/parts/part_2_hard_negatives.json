@@ -1,0 +1,910 @@
+{
+  "metadata": {
+    "schema_version": "2.0.0",
+    "part": 2,
+    "id_range": {
+      "min": 20,
+      "max": 40
+    },
+    "total_hard_negatives": 30,
+    "languages_supported": [
+      "en",
+      "hinglish",
+      "hi"
+    ],
+    "generated_at": "2026-12-10T21:29:32.852Z"
+  },
+  "hard_negatives": [
+    {
+      "hn_id": "HN-P2-001",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        20,
+        34
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "MakeMyTrip Refund Update: Your booking ID MMTP849210 cancellation refund of Rs. 6,450 has been initiated to your original Visa card ending 4821. It will reflect in 5-7 business days. No action or app download is required.",
+      "normalized_text": "MakeMyTrip Refund Update: Your booking ID <ID> cancellation refund of <AMOUNT> has been initiated to your original Visa card ending 4821. It will reflect in 5-7 business days. No action or app download is required.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Official passive notification crediting back to source payment method with zero external links, zero APK/screen-share requests, and zero Rs. 1 test transfer.",
+      "distinguishing_cues": [
+        "refunds automatically to source method",
+        "no external link or APK",
+        "no UPI PIN or Rs. 1 transfer requested"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-002",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        20,
+        21
+      ],
+      "channel": "sms",
+      "language": "hinglish",
+      "text": "Aapki IndiGo flight booking PNRL8492 cancel ho gayi hai. Rs. 4,200 ka refund original payment mode mein 5 working days mein aa jayega. Status check karne ke liye sirf official IndiGo app open karein.",
+      "normalized_text": "Aapki IndiGo flight booking <ID> cancel ho gayi hai. <AMOUNT>a refund original payment mode mein 5 working days mein aa jayega. Status check karne ke liye sirf official IndiGo app open karein.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Directs user strictly to the official app with no helpline number, no WhatsApp pivot, and no screen-sharing instructions.",
+      "distinguishing_cues": [
+        "directs user to official app",
+        "no phone number or external link",
+        "no screen share or fee"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-003",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        21
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "BookMyShow Official Transfer: Your friend has transferred 2 Gold Passes for Saturday Show (Booking ID BMS920412) inside your BookMyShow account. Open the official BookMyShow app -> My Tickets to view your M-Ticket QR.",
+      "normalized_text": "BookMyShow Official Transfer: Your friend has transferred 2 Gold Passes for Saturday Show (Booking ID <ID>) inside your BookMyShow account. Open the official BookMyShow app -> My Tickets to view your M-Ticket QR.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Legitimate in-app ticket transfer requiring zero personal UPI/QR payment or off-platform email download.",
+      "distinguishing_cues": [
+        "verified inside official app",
+        "no personal UPI or repeat payment",
+        "no external download link"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P2-004",
+      "category": "job_offer",
+      "resembles_scam_ids": [
+        22,
+        25
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Campus Placement Cell Notice: AICTE-verified summer internship applications for BTech students are open on the official portal hxxps://internship[.]aicte-india[.]org. Zero registration or certificate fee is applicable.",
+      "normalized_text": "Campus Placement Cell Notice: AICTE-verified summer internship applications for BTech students are open on the official portal <URL> Zero registration or certificate fee is applicable.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".org"
+        ],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Points to official AICTE portal and explicitly states zero registration or certificate fee.",
+      "distinguishing_cues": [
+        "official aicte-india.org domain",
+        "explicit zero-fee policy",
+        "no personal UPI payment"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-005",
+      "category": "job_offer",
+      "resembles_scam_ids": [
+        22,
+        25
+      ],
+      "channel": "whatsapp",
+      "language": "hinglish",
+      "text": "Placement Cell Update: Kal 10 AM par campus interview shortlist ki list college notice board aur official portal par lagegi. Kisi bhi internship ya job ke liye koi registration fee ya laptop deposit nahi dena hai.",
+      "normalized_text": "Placement Cell Update: Kal 10 AM par campus interview shortlist ki list college notice board aur official portal par lagegi. Kisi bhi internship ya job ke liye koi registration fee ya laptop deposit nahi dena hai.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official campus notice reminding students that verified placements never charge registration or laptop deposits.",
+      "distinguishing_cues": [
+        "no external Google Form payment",
+        "explicit no-fee warning",
+        "official college notice"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-006",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        23
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "NSP Alert: Your National Scholarship Portal application OTR2026481 has been verified by your institute. Track disbursement status only by logging into hxxps://scholarships[.]gov[.]in. NSP never charges any fee or asks for OTP.",
+      "normalized_text": "NSP Alert: Your National Scholarship Portal application <ID> has been verified by your institute. Track disbursement status only by logging into <URL> NSP never charges any fee or asks for OTP.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": true
+      },
+      "why_benign": "Official .gov.in domain, zero fee or OTP request, passive status check notice.",
+      "distinguishing_cues": [
+        "official .gov.in domain",
+        "no processing fee",
+        "explicitly warns against sharing OTP"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-007",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        23
+      ],
+      "channel": "sms",
+      "language": "hi",
+      "text": "राष्ट्रीय छात्रवृत्ति पोर्टल सूचना: आपका छात्रवृत्ति आवेदन संस्थान द्वारा सत्यापित हो गया है। स्थिति जानने के लिए केवल आधिकारिक वेबसाइट hxxps://scholarships[.]gov[.]in पर लॉगिन करें; किसी प्रोसेसिंग शुल्क या ओटीपी की आवश्यकता नहीं है।",
+      "normalized_text": "राष्ट्रीय छात्रवृत्ति पोर्टल सूचना: आपका छात्रवृत्ति आवेदन संस्थान द्वारा सत्यापित हो गया है। स्थिति जानने के लिए केवल आधिकारिक वेबसाइट <URL> पर लॉगिन करें; किसी प्रोसेसिंग शुल्क या ओटीपी की आवश्यकता नहीं है।",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official Hindi scholarship advisory referencing .gov.in with zero fee or OTP demand.",
+      "distinguishing_cues": [
+        "आधिकारिक .gov.in डोमेन",
+        "कोई प्रोसेसिंग फीस या ओटीपी नहीं",
+        "सत्यापन सूचना"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-008",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        24
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "MCC NEET-UG Counselling Update: Round 2 provisional seat allotment results are published on hxxps://mcc[.]nic[.]in. Fee payment must be made strictly at the allotted college counter or institutional bank portal after physical document verification.",
+      "normalized_text": "MCC NEET-UG Counselling Update: Round 2 provisional seat allotment results are published on <URL> Fee payment must be made strictly at the allotted college counter or institutional bank portal after physical document verification.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".nic.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official .nic.in counselling notice; zero management-quota secrecy, zero consultancy account transfer.",
+      "distinguishing_cues": [
+        "official .nic.in domain",
+        "centralized counselling process",
+        "no personal or consultancy bank transfer"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P2-009",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        24
+      ],
+      "channel": "whatsapp",
+      "language": "hi",
+      "text": "विश्वविद्यालय प्रवेश सूचना: बीटेक और मेडिकल प्रवेश केवल राज्य की आधिकारिक काउंसलिंग पोर्टल के माध्यम से होते हैं। कॉलेज किसी एजेंट या निजी खाते में सीट ब्लॉकिंग शुल्क स्वीकार नहीं करता है।",
+      "normalized_text": "विश्वविद्यालय प्रवेश सूचना: बीटेक और मेडिकल प्रवेश केवल राज्य की आधिकारिक काउंसलिंग पोर्टल के माध्यम से होते हैं। कॉलेज किसी एजेंट या निजी खाते में सीट ब्लॉकिंग शुल्क स्वीकार नहीं करता है।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Legitimate university admission advisory warning against agents and private seat-blocking accounts.",
+      "distinguishing_cues": [
+        "केवल आधिकारिक काउंसलिंग प्रक्रिया",
+        "निजी खाते में भुगतान नहीं",
+        "कोई गुप्त कोटा दावा नहीं"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-010",
+      "category": "job_offer",
+      "resembles_scam_ids": [
+        25
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Genpact Talent Acquisition: Thank you for completing your technical interview. Please upload your graduation marksheet directly on our official Workday portal to receive your formal offer letter. Genpact never charges any placement or equipment deposit.",
+      "normalized_text": "Genpact Talent Acquisition: Thank you for completing your technical interview. Please upload your graduation marksheet directly on our official Workday portal to receive your formal offer letter. Genpact never charges any placement or equipment deposit.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Directs candidate to official recruitment portal after real interview with zero placement/laptop fees.",
+      "distinguishing_cues": [
+        "official ATS portal workflow",
+        "zero placement or training deposit",
+        "no personal UPI/account payment"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-011",
+      "category": "police_legal_notice",
+      "resembles_scam_ids": [
+        26,
+        27
+      ],
+      "channel": "phone_call",
+      "language": "en",
+      "text": "Good morning, this is Inspector Nair from Indiranagar Police Station calling regarding your lost-phone complaint GD482910. Please visit the station between 10 AM and 5 PM with your IMEI bill; no payment or online transfer is required.",
+      "normalized_text": "Good morning, this is Inspector Nair from Indiranagar Police Station calling regarding your lost-phone complaint <ID>. Please visit the station between 10 AM and 5 PM with your IMEI bill; no payment or online transfer is required.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Verifiable local police station reference inviting an in-person visit with zero secrecy, arrest threats, or money demands.",
+      "distinguishing_cues": [
+        "welcomes in-person station visit",
+        "no arrest or viral threat",
+        "zero money or UPI demand"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-012",
+      "category": "police_legal_notice",
+      "resembles_scam_ids": [
+        26,
+        40
+      ],
+      "channel": "whatsapp",
+      "language": "hi",
+      "text": "साइबर दोस्त जागरूकता संदेश: यदि कोई अनजान नंबर वीडियो कॉल या एडिट की गई फोटो से ब्लैकमेल करे, तो बिल्कुल पैसे न दें। तुरंत 1930 पर कॉल करें और cybercrime.gov.in पर शिकायत दर्ज करें।",
+      "normalized_text": "साइबर दोस्त जागरूकता संदेश: यदि कोई अनजान नंबर वीडियो कॉल या एडिट की गई फोटो से ब्लैकमेल करे, तो बिल्कुल पैसे न दें। तुरंत 1930 पर कॉल करें और <URL> पर शिकायत दर्ज करें।",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official I4C Cyber Dost awareness tip advising citizens never to pay extortionists.",
+      "distinguishing_cues": [
+        "जागरूकता संदेश",
+        "पैसे न देने की सलाह",
+        "आधिकारिक हेल्पलाइन 1930"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P2-013",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        27
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Delhi Public School Alert: Dear Parent, Student Bus Route 14 is delayed by 20 minutes due to traffic near Sector 18. All students are safe onboard. For confirmation call the school transport desk via our official school directory.",
+      "normalized_text": "Delhi Public School Alert: Dear Parent, Student Bus Route 14 is delayed by 20 minutes due to traffic near Sector 18. All students are safe onboard. For confirmation call the school transport desk via our official school directory.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Calm routine school transport update encouraging direct verification via the official school directory without ransom or secrecy.",
+      "distinguishing_cues": [
+        "invites direct verification with school",
+        "no ransom or secrecy demand",
+        "calm factual tone"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-014",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        28,
+        29
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "PM CARES Fund Official Receipt: Thank you for your voluntary contribution of Rs. 2,000 made on hxxps://www[.]pmcares[.]gov[.]in. Download your 80G tax receipt directly from the portal. No GST refund or OTP verification is needed.",
+      "normalized_text": "PM CARES Fund Official Receipt: Thank you for your voluntary contribution of <AMOUNT> made on <URL> Download your 80G tax receipt directly from the portal. No GST refund or OTP verification is needed.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": true
+      },
+      "why_benign": "Official .gov.in relief fund receipt after user-initiated donation; no lookalike UPI, no card OTP prompt, no fake GST refund.",
+      "distinguishing_cues": [
+        "official pmcares.gov.in domain",
+        "passive receipt confirmation",
+        "no 2x matching or GST refund bait"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-015",
+      "category": "upi_transaction",
+      "resembles_scam_ids": [
+        28,
+        29
+      ],
+      "channel": "whatsapp",
+      "language": "hinglish",
+      "text": "Hospital Welfare Desk Reminder: Kisi bhi medical fundraiser mein donate karne se pehle NGO ka registration hxxps://ngodarpan[.]gov[.]in par check karein aur koshish karein ki payment seedha hospital ke verified account mein jaye.",
+      "normalized_text": "Hospital Welfare Desk Reminder: Kisi bhi medical fundraiser mein donate karne se pehle NGO ka registration <URL> par check karein aur koshish karein ki payment seedha hospital ke verified account mein jaye.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Consumer safety guidance directing donors to NGO Darpan and hospital accounts rather than personal UPI.",
+      "distinguishing_cues": [
+        "official ngodarpan.gov.in reference",
+        "no personal UPI ask",
+        "educational safety advice"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-016",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        30
+      ],
+      "channel": "dating_app",
+      "language": "en",
+      "text": "Hey! Nice matching with you. Since we are both in Bengaluru this weekend, let us meet for coffee at a public cafe in Indiranagar around 4 PM—happy to do a quick video hi inside the app before meeting too.",
+      "normalized_text": "Hey! Nice matching with you. Since we are both in Bengaluru this weekend, let us meet for coffee at a public cafe in Indiranagar around 4 PM—happy to do a quick video hi inside the app before meeting too.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Normal dating-app chat proposing a safe public meetup and in-app video call with zero financial, medical, or customs money requests.",
+      "distinguishing_cues": [
+        "willing to video call and meet publicly",
+        "zero money or crisis ask",
+        "stays inside platform"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P2-017",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        31,
+        36
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "SBI Alert: A new version of YONO SBI is available on Google Play Store and Apple App Store. Please update solely from your official app store—SBI never sends `.apk` files via WhatsApp or SMS.",
+      "normalized_text": "SBI Alert: A new version of YONO SBI is available on Google Play Store and Apple App Store. Please update solely from your official app store—SBI never sends `.apk` files via WhatsApp or SMS.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Authentic bank update reminder pointing solely to official app stores and warning against sideloaded APKs.",
+      "distinguishing_cues": [
+        "directs only to Google Play / App Store",
+        "no APK link",
+        "no OTP or card PIN request"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-018",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        31
+      ],
+      "channel": "sms",
+      "language": "hi",
+      "text": "परिवहन ई-चालान सूचना: वाहन संख्या DL01XX1234 का चालान देखने या जमा करने के लिए केवल आधिकारिक वेबसाइट hxxps://echallan[.]parivahan[.]gov[.]in का उपयोग करें। व्हाट्सएप से कोई एपीके फाइल डाउनलोड न करें।",
+      "normalized_text": "परिवहन ई-चालान सूचना: वाहन संख्या DL01XX1234 का चालान देखने या जमा करने के लिए केवल आधिकारिक वेबसाइट <URL> का उपयोग करें। व्हाट्सएप से कोई एपीके फाइल डाउनलोड न करें।",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official .gov.in traffic challan notice warning citizens against WhatsApp APKs.",
+      "distinguishing_cues": [
+        "आधिकारिक .gov.in पोर्टल",
+        "एपीके फाइल से सावधान रहने की चेतावनी",
+        "कोई निजी भुगतान लिंक नहीं"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-019",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        32,
+        36
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Google Security Notice: You signed in on a new Linux laptop in Pune. If this was you, no action is needed. To review devices, open myaccount[.]google[.]com directly in your browser rather than clicking email buttons.",
+      "normalized_text": "Google Security Notice: You signed in on a new Linux laptop in Pune. If this was you, no action is needed. To review devices, open <URL> directly in your browser rather than clicking email buttons.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".google.com"
+        ],
+        "url_cues": [
+          "brand_lookalike_domain"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Standard security alert instructing user to navigate directly to official account settings rather than clicking a phishing popup.",
+      "distinguishing_cues": [
+        "advises manual navigation instead of link clicks",
+        "no password or OTP form",
+        "no deadline threat"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-020",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        33
+      ],
+      "channel": "browser_popup",
+      "language": "en",
+      "text": "Chrome Update Ready: Click Relaunch inside Chrome Settings -> About Chrome to apply the latest security patch automatically. No external website download or Terminal/PowerShell command is required.",
+      "normalized_text": "Chrome Update Ready: Click Relaunch inside Chrome Settings -> About Chrome to apply the latest security patch automatically. No external website download or Terminal/PowerShell command is required.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Built-in browser update notice requiring zero clipboard commands, Win+R, or PowerShell execution.",
+      "distinguishing_cues": [
+        "in-browser settings update",
+        "no Win+R or Ctrl+V instruction",
+        "no external command copy-paste"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P2-021",
+      "category": "upi_transaction",
+      "resembles_scam_ids": [
+        34
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "HDFC Bank UPI: Rs. 15,000.00 has been CREDITED to your A/c XX4821 from RAHUL KUMAR via UPI Ref 412985012345. You do not need to scan any QR code or enter your UPI PIN to receive funds.",
+      "normalized_text": "HDFC Bank UPI: <AMOUNT> has been CREDITED to your A/c <ID> from RAHUL KUMAR via UPI Ref <ID>. You do not need to scan any QR code or enter your UPI PIN to receive funds.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": true
+      },
+      "why_benign": "Genuine incoming UPI credit notification confirming money is already credited without any QR scan or PIN entry.",
+      "distinguishing_cues": [
+        "actual credit confirmation with ref no",
+        "no QR scan or UPI PIN required",
+        "no action link"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-022",
+      "category": "upi_transaction",
+      "resembles_scam_ids": [
+        34
+      ],
+      "channel": "whatsapp",
+      "language": "hinglish",
+      "text": "UPI Safety Tip: OLX ya Facebook Marketplace par saman bechte samay buyer se seedha UPI ID ya phone number par payment lein. Paise receive karne ke liye kabhi QR scan ya UPI PIN enter mat karein.",
+      "normalized_text": "UPI Safety Tip: OLX ya Facebook Marketplace par saman bechte samay buyer se seedha UPI ID ya phone number par payment lein. Paise receive karne ke liye kabhi QR scan ya UPI PIN enter mat karein.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": true
+      },
+      "why_benign": "Educational UPI safety reminder explaining why sellers should never scan a buyer’s QR code.",
+      "distinguishing_cues": [
+        "safety guidance",
+        "no QR link or payment demand",
+        "warns against entering PIN to receive"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-023",
+      "category": "investment_tax",
+      "resembles_scam_ids": [
+        35
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Vendor Onboarding Update: As discussed on our video call with your Procurement Head, we have submitted our signed bank-change request and cancelled cheque on your official supplier portal. Please call our registered landline to confirm before updating master records.",
+      "normalized_text": "Vendor Onboarding Update: As discussed on our video call with your Procurement Head, we have submitted our signed bank-change request and cancelled cheque on your official supplier portal. Please call our registered landline to confirm before updating master records.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Follows formal vendor-portal documentation and explicitly requests out-of-band phone verification on a registered landline.",
+      "distinguishing_cues": [
+        "explicitly requests phone verification",
+        "uses official supplier portal",
+        "no bypass or secrecy pressure"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P2-024",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        36,
+        37
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Airport Wi-Fi Guide: Connect to Official_DEL_Airport_WiFi and enter your boarding pass mobile number to receive a one-time Wi-Fi SMS passcode. Never enter your Gmail, social, or netbanking passwords on any public hotspot login page.",
+      "normalized_text": "Airport Wi-Fi Guide: Connect to Official_DEL_Airport_WiFi and enter your boarding pass mobile number to receive a one-time Wi-Fi SMS passcode. Never enter your Gmail, social, or netbanking passwords on any public hotspot login page.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Standard airport kiosk SMS-OTP hotspot instructions explicitly warning against entering personal email or bank passwords.",
+      "distinguishing_cues": [
+        "uses simple mobile number voucher",
+        "explicitly warns against Gmail/bank logins",
+        "no profile or APK download"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-025",
+      "category": "telecom_kyc",
+      "resembles_scam_ids": [
+        38
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Your WhatsApp code: 482-916. You can also tap on this official app notification to verify your number. Never share this code with anyone, even if someone claims to be WhatsApp Support.",
+      "normalized_text": "Your WhatsApp code: 482-916. You can also tap on this official app notification to verify your number. Never share this code with anyone, even if someone claims to be WhatsApp Support.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Standard automatic registration SMS generated when the user themselves sets up WhatsApp, warning never to share the code.",
+      "distinguishing_cues": [
+        "automatic registration notice",
+        "warns never to share code",
+        "no caller demanding OTP"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-026",
+      "category": "telecom_kyc",
+      "resembles_scam_ids": [
+        38,
+        39
+      ],
+      "channel": "whatsapp",
+      "language": "hinglish",
+      "text": "Hi beta, maine apna purana number change karke naya SIM liya hai—aaj shaam ghar aake chai pe baat karte hain. Paise wagairah ki koi baat nahi hai, bas naya number save kar lena.",
+      "normalized_text": "Hi beta, maine apna purana number change karke naya SIM liya hai—aaj shaam ghar aake chai pe baat karte hain. Paise wagairah ki koi baat nahi hai, bas naya number save kar lena.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Ordinary number-change message from a relative inviting in-person meetup with zero urgent money, gift-card, or secrecy request.",
+      "distinguishing_cues": [
+        "zero money or OTP request",
+        "proposes normal in-person meeting",
+        "no urgency or secrecy"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P2-027",
+      "category": "police_legal_notice",
+      "resembles_scam_ids": [
+        39,
+        40
+      ],
+      "channel": "instagram_dm",
+      "language": "hi",
+      "text": "नमस्ते, आपके नाम से एक नकली इंस्टाग्राम अकाउंट बना हुआ दिखा था जिसे मैंने खुद रिपोर्ट कर दिया है। आप भी अपनी प्रोफाइल प्राइवेट कर लें; मैंने किसी तरह का कोई पैसा या लिंक नहीं मांगा है।",
+      "normalized_text": "नमस्ते, आपके नाम से एक नकली इंस्टाग्राम अकाउंट बना हुआ दिखा था जिसे मैंने खुद रिपोर्ट कर दिया है। आप भी अपनी प्रोफाइल प्राइवेट कर लें; मैंने किसी तरह का कोई पैसा या लिंक नहीं मांगा है।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Helpful alert from a genuine contact warning about an impersonation account with zero money, link, or extortion demand.",
+      "distinguishing_cues": [
+        "कोई पैसे या लिंक की मांग नहीं",
+        "गोपनीयता बढ़ाने की सलाह",
+        "कोई धमकी नहीं"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-028",
+      "category": "utility_bill",
+      "resembles_scam_ids": [
+        31,
+        34
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "BSES Rajdhani Bill Alert: Your electricity bill of Rs. 3,180 for CA 102938475 is due on 22 May 2026. Pay securely inside the official BSES app or any BBPS-enabled UPI app. No APK download or urgent QR scan is required.",
+      "normalized_text": "BSES Rajdhani Bill Alert: Your electricity bill of <AMOUNT> for CA 102938475 is due on 22 May 2026. Pay securely inside the official BSES app or any BBPS-enabled UPI app. No APK download or urgent QR scan is required.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Calm advance due-date reminder directing users to official BBPS/utility apps without same-night disconnection threats or APKs.",
+      "distinguishing_cues": [
+        "advance due date notice",
+        "directs to official BBPS apps",
+        "no APK or tonight disconnection threat"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P2-029",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        35,
+        36
+      ],
+      "channel": "email",
+      "language": "hi",
+      "text": "आईसीआईसीआई बैंक सूचना: हमारी नेटबैंकिंग प्रणाली का नियमित रखरखाव रविवार रात 1 बजे से 3 बजे तक रहेगा। इस दौरान किसी लिंक पर लॉगिन या ओटीपी सत्यापन करने की आवश्यकता नहीं है।",
+      "normalized_text": "आईसीआईसीआई बैंक सूचना: हमारी नेटबैंकिंग प्रणाली का नियमित रखरखाव रविवार रात 1 बजे से 3 बजे तक रहेगा। इस दौरान किसी लिंक पर लॉगिन या ओटीपी सत्यापन करने की आवश्यकता नहीं है।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Legitimate scheduled maintenance notice requiring zero user login, link clicks, or OTP entry.",
+      "distinguishing_cues": [
+        "कोई लिंक या लॉगिन मांग नहीं",
+        "कोई ओटीपी या पिन नहीं",
+        "पूर्व सूचना"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P2-030",
+      "category": "job_offer",
+      "resembles_scam_ids": [
+        22,
+        23,
+        25
+      ],
+      "channel": "whatsapp",
+      "language": "hi",
+      "text": "रोजगार समाचार अपडेट: सरकारी और निजी क्षेत्र की वैध भर्तियों की जानकारी केवल आधिकारिक रोजगार पोर्टल और कंपनी करियर पेज से देखें; किसी भी इंटरव्यू या प्रशिक्षण के लिए अग्रिम शुल्क न दें।",
+      "normalized_text": "रोजगार समाचार अपडेट: सरकारी और निजी क्षेत्र की वैध भर्तियों की जानकारी केवल आधिकारिक रोजगार पोर्टल और कंपनी करियर पेज से देखें; किसी भी इंटरव्यू या प्रशिक्षण के लिए अग्रिम शुल्क न दें।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Public employment awareness advisory reminding candidates never to pay advance training or interview fees.",
+      "distinguishing_cues": [
+        "अग्रिम शुल्क न देने की सलाह",
+        "आधिकारिक पोर्टल का उल्लेख",
+        "कोई भुगतान लिंक नहीं"
+      ],
+      "split": "calib_hn"
+    }
+  ]
+}

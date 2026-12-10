@@ -9,7 +9,7 @@
 
 | Task ID | Feature / Description | Assigned To | Status | Target Files / Scope | Branch / Session | Started At | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| *(None currently active)* | Ready for next task | — | `IDLE` | — | — | — | All foundational rules and feature specs initialized. |
+| *(None currently active)* | Ready for next task | — | `IDLE` | — | — | — | Unified 1–78 dataset, embedding corpus, and Android runtime bundle completed (`TASK-002`). |
 
 ---
 
@@ -18,6 +18,7 @@
 | Task ID | Feature / Description | Completed By | Completed At | Final Commit / Pull Request | Summary |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **TASK-001** | [Agent Operating Rules & Protocols](file:///c:/Users/anshul%20prajapati/OneDrive/Desktop/Snoopy/AGENTS.md) | `anshul_prajapati` | 2026-10-14 22:35 | Initial Rules Setup | Established foundational agent operating rules (dual-target architecture for standalone and Android Studio publishing, user prompt logging, collision prevention, feature blueprints, and session continuation protocols). |
+| **TASK-002** | [Unified 1–78 Scam Dataset & Vector-Embedding Architecture](file:///c:/Users/anshul%20prajapati/OneDrive/Desktop/Snoopy/docs/features/unified_scam_dataset_and_embeddings.md) | `anshul_prajapati` | 2026-12-11 03:07 | Unified Dataset v2.0.0 | Multi-agent style/project review, 4-part full audit, upgraded master plan, canonical completion of Scams 1–78 (`841` samples, `180` hard negatives, `1,600` runtime embedding docs), Android bundle export, and `7/7` `node:test` verification pass. |
 
 ---
 

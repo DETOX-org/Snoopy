@@ -1,0 +1,5259 @@
+{
+  "metadata": {
+    "schema_version": "2.0.0",
+    "part": 3,
+    "counts": {
+      "hard_negatives": 45,
+      "regex_patterns": 20,
+      "tactic_dictionary": 84,
+      "scam_chains": 20,
+      "scam_similarity": 153
+    },
+    "generated_at": "2026-12-10T21:25:07.863Z"
+  },
+  "hard_negatives": [
+    {
+      "hn_id": "HN-P3-01",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        44,
+        46,
+        45
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Your OTP for login is 482913. Do not share this code with anyone, including bank staff. Valid for 10 minutes.",
+      "normalized_text": "Your OTP for login is 482913. Do not share this code with anyone, including bank staff. Valid for 10 minutes.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": true
+      },
+      "why_benign": "Genuine OTP messages warn not to share and never ask you to reply with the code",
+      "distinguishing_cues": [
+        "explicit do-not-share warning",
+        "no link",
+        "valid timer only"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-02",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        44,
+        45,
+        46
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Your SBI account XXXX1234 is debited by Rs 450.00 on 10-12-26 at Amazon. If not you, call the number on the back of your card.",
+      "normalized_text": "Your SBI account <ID> is debited by <AMOUNT> on 10-12-26 at Amazon. If not you, call the number on the back of your card.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Transaction alert with no link, no request for action beyond verifying with official number",
+      "distinguishing_cues": [
+        "masked account digits",
+        "advises calling number on card back",
+        "no link"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-03",
+      "category": "courier_delivery",
+      "resembles_scam_ids": [
+        52,
+        58
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Your Amazon order #405-123 has been delivered. Rate your experience in the Amazon app.",
+      "normalized_text": "Your Amazon order #405-123 has been delivered. Rate your experience in the Amazon app.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Delivery confirmation without a fee request or link demanding payment",
+      "distinguishing_cues": [
+        "no fee request",
+        "directs inside official Amazon app"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-04",
+      "category": "utility_bill",
+      "resembles_scam_ids": [
+        45
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Reminder: Your electricity bill for November is due on 15 Dec. Pay through the official app or at the authorised centre.",
+      "normalized_text": "Reminder: Your electricity bill for November is due on 15 Dec. Pay through the official app or at the authorised centre.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Bill reminder with no disconnect threat and no unknown link or phone number",
+      "distinguishing_cues": [
+        "no disconnection threat",
+        "no unknown link or personal phone"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P3-05",
+      "category": "job_offer",
+      "resembles_scam_ids": [
+        47,
+        48
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Hi Priya, can you share the draft by 5pm? I'll review it before the client call tomorrow.",
+      "normalized_text": "Hi Priya, can you share the draft by 5pm? I'll review it before the client call tomorrow.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Normal internal request with no link, no secrecy, no payment",
+      "distinguishing_cues": [
+        "routine work email",
+        "no external login link",
+        "no secrecy or payment"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-06",
+      "category": "courier_delivery",
+      "resembles_scam_ids": [
+        20,
+        19
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Your flight 6E 234 departs at 07:45. Web check-in is open. Manage booking in the IndiGo app.",
+      "normalized_text": "Your flight 6E 234 departs at 07:45. Web check-in is open. Manage booking in the IndiGo app.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Itinerary update; no payment or credential request",
+      "distinguishing_cues": [
+        "airline itinerary update",
+        "manage in official IndiGo app"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-07",
+      "category": "upi_transaction",
+      "resembles_scam_ids": [
+        13,
+        46
+      ],
+      "channel": "whatsapp",
+      "language": "en",
+      "text": "Mom: I'm home, call when you're free.",
+      "normalized_text": "Mom: I'm home, call when you're free.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Casual family message without urgency or money request",
+      "distinguishing_cues": [
+        "casual family check-in",
+        "no urgency or money transfer"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-08",
+      "category": "upi_transaction",
+      "resembles_scam_ids": [
+        41,
+        21
+      ],
+      "channel": "whatsapp",
+      "language": "hinglish",
+      "text": "Bhai kal match dekhne chal rahe ho? Tickets maine already le liye hain.",
+      "normalized_text": "Bhai kal match dekhne chal rahe ho? Tickets maine already le liye hain.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Friend chat with no code, money or link request",
+      "distinguishing_cues": [
+        "casual friend chat",
+        "no OTP or money request"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P3-09",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        55,
+        56
+      ],
+      "channel": "whatsapp",
+      "language": "en",
+      "text": "Congratulations on your promotion! Let's celebrate this weekend.",
+      "normalized_text": "Congratulations on your promotion! Let's celebrate this weekend.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Social message that uses 'congratulations' but no prize or fee",
+      "distinguishing_cues": [
+        "personal congratulation",
+        "no prize claim or fee"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-10",
+      "category": "courier_delivery",
+      "resembles_scam_ids": [
+        52
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Your Swiggy order is on the way. Delivery partner Ravi will reach in 10 minutes.",
+      "normalized_text": "Your Swiggy order is on the way. Delivery partner Ravi will reach in 10 minutes.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Order status without payment/link",
+      "distinguishing_cues": [
+        "in-app delivery status",
+        "no payment link"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-11",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        2,
+        3,
+        54
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Your refund of Rs 799 for order #7712 has been initiated and will reflect in 5-7 working days in your original payment method.",
+      "normalized_text": "Your refund of <AMOUNT> for order #7712 has been initiated and will reflect in 5-7 working days in your original payment method.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Refund notice with no action required",
+      "distinguishing_cues": [
+        "automatic refund to original payment method",
+        "no action required"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-12",
+      "category": "job_offer",
+      "resembles_scam_ids": [
+        4,
+        5
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "We are hiring for Senior Analyst. Apply on our careers page: careers.company.com. No fees are charged at any stage of recruitment.",
+      "normalized_text": "We are hiring for Senior Analyst. Apply on our careers page: <URL>. No fees are charged at any stage of recruitment.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".company.com"
+        ],
+        "url_cues": [
+          "brand_lookalike_domain"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Job post pointing to company domain and stating no fees",
+      "distinguishing_cues": [
+        "official company careers domain",
+        "states zero recruitment fees"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P3-13",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        49
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Your challan for vehicle MH12AB1234 can be viewed on the official Parivahan portal using your vehicle number.",
+      "normalized_text": "Your challan for vehicle MH12AB1234 can be viewed on the official Parivahan portal using your vehicle number.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Informs about official portal without link or app install and no payment demand",
+      "distinguishing_cues": [
+        "directs to official Parivahan portal",
+        "no APK or payment link"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-14",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        50,
+        54
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Sale ends tonight: Up to 40% off on selected items at Myntra. Download the official app from Play Store.",
+      "normalized_text": "Sale ends tonight: Up to 40% off on selected items at Myntra. Download the official app from Play Store.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Normal sale announcement from a known brand with the official app",
+      "distinguishing_cues": [
+        "directs to official Play Store app",
+        "normal discount range"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-15",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        44
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Dear customer, your account statement for Nov is attached (password: first 4 letters of name + DOB).",
+      "normalized_text": "Dear customer, your account statement for Nov is attached (password: first 4 letters of name + DOB).",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Routine statement; typical bank practice; still verify sender",
+      "distinguishing_cues": [
+        "standard password-protected statement",
+        "no external login link"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-16",
+      "category": "investment_tax",
+      "resembles_scam_ids": [
+        48,
+        14
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Heads up: our CEO will never ask you to buy gift cards or transfer money by email. Report such requests to security@company.com.",
+      "normalized_text": "Heads up: our CEO will never ask you to buy gift cards or transfer money by email. Report such requests to <EMAIL>.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": true,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Awareness advisory mentioning fraud patterns",
+      "distinguishing_cues": [
+        "internal security awareness advisory",
+        "official company email"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P3-17",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        46,
+        44
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Please do not share your OTP with anyone. Bank officials never ask for your PIN, CVV or OTP.",
+      "normalized_text": "Please do not share your OTP with anyone. Bank officials never ask for your PIN, CVV or OTP.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": true
+      },
+      "why_benign": "Official fraud-awareness message",
+      "distinguishing_cues": [
+        "official anti-fraud awareness SMS",
+        "no link or OTP request"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-18",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        41
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Your Instagram login from a new device in Mumbai. If this was you, no action needed. If not, secure your account via Settings.",
+      "normalized_text": "Your Instagram login from a new device in Mumbai. If this was you, no action needed. If not, secure your account via Settings.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Standard security alert without suspicious links",
+      "distinguishing_cues": [
+        "directs to in-app Settings",
+        "no suspicious URL"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-19",
+      "category": "job_offer",
+      "resembles_scam_ids": [
+        47
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Meeting reminder: Project sync at 3 PM, Teams link in the calendar invite.",
+      "normalized_text": "Meeting reminder: Project sync at 3 PM, Teams link in the calendar invite.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Routine calendar message",
+      "distinguishing_cues": [
+        "normal calendar invite",
+        "no credential prompt"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-20",
+      "category": "courier_delivery",
+      "resembles_scam_ids": [
+        52
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Your parcel with tracking number 3421 5567 is out for delivery today. Track at the courier's official website.",
+      "normalized_text": "Your parcel with tracking number 3421 5567 is out for delivery today. Track at the courier's official website.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "No fee demand or link to pay",
+      "distinguishing_cues": [
+        "no fee demand",
+        "directs to official courier site"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P3-21",
+      "category": "upi_transaction",
+      "resembles_scam_ids": [
+        51
+      ],
+      "channel": "whatsapp",
+      "language": "en",
+      "text": "Just sold my old sofa on OLX! Buyer paid via bank transfer and it reflected in my account.",
+      "normalized_text": "Just sold my old sofa on OLX! Buyer paid via bank transfer and it reflected in my account.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Genuine transaction described, verified in bank account",
+      "distinguishing_cues": [
+        "verified direct bank credit",
+        "no QR scan trick"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-22",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        41
+      ],
+      "channel": "whatsapp",
+      "language": "hinglish",
+      "text": "Tera account hack ho gaya kya? Mujhe link aaya tha tere naam se. Check kar le.",
+      "normalized_text": "Tera account hack ho gaya kya? Mujhe link aaya tha tere naam se. Check kar le.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "User warning about suspected hijack (benign context)",
+      "distinguishing_cues": [
+        "friend warning about suspected hijack",
+        "no money or code request"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-23",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        44
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Your appointment with Dr. Mehta is confirmed for 12 Dec at 11:00 AM.",
+      "normalized_text": "Your appointment with Dr. Mehta is confirmed for 12 Dec at 11:00 AM.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Appointment confirmation with no link or request",
+      "distinguishing_cues": [
+        "clinic appointment confirmation",
+        "no link or payment"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-24",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        54,
+        55,
+        56
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Win free movie tickets! Official Zomato contest: participate only inside the Zomato app. T&C apply.",
+      "normalized_text": "Win free movie tickets! Official Zomato contest: participate only inside the Zomato app. T&C apply.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Contest hosted in the official app with T&C",
+      "distinguishing_cues": [
+        "contest hosted strictly inside official app",
+        "transparent T&C"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P3-25",
+      "category": "police_legal_notice",
+      "resembles_scam_ids": [
+        42
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Court hearing for case number XYZ is listed on 15 Dec. Check cause list at the district court website.",
+      "normalized_text": "Court hearing for case number XYZ is listed on 15 Dec. Check cause list at the district court website.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official notice style without payment demand",
+      "distinguishing_cues": [
+        "directs to district court cause list",
+        "no settlement fee"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-26",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        44
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Your Netflix subscription renews on 15 Dec for Rs 199. Manage your plan in the app.",
+      "normalized_text": "Your Netflix subscription renews on 15 Dec for <AMOUNT>. Manage your plan in the app.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Renewal notice; no login link demanded",
+      "distinguishing_cues": [
+        "renewal notice",
+        "manage inside official app without link"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-27",
+      "category": "upi_transaction",
+      "resembles_scam_ids": [
+        51
+      ],
+      "channel": "facebook_marketplace",
+      "language": "en",
+      "text": "Hi, I'm interested in the bike. Can we meet tomorrow to check it? I'll pay cash after test ride.",
+      "normalized_text": "Hi, I'm interested in the bike. Can we meet tomorrow to check it? I'll pay cash after test ride.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Buyer offers in-person cash after inspection",
+      "distinguishing_cues": [
+        "in-person inspection",
+        "cash after test ride"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-28",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        53
+      ],
+      "channel": "email",
+      "language": "en",
+      "text": "Thanks for your review! Your feedback helps other customers.",
+      "normalized_text": "Thanks for your review! Your feedback helps other customers.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Normal review thank-you with no incentive",
+      "distinguishing_cues": [
+        "post-review thank-you",
+        "no paid review incentive"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P3-29",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        45,
+        44
+      ],
+      "channel": "sms",
+      "language": "en",
+      "text": "Reminder: Your credit card payment of Rs 5,200 is due on 18 Dec. Pay via the official app.",
+      "normalized_text": "Reminder: Your credit card payment of <AMOUNT> is due on 18 Dec. Pay via the official app.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Reminder with no link",
+      "distinguishing_cues": [
+        "card due reminder",
+        "pay via official app with no link"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-30",
+      "category": "government_notice",
+      "resembles_scam_ids": [
+        49
+      ],
+      "channel": "sms",
+      "language": "hi",
+      "text": "ट्रैफिक चालान की जानकारी के लिए अधिकृत वेबसाइट parivahan.gov.in पर जाएँ।",
+      "normalized_text": "ट्रैफिक चालान की जानकारी के लिए अधिकृत वेबसाइट <URL> पर जाएँ।",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Directs to official domain; no payment request",
+      "distinguishing_cues": [
+        "official parivahan.gov.in domain",
+        "no payment link"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-31",
+      "category": "upi_transaction",
+      "resembles_scam_ids": [
+        54
+      ],
+      "channel": "other",
+      "language": "en",
+      "text": "Your cashback of Rs 50 has been credited to your Paytm wallet for your last transaction.",
+      "normalized_text": "Your cashback of <AMOUNT> has been credited to your Paytm wallet for your last transaction.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Reward already credited, no action asked",
+      "distinguishing_cues": [
+        "cashback already credited",
+        "no action asked"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-32",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        44,
+        46
+      ],
+      "channel": "sms",
+      "language": "hinglish",
+      "text": "Aapka login OTP 394812 hai. Yeh code kisi ke saath bhi share na karein, bank staff bhi kabhi OTP nahi poochta.",
+      "normalized_text": "Aapka login OTP <OTP> hai. Yeh code kisi ke saath bhi share na karein, bank staff bhi kabhi OTP nahi poochta.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": true
+      },
+      "why_benign": "Explicitly warns never to share the OTP and contains no link or callback number.",
+      "distinguishing_cues": [
+        "explicit anti-sharing warning",
+        "no external link",
+        "no callback number"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-33",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        44,
+        46
+      ],
+      "channel": "sms",
+      "language": "hi",
+      "text": "आपका नेटबैंकिंग लॉगिन ओटीपी 518294 है। कृपया यह कोड किसी के साथ साझा न करें; बैंक कर्मचारी कभी ओटीपी नहीं मांगते।",
+      "normalized_text": "आपका नेटबैंकिंग लॉगिन ओटीपी 518294 है। कृपया यह कोड किसी के साथ साझा न करें; बैंक कर्मचारी कभी ओटीपी नहीं मांगते।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Standard bank OTP alert in Hindi warning the user never to share the code.",
+      "distinguishing_cues": [
+        "anti-sharing warning in Hindi",
+        "no phishing link",
+        "no callback number"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-34",
+      "category": "utility_bill",
+      "resembles_scam_ids": [
+        45
+      ],
+      "channel": "sms",
+      "language": "hinglish",
+      "text": "Namaste, aapka November mahine ka bijli bill Rs 1,840 tayyar hai. Kripya official DISCOM app ya authorized counter par bhugtan karein.",
+      "normalized_text": "Namaste, aapka November mahine ka bijli bill <AMOUNT> tayyar hai. Kripya official DISCOM app ya authorized counter par bhugtan karein.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Normal utility billing reminder with no disconnection threat, no APK link, and no personal mobile number.",
+      "distinguishing_cues": [
+        "no disconnection threat",
+        "directs to official app/counter",
+        "no personal mobile number"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-35",
+      "category": "utility_bill",
+      "resembles_scam_ids": [
+        45
+      ],
+      "channel": "sms",
+      "language": "hi",
+      "text": "प्रिय उपभोक्ता, आपका बिजली बिल 1,840 रुपये 18 दिसंबर तक देय है। कृपया केवल आधिकारिक बिजली वितरण ऐप या केंद्र पर भुगतान करें।",
+      "normalized_text": "प्रिय उपभोक्ता, आपका बिजली बिल 1,840 रुपये 18 दिसंबर तक देय है। कृपया केवल आधिकारिक बिजली वितरण ऐप या केंद्र पर भुगतान करें।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official bill reminder in Hindi without urgent disconnection threat or suspicious links.",
+      "distinguishing_cues": [
+        "no tonight disconnection threat",
+        "no unknown URL",
+        "directs to official channel"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P3-36",
+      "category": "courier_delivery",
+      "resembles_scam_ids": [
+        52,
+        58
+      ],
+      "channel": "sms",
+      "language": "hinglish",
+      "text": "Aapka order #405-8821 aaj deliver hone wala hai. Status dekhne ke liye sirf official shopping app kholein, koi extra charge nahi hai.",
+      "normalized_text": "Aapka order #405-8821 aaj deliver hone wala hai. Status dekhne ke liye sirf official shopping app kholein, koi extra charge nahi hai.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Delivery update stating zero extra fees and directing to the official app without an external URL.",
+      "distinguishing_cues": [
+        "explicitly zero extra fee",
+        "no short URL",
+        "directs to official app"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-37",
+      "category": "courier_delivery",
+      "resembles_scam_ids": [
+        52,
+        58
+      ],
+      "channel": "sms",
+      "language": "hi",
+      "text": "आपका पार्सल आज डिलीवरी के लिए निकल चुका है। कृपया डिलीवरी स्थिति की जांच केवल आधिकारिक कूरियर ऐप या वेबसाइट पर करें।",
+      "normalized_text": "आपका पार्सल आज डिलीवरी के लिए निकल चुका है। कृपया डिलीवरी स्थिति की जांच केवल आधिकारिक कूरियर ऐप या वेबसाइट पर करें।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Legitimate parcel out-for-delivery notification with no fee demand or third-party link.",
+      "distinguishing_cues": [
+        "no redelivery fee requested",
+        "no suspicious URL",
+        "no card details asked"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-38",
+      "category": "upi_transaction",
+      "resembles_scam_ids": [
+        51,
+        54
+      ],
+      "channel": "other",
+      "language": "hinglish",
+      "text": "Badhai ho! Aapke pichle bill payment par Rs 50 cashback aapke UPI bank account mein seedha credit ho chuka hai.",
+      "normalized_text": "Badhai ho! Aapke pichle bill payment par <AMOUNT> cashback aapke UPI bank account mein seedha credit ho chuka hai.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Confirms cashback already credited; asks for zero PIN, QR scan, or forwarding.",
+      "distinguishing_cues": [
+        "already credited",
+        "no UPI PIN or QR requested",
+        "no forwarding required"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P3-39",
+      "category": "upi_transaction",
+      "resembles_scam_ids": [
+        51,
+        54
+      ],
+      "channel": "whatsapp",
+      "language": "hi",
+      "text": "मैंने आपका सोफा देखा, कल शाम को नकद या सीधे बैंक ट्रांसफर से भुगतान करके घर से ले जाऊंगा। कोई क्यूआर कोड नहीं भेजूंगा।",
+      "normalized_text": "मैंने आपका सोफा देखा, कल शाम को नकद या सीधे बैंक ट्रांसफर से भुगतान करके घर से ले जाऊंगा। कोई क्यूआर कोड नहीं भेजूंगा।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Normal marketplace buyer offering in-person inspection and direct payment without QR tricks.",
+      "distinguishing_cues": [
+        "in-person inspection offered",
+        "no QR collect trick",
+        "no remote screen share"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-40",
+      "category": "police_legal_notice",
+      "resembles_scam_ids": [
+        42
+      ],
+      "channel": "email",
+      "language": "hinglish",
+      "text": "Case number 112/2026 ki agali sunwai 20 Dec ko District Court mein hai. Cause list official ecourts.gov.in par dekhein.",
+      "normalized_text": "Case number 112/2026 ki agali sunwai 20 Dec ko District Court mein hai. Cause list official <URL> par dekhein.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Points to official .gov.in eCourts portal without UPI settlement demands or arrest threats.",
+      "distinguishing_cues": [
+        "official .gov.in portal",
+        "no settlement payment demand",
+        "no secrecy or arrest threat"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-41",
+      "category": "police_legal_notice",
+      "resembles_scam_ids": [
+        42,
+        49
+      ],
+      "channel": "sms",
+      "language": "hi",
+      "text": "वाहन चालान या न्यायालय की तारीख की जानकारी केवल आधिकारिक वेबसाइट parivahan.gov.in या ecourts.gov.in पर ही देखें।",
+      "normalized_text": "वाहन चालान या न्यायालय की तारीख की जानकारी केवल आधिकारिक वेबसाइट <URL> या <URL> पर ही देखें।",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official awareness/guidance message pointing only to .gov.in portals with no APK or payment request.",
+      "distinguishing_cues": [
+        "official .gov.in domains",
+        "no APK download",
+        "no payment demand"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P3-42",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        50,
+        54,
+        58
+      ],
+      "channel": "email",
+      "language": "hinglish",
+      "text": "Aapke order #7712 ka Rs 799 refund approve ho gaya hai aur 5-7 working days mein original bank/card mein aa jayega. Koi link click na karein.",
+      "normalized_text": "Aapke order #7712 ka <AMOUNT> refund approve ho gaya hai aur 5-7 working days mein original bank/card mein aa jayega. Koi link click na karein.",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": true,
+        "has_otp": false
+      },
+      "why_benign": "Legitimate refund confirmation requiring zero action, zero UPI PIN, and zero links.",
+      "distinguishing_cues": [
+        "returns automatically to source",
+        "no action or PIN required",
+        "no external URL"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-43",
+      "category": "ecommerce_refund",
+      "resembles_scam_ids": [
+        50,
+        57,
+        58
+      ],
+      "channel": "email",
+      "language": "hi",
+      "text": "आपके ऑर्डर #7712 का 799 रुपये का रिफंड शुरू कर दिया गया है और 5-7 कार्यदिवसों में आपके मूल भुगतान माध्यम में आ जाएगा।",
+      "normalized_text": "आपके ऑर्डर #7712 का 799 रुपये का रिफंड शुरू कर दिया गया है और 5-7 कार्यदिवसों में आपके मूल भुगतान माध्यम में आ जाएगा।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Standard automated refund notification in Hindi requiring no link click or fee.",
+      "distinguishing_cues": [
+        "automatic source-account refund",
+        "no PIN or QR asked",
+        "no extra shipping fee"
+      ],
+      "split": "held_out_synthetic"
+    },
+    {
+      "hn_id": "HN-P3-44",
+      "category": "investment_tax",
+      "resembles_scam_ids": [
+        45,
+        44
+      ],
+      "channel": "email",
+      "language": "hinglish",
+      "text": "Income Tax Department advisory: Apna refund status sirf official incometax.gov.in par login karke check karein, kisi SMS link par nahi.",
+      "normalized_text": "Income Tax Department advisory: Apna refund status sirf official <URL> par login karke check karein, kisi SMS link par nahi.",
+      "extracted_features": {
+        "has_url": true,
+        "url_tlds": [
+          ".gov.in"
+        ],
+        "url_cues": [
+          "official_gov_tld"
+        ],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Official tax awareness advisory pointing to .gov.in and warning against SMS links.",
+      "distinguishing_cues": [
+        "official .gov.in domain",
+        "warns against SMS links",
+        "no bank details requested"
+      ],
+      "split": "calib_hn"
+    },
+    {
+      "hn_id": "HN-P3-45",
+      "category": "banking_otp",
+      "resembles_scam_ids": [
+        41,
+        47,
+        48
+      ],
+      "channel": "email",
+      "language": "hi",
+      "text": "सुरक्षा सूचना: आपके इंस्टाग्राम अकाउंट में नए डिवाइस से लॉगिन हुआ है। यदि यह आपने नहीं किया है, तो सीधे ऐप की सेटिंग्स में जाकर पासवर्ड बदलें।",
+      "normalized_text": "सुरक्षा सूचना: आपके इंस्टाग्राम अकाउंट में नए डिवाइस से लॉगिन हुआ है। यदि यह आपने नहीं किया है, तो सीधे ऐप की सेटिंग्स में जाकर पासवर्ड बदलें।",
+      "extracted_features": {
+        "has_url": false,
+        "url_tlds": [],
+        "url_cues": [],
+        "has_phone": false,
+        "has_upi": false,
+        "has_email": false,
+        "has_amount": false,
+        "has_otp": false
+      },
+      "why_benign": "Standard platform security alert instructing user to use in-app Settings with no external link.",
+      "distinguishing_cues": [
+        "directs to in-app Settings",
+        "no external login URL",
+        "no OTP request"
+      ],
+      "split": "calib_hn"
+    }
+  ],
+  "regex_patterns": [
+    {
+      "pattern_id": "RX-P3-01",
+      "name": "url_shortener",
+      "pattern": "(?:bit(?:\\.|\\[\\.\\]|\\(\\.\\))ly|tinyurl(?:\\.|\\[\\.\\]|\\(\\.\\))com|t(?:\\.|\\[\\.\\]|\\(\\.\\))co|rb(?:\\.|\\[\\.\\]|\\(\\.\\))gy|cutt(?:\\.|\\[\\.\\]|\\(\\.\\))ly|goo(?:\\.|\\[\\.\\]|\\(\\.\\))gl)/\\S+",
+      "flags": "i",
+      "signal_type": "url_shortener",
+      "weight": 0.15,
+      "applies_to_scam_ids": [
+        44,
+        45,
+        49,
+        52,
+        54
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$"
+      ],
+      "description": "Shortened link hiding destination"
+    },
+    {
+      "pattern_id": "RX-P3-02",
+      "name": "suspicious_tld_url",
+      "pattern": "(?:https?|hxxps?)://\\S+(?:\\.|\\[\\.\\]|\\(\\.\\))(top|xyz|shop|icu|click|vip|buzz|cfd|sbs)\\b",
+      "flags": "i",
+      "signal_type": "suspicious_tld_url",
+      "weight": 0.15,
+      "applies_to_scam_ids": [
+        44,
+        45,
+        49,
+        50,
+        54,
+        55,
+        56
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "\\.ac\\.in$"
+      ],
+      "description": "Cheap TLD often used by throwaway scam domains"
+    },
+    {
+      "pattern_id": "RX-P3-03",
+      "name": "apk_link",
+      "pattern": "\\.apk\\b|install (this|the|our)\\s+(\\w+\\s+)?app|download (this|the)\\s+(\\w+\\s+)?(app|apk)\\s+(to|and|so)",
+      "flags": "i",
+      "signal_type": "apk_link",
+      "weight": 0.2,
+      "applies_to_scam_ids": [
+        45,
+        46,
+        49,
+        51
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "APK or app install request in a message"
+    },
+    {
+      "pattern_id": "RX-P3-04",
+      "name": "otp_ask",
+      "pattern": "(?<!not )(?<!never )(?<!n't )(?<!mat )\\b(share|send|tell|give|forward|bhej|bata)\\w*\\s.{0,25}(otp|code|pin|cvv)",
+      "flags": "i",
+      "signal_type": "otp_ask",
+      "weight": 0.25,
+      "applies_to_scam_ids": [
+        41,
+        44,
+        46,
+        51,
+        56
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Asks victim to share OTP/code/PIN"
+    },
+    {
+      "pattern_id": "RX-P3-05",
+      "name": "pin_to_receive",
+      "pattern": "(enter|daal|dalo|daalo)\\w*\\s.{0,15}(upi )?pin.{0,30}(receive|paise aayenge|get money)",
+      "flags": "i",
+      "signal_type": "pin_to_receive",
+      "weight": 0.25,
+      "applies_to_scam_ids": [
+        51,
+        54
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "UPI PIN requested to receive money (never legitimate)"
+    },
+    {
+      "pattern_id": "RX-P3-06",
+      "name": "scan_qr_receive",
+      "pattern": "scan.{0,20}qr.{0,30}(receive|get|paise)",
+      "flags": "i",
+      "signal_type": "scan_qr_receive",
+      "weight": 0.25,
+      "applies_to_scam_ids": [
+        51,
+        54,
+        44
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "QR scan to receive money (never legitimate)"
+    },
+    {
+      "pattern_id": "RX-P3-07",
+      "name": "stay_on_call",
+      "pattern": "(do not|don't|mat|na)\\s*(disconnect|cut|kaat\\w*)\\s*(the )?(call|phone)?",
+      "flags": "i",
+      "signal_type": "stay_on_call",
+      "weight": 0.2,
+      "applies_to_scam_ids": [
+        46,
+        7
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Asks to remain on the line"
+    },
+    {
+      "pattern_id": "RX-P3-08",
+      "name": "secrecy_phrase",
+      "pattern": "(do not|don't|mat)\\s*(tell|inform|bata\\w*)\\s.{0,25}(anyone|anybody|kisi ko|family|mom|dad)|keep (this )?(confidential|secret)|between us",
+      "flags": "i",
+      "signal_type": "secrecy_phrase",
+      "weight": 0.2,
+      "applies_to_scam_ids": [
+        42,
+        46,
+        48,
+        55
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Secrecy demand"
+    },
+    {
+      "pattern_id": "RX-P3-09",
+      "name": "deadline_phrase",
+      "pattern": "within\\s+\\d+\\s*(hours?|hrs?|minutes?)|(tonight|today)\\s+(only|itself)|24\\s*ghante",
+      "flags": "i",
+      "signal_type": "deadline_phrase",
+      "weight": 0.1,
+      "applies_to_scam_ids": [
+        41,
+        42,
+        44,
+        45,
+        49,
+        52,
+        55
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Hard deadline language"
+    },
+    {
+      "pattern_id": "RX-P3-10",
+      "name": "fee_to_release",
+      "pattern": "(pay|bhar\\w*|jama\\s*kar\\w*|send)\\s.{0,20}(fee|tax|gst|charges?|duty).{0,25}(release|claim|prize|parcel|inaam|ship)",
+      "flags": "i",
+      "signal_type": "fee_to_release",
+      "weight": 0.25,
+      "applies_to_scam_ids": [
+        50,
+        52,
+        55,
+        58
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Fee demanded to release a prize/parcel/order"
+    },
+    {
+      "pattern_id": "RX-P3-11",
+      "name": "crypto_ransom",
+      "pattern": "(bitcoin|btc|monero|usdt).{0,40}(wallet|pay|within)|files? (have been|are) encrypted",
+      "flags": "i",
+      "signal_type": "crypto_ransom",
+      "weight": 0.25,
+      "applies_to_scam_ids": [
+        43
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Ransom/crypto demand"
+    },
+    {
+      "pattern_id": "RX-P3-12",
+      "name": "forward_to_n",
+      "pattern": "forward.{0,25}(\\d+|ten|five)\\s*(friends|groups|contacts|doston)",
+      "flags": "i",
+      "signal_type": "forward_to_n",
+      "weight": 0.2,
+      "applies_to_scam_ids": [
+        54,
+        56
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Viral forwarding to claim reward"
+    },
+    {
+      "pattern_id": "RX-P3-13",
+      "name": "lottery_phrase",
+      "pattern": "(you|aap\\w*)\\s.{0,20}(won|jeet\\w*|selected).{0,30}(lakh|lottery|lucky draw|prize|iphone|inaam)",
+      "flags": "i",
+      "signal_type": "lottery_phrase",
+      "weight": 0.2,
+      "applies_to_scam_ids": [
+        55,
+        56
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Unsolicited prize announcement"
+    },
+    {
+      "pattern_id": "RX-P3-14",
+      "name": "legal_threat",
+      "pattern": "\\b(arrest|warrant|fir|giraftari)\\b|case (is |no\\.? ?\\S+ )?(has been )?(filed|registered|darj)|court summons",
+      "flags": "i",
+      "signal_type": "legal_threat",
+      "weight": 0.15,
+      "applies_to_scam_ids": [
+        42,
+        7,
+        8,
+        52
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Legal threat words"
+    },
+    {
+      "pattern_id": "RX-P3-15",
+      "name": "new_beneficiary",
+      "pattern": "(new|changed|updated)\\s+(bank|beneficiary|account)\\s+(details|number)",
+      "flags": "i",
+      "signal_type": "new_beneficiary",
+      "weight": 0.2,
+      "applies_to_scam_ids": [
+        12,
+        48
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Beneficiary change request"
+    },
+    {
+      "pattern_id": "RX-P3-16",
+      "name": "no_bill_original",
+      "pattern": "(first|master)\\s*copy|no bill|bill nahi|aaa quality|100\\s*%\\s*original",
+      "flags": "i",
+      "signal_type": "no_bill_original",
+      "weight": 0.15,
+      "applies_to_scam_ids": [
+        57,
+        50
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Counterfeit admission or over-claim"
+    },
+    {
+      "pattern_id": "RX-P3-17",
+      "name": "flash_sale_prepaid",
+      "pattern": "(90|80|85|70)\\s*%\\s*off|closing down sale|only prepaid|cod (not )?available",
+      "flags": "i",
+      "signal_type": "flash_sale_prepaid",
+      "weight": 0.15,
+      "applies_to_scam_ids": [
+        50,
+        58,
+        57
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Deep discount + prepaid only"
+    },
+    {
+      "pattern_id": "RX-P3-18",
+      "name": "remote_tool",
+      "pattern": "(anydesk|teamviewer|quicksupport|rustdesk|screen\\s*share)",
+      "flags": "i",
+      "signal_type": "remote_tool",
+      "weight": 0.2,
+      "applies_to_scam_ids": [
+        11,
+        46,
+        51,
+        3
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$",
+        "parivahan\\.gov\\.in",
+        "cybercrime\\.gov\\.in"
+      ],
+      "description": "Remote access tool mentioned"
+    },
+    {
+      "pattern_id": "RX-P3-19",
+      "name": "spear_shared_doc_lure",
+      "pattern": "(?:shared\\s+(?:a\\s+)?(?:doc|document|file|sheet|contract|nda|folder)|sign\\s+in\\s+with\\s+(?:your\\s+)?(?:office|work|corporate)\\s+(?:email|credentials)|as\\s+discussed\\s+in\\s+yesterday(?:'s)?\\s+(?:meeting|sync)|sender\\s+domain\\s+(?:has|differs))",
+      "flags": "i",
+      "signal_type": "personalization_credential_lure",
+      "weight": 0.2,
+      "applies_to_scam_ids": [
+        47,
+        48,
+        44
+      ],
+      "safe_exceptions": [
+        "\\.gov\\.in$",
+        "\\.nic\\.in$"
+      ],
+      "description": "Targeted workplace lure referencing meetings or shared documents requiring corporate SSO sign-in"
+    },
+    {
+      "pattern_id": "RX-P3-20",
+      "name": "paid_fake_review_lure",
+      "pattern": "(?:(?:5[\\s-]?star|five[\\s-]?star)\\s+(?:review|rating).{0,40}(?:refund|cashback|rs\\.?|₹|pay|upi|earn)|earn\\s+(?:rs\\.?|₹)?\\s*\\d+\\s+per\\s+(?:5[\\s-]?star\\s+)?review|highly\\s+recommended!{2,}|review\\s+tasks?.{0,30}(?:deposit|security))",
+      "flags": "i",
+      "signal_type": "incentive_for_review",
+      "weight": 0.2,
+      "applies_to_scam_ids": [
+        53,
+        9
+      ],
+      "safe_exceptions": [
+        "verified\\s+purchase"
+      ],
+      "description": "Paid 5-star review recruitment, cashback-for-review, or burst review manipulation phrase"
+    }
+  ],
+  "tactic_dictionary": [
+    {
+      "tactic": "account_takeover",
+      "description": "Indicates unauthorized login, password/recovery change, or spam sent from the victim account",
+      "psychological_lever": "technical_compromise",
+      "example_cues": [
+        "recovery email changed",
+        "login alert from another city"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41,
+        44,
+        47,
+        56
+      ]
+    },
+    {
+      "tactic": "advance_fee",
+      "description": "Asks for a fee before delivering a prize/job/service",
+      "psychological_lever": "greed",
+      "example_cues": [
+        "pay GST before release",
+        "processing fee for prize"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        55,
+        56
+      ]
+    },
+    {
+      "tactic": "advance_payment",
+      "description": "Demands upfront payment before dispatch without escrow or cash-on-delivery protection",
+      "psychological_lever": "urgency",
+      "example_cues": [
+        "advance payment required to book",
+        "pay now to confirm"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        58
+      ]
+    },
+    {
+      "tactic": "advance_token",
+      "description": "Pretends to send advance/token payment",
+      "psychological_lever": "trust",
+      "example_cues": [
+        "I already sent advance",
+        "token amount paid"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        51
+      ]
+    },
+    {
+      "tactic": "ai_generated_text",
+      "description": "AI-written text to look natural",
+      "psychological_lever": "social_proof",
+      "example_cues": [
+        "overly polished uniform reviews",
+        "templated praise"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        53
+      ]
+    },
+    {
+      "tactic": "apk_install",
+      "description": "Asks to install an app/APK or remote-access tool",
+      "psychological_lever": "technical_compromise",
+      "example_cues": [
+        "download .apk file",
+        "install RTO app"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        45,
+        46,
+        49,
+        51,
+        52
+      ]
+    },
+    {
+      "tactic": "attachment_malware",
+      "description": "Malicious attachment (macros, zip, pdf)",
+      "psychological_lever": "technical_compromise",
+      "example_cues": [
+        "enable macros",
+        "Invoice_2026.zip"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        43,
+        44,
+        47,
+        49
+      ]
+    },
+    {
+      "tactic": "authority_impersonation",
+      "description": "Claims to be bank, police, court, executive, government or support",
+      "psychological_lever": "authority",
+      "example_cues": [
+        "calling from bank security",
+        "district court summons",
+        "in the army"
+      ],
+      "aliases": [
+        "authority_claim"
+      ],
+      "used_by_scam_ids": [
+        42,
+        45,
+        46,
+        47,
+        48,
+        51,
+        52,
+        55
+      ]
+    },
+    {
+      "tactic": "blocked",
+      "description": "Scammer blocks the victim on messaging or social platforms after payment or delivery date",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "seller blocked me after delivery date"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        58
+      ]
+    },
+    {
+      "tactic": "brand_impersonation",
+      "description": "Copies a known brand's name, logo or tone",
+      "psychological_lever": "trust",
+      "example_cues": [
+        "SBI Alert",
+        "Parivahan",
+        "Flipkart Diwali offer"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41,
+        44,
+        45,
+        46,
+        47,
+        49,
+        50,
+        52,
+        54,
+        55,
+        56,
+        57
+      ]
+    },
+    {
+      "tactic": "burst_timing",
+      "description": "Clusters many 5-star reviews within a short window of minutes or hours",
+      "psychological_lever": "social_proof",
+      "example_cues": [
+        "fifteen 5-star reviews appeared within one hour"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        53
+      ]
+    },
+    {
+      "tactic": "cloned_thread",
+      "description": "Replies into or copies a real conversation",
+      "psychological_lever": "trust",
+      "example_cues": [
+        "following up on yesterday sync",
+        "re: Q3 budget"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        47,
+        48
+      ]
+    },
+    {
+      "tactic": "coordinated_accounts",
+      "description": "Many accounts acting together",
+      "psychological_lever": "social_proof",
+      "example_cues": [
+        "15 five-star reviews in one hour"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        53
+      ]
+    },
+    {
+      "tactic": "counterfeit",
+      "description": "Delivers an imitation product with poor materials or misspelled branding instead of the advertised item",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "spelling mistake on logo",
+        "duplicate nikla"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        57
+      ]
+    },
+    {
+      "tactic": "counterfeit_admission",
+      "description": "Uses euphemisms such as \"first copy\", \"master copy\", or \"AAA quality\" while claiming parity with originals",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "first copy hai",
+        "AAA quality master copy"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        57
+      ]
+    },
+    {
+      "tactic": "credential_harvest",
+      "description": "Asks for login details, card data or PII on a fake page",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "sign in with office email",
+        "enter card number and OTP"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41,
+        44,
+        45,
+        47,
+        49,
+        52,
+        56
+      ]
+    },
+    {
+      "tactic": "crypto_payment",
+      "description": "Demands payment in cryptocurrency",
+      "psychological_lever": "fear",
+      "example_cues": [
+        "pay 0.5 BTC to wallet",
+        "bitcoin mein payment"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        43
+      ]
+    },
+    {
+      "tactic": "curiosity",
+      "description": "Baits the recipient with shocking or personal curiosity hooks such as \"is this you in this video?\"",
+      "psychological_lever": "curiosity",
+      "example_cues": [
+        "is this you in this video??",
+        "see who viewed your profile"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41
+      ]
+    },
+    {
+      "tactic": "data_harvest",
+      "description": "Collects personal data via surveys/forms",
+      "psychological_lever": "greed",
+      "example_cues": [
+        "complete 2-minute survey",
+        "enter bank details"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        54
+      ]
+    },
+    {
+      "tactic": "data_theft_threat",
+      "description": "Threatens to leak stolen data",
+      "psychological_lever": "fear",
+      "example_cues": [
+        "we downloaded 800 GB",
+        "publish customer records"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        43
+      ]
+    },
+    {
+      "tactic": "deadline",
+      "description": "Explicit cut-off (24 hours, tonight, last date)",
+      "psychological_lever": "urgency",
+      "example_cues": [
+        "within 24 hours",
+        "aakhri tareekh aaj hai"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41,
+        42,
+        43,
+        49
+      ]
+    },
+    {
+      "tactic": "delay_excuse",
+      "description": "Gives repeated shipping, high-demand, or 15–30 day refund delay excuses to stall chargebacks",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "delayed due to high demand",
+        "refund after 15-30 working days"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        58
+      ]
+    },
+    {
+      "tactic": "deposit_request",
+      "description": "Asks the target to deposit upfront security money to unlock higher-paying review or job tasks",
+      "psychological_lever": "greed",
+      "example_cues": [
+        "deposit Rs 1,000 as security to unlock tasks"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        53
+      ]
+    },
+    {
+      "tactic": "emotional_manipulation",
+      "description": "Plays on sympathy, love, guilt or panic",
+      "psychological_lever": "trust",
+      "example_cues": [
+        "stuck at airport",
+        "card got blocked"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41
+      ]
+    },
+    {
+      "tactic": "escalation_chain",
+      "description": "Starts small then escalates to bigger scam or accusation",
+      "psychological_lever": "fear",
+      "example_cues": [
+        "connecting you to crime branch",
+        "pay customs to release"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        42,
+        50,
+        51,
+        52,
+        55,
+        58
+      ]
+    },
+    {
+      "tactic": "fake_document",
+      "description": "Forged notice, certificate, receipt or seal",
+      "psychological_lever": "authority",
+      "example_cues": [
+        "court seal PDF",
+        "winning certificate attached"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        42,
+        48,
+        55
+      ]
+    },
+    {
+      "tactic": "fake_fee",
+      "description": "Demands invented customs duty, GST, clearance, or redelivery fees to release goods or funds",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "customs charge Rs 1,200 to release",
+        "pay shipping charges"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        50,
+        52,
+        58
+      ]
+    },
+    {
+      "tactic": "fake_receipt",
+      "description": "Fake payment screenshot/receipt",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "screenshot attached as proof",
+        "order confirmed #44781"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        51,
+        58
+      ]
+    },
+    {
+      "tactic": "fake_recovery_service",
+      "description": "Offers to 'recover' the account/money for a fee",
+      "psychological_lever": "hope",
+      "example_cues": [
+        "recovered my lost money with crypto expert"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41
+      ]
+    },
+    {
+      "tactic": "fake_reviews",
+      "description": "Fabricated or coordinated reviews",
+      "psychological_lever": "social_proof",
+      "example_cues": [
+        "amazing product highly recommended!!!"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        50,
+        53,
+        57
+      ]
+    },
+    {
+      "tactic": "fake_tracking",
+      "description": "Fabricated tracking or order status page",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "tracking ID IN2026XXXX",
+        "track-order-status"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        50,
+        58
+      ]
+    },
+    {
+      "tactic": "family_emergency",
+      "description": "Fabricates an urgent crisis involving a child or relative needing immediate money",
+      "psychological_lever": "fear",
+      "example_cues": [
+        "Dad, I am in trouble",
+        "brother voice asking money urgently"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        46
+      ]
+    },
+    {
+      "tactic": "fear_threat",
+      "description": "Threatens arrest, account block, legal action, data leak or loss",
+      "psychological_lever": "fear",
+      "example_cues": [
+        "account permanently disabled",
+        "warrant will be issued"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        48,
+        49,
+        52
+      ]
+    },
+    {
+      "tactic": "file_encryption",
+      "description": "Locks or renames victim files with unfamiliar extensions such as .locked",
+      "psychological_lever": "technical_compromise",
+      "example_cues": [
+        "photos got a .locked extension",
+        "files open nahi ho rahi"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        43
+      ]
+    },
+    {
+      "tactic": "generic_greeting",
+      "description": "Uses impersonal salutations like \"Dear user\" or \"Dear customer\" despite claiming an account relationship",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "Dear user, invoice attached",
+        "Dear customer"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        44
+      ]
+    },
+    {
+      "tactic": "generic_praise",
+      "description": "Posts vague positive statements without concrete product details or verified usage",
+      "psychological_lever": "social_proof",
+      "example_cues": [
+        "Very good product. Fast delivery. Good quality."
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        53
+      ]
+    },
+    {
+      "tactic": "generic_target",
+      "description": "Mass-blasted lure containing factual mismatches proving it was not tailored to the victim",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "challan for car I do not own",
+        "did not order anything"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        49,
+        52
+      ]
+    },
+    {
+      "tactic": "gift_card",
+      "description": "Requests untraceable gift card PINs or voucher codes as payment",
+      "psychological_lever": "authority",
+      "example_cues": [
+        "gift cards khareed lo aur codes bhejo"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        48
+      ]
+    },
+    {
+      "tactic": "incentive_for_review",
+      "description": "Pays or refunds for positive reviews",
+      "psychological_lever": "greed",
+      "example_cues": [
+        "Rs 50 per 5-star review",
+        "5 star review do aur refund pao"
+      ],
+      "aliases": [
+        "refund_for_review"
+      ],
+      "used_by_scam_ids": [
+        53
+      ]
+    },
+    {
+      "tactic": "investment_pitch",
+      "description": "Promotes fabricated high-return crypto or trading schemes, often from a hijacked account",
+      "psychological_lever": "greed",
+      "example_cues": [
+        "made 60,000 in 3 days",
+        "join my crypto profit group"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41,
+        56
+      ]
+    },
+    {
+      "tactic": "ivr",
+      "description": "Uses automated interactive voice response robocalls prompting key presses to connect to fake agents",
+      "psychological_lever": "authority",
+      "example_cues": [
+        "automated call from bank",
+        "Press 1 to speak to representative"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        46
+      ]
+    },
+    {
+      "tactic": "link_click",
+      "description": "Pushes victim to open a link",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "click link below",
+        "is link par click karein"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41,
+        42,
+        44,
+        45,
+        47,
+        49,
+        50,
+        52,
+        54,
+        56
+      ]
+    },
+    {
+      "tactic": "lookalike_domain",
+      "description": "Domain/handle/email differs from real one by a few characters",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "extra letter in sender domain",
+        "username with extra underscore"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        44,
+        47,
+        48,
+        49,
+        50,
+        52,
+        56
+      ]
+    },
+    {
+      "tactic": "malware_delivery",
+      "description": "Delivers malware through files or downloads",
+      "psychological_lever": "technical_compromise",
+      "example_cues": [
+        "macro-enabled invoice",
+        "malicious download"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        43
+      ]
+    },
+    {
+      "tactic": "multi_stage_handoff",
+      "description": "Transfers victim between 'officials' to look legitimate",
+      "psychological_lever": "authority",
+      "example_cues": [
+        "connecting to senior officer"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        46
+      ]
+    },
+    {
+      "tactic": "no_bargain",
+      "description": "Fake buyer immediately accepts asking price with zero negotiation to build false eagerness",
+      "psychological_lever": "greed",
+      "example_cues": [
+        "will pay full price, no bargaining"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        51
+      ]
+    },
+    {
+      "tactic": "no_invoice",
+      "description": "Seller refuses to provide a GST tax invoice, warranty card, or official bill",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "no bill available",
+        "bill nahi milega"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        57
+      ]
+    },
+    {
+      "tactic": "no_returns",
+      "description": "Refuses returns, exchanges, or buyer disputes on discounted or branded listings",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "No returns on branded items",
+        "no return policy"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        57
+      ]
+    },
+    {
+      "tactic": "non_delivery",
+      "description": "Takes advance payment and never delivers the promised product or service",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "ordered shoes and never got them",
+        "tracking never updates"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        50,
+        58
+      ]
+    },
+    {
+      "tactic": "non_response",
+      "description": "Seller or support stops answering calls and messages immediately after receiving payment",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "seller phone nahi utha raha",
+        "support not replying"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        57
+      ]
+    },
+    {
+      "tactic": "off_platform_move",
+      "description": "Moves chat to WhatsApp/Telegram to avoid platform protections",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "contact our team on WhatsApp",
+        "DM to order"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        50,
+        51,
+        57,
+        58
+      ]
+    },
+    {
+      "tactic": "otp_request",
+      "description": "Requests OTP/PIN/verification code or asks to 'enter PIN to receive'",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "6 digit code bhej de",
+        "enter UPI PIN to receive"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41,
+        44,
+        45,
+        46,
+        49,
+        51,
+        52,
+        56
+      ]
+    },
+    {
+      "tactic": "payment_debited",
+      "description": "Reports money unexpectedly deducted from the victim account after a QR scan, PIN entry, or small fee",
+      "psychological_lever": "fear",
+      "example_cues": [
+        "Rs 9,000 got debited",
+        "bank se 8000 kat gaye"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        51,
+        52
+      ]
+    },
+    {
+      "tactic": "payment_request",
+      "description": "Direct request to send money",
+      "psychological_lever": "urgency",
+      "example_cues": [
+        "send 5000 on this UPI",
+        "pay via UPI to confirm"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41,
+        42,
+        43,
+        46,
+        47,
+        48,
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "tactic": "permission_request",
+      "description": "Coaxes users to grant high-risk SMS, contacts, or accessibility permissions to a sideloaded app",
+      "psychological_lever": "technical_compromise",
+      "example_cues": [
+        "Allow SMS, contacts and accessibility permission"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        45,
+        49
+      ]
+    },
+    {
+      "tactic": "personal_data_request",
+      "description": "Asks for Aadhaar, PAN, ID proof, address, or sensitive personal records under a false verification or prize-claim pretext",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "send ID proof to claim prize",
+        "submit PAN and bank details"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        55
+      ]
+    },
+    {
+      "tactic": "personalization",
+      "description": "Uses researched personal/work details",
+      "psychological_lever": "trust",
+      "example_cues": [
+        "Hi Priya, yesterday vendor sync",
+        "mentions real manager name"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        47,
+        48
+      ]
+    },
+    {
+      "tactic": "phone_callback",
+      "description": "Urges the recipient to call an unverified personal mobile number instead of an official helpline",
+      "psychological_lever": "urgency",
+      "example_cues": [
+        "Call 98xxxxxx45 immediately",
+        "call manager to claim"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        45,
+        55
+      ]
+    },
+    {
+      "tactic": "prepaid_only",
+      "description": "Refuses COD/protected payment",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "COD available nahi hai",
+        "prepaid orders only"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        50,
+        57,
+        58
+      ]
+    },
+    {
+      "tactic": "public_shaming",
+      "description": "Threatens to expose alleged debts, legal notices, or private photos to contacts or the public",
+      "psychological_lever": "shame",
+      "example_cues": [
+        "public disclosure of your details",
+        "share details with contacts"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        42
+      ]
+    },
+    {
+      "tactic": "qr_or_collect_request",
+      "description": "Sends QR or UPI collect request pretending it receives money",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "scan this QR to receive money",
+        "accept the collect request"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        44,
+        51,
+        54
+      ]
+    },
+    {
+      "tactic": "ransom_demand",
+      "description": "Demands money or cryptocurrency in exchange for decrypting files or restoring system access",
+      "psychological_lever": "fear",
+      "example_cues": [
+        "pay 0.5 BTC to restore files",
+        "unlock karne ke liye payment"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        43
+      ]
+    },
+    {
+      "tactic": "repetitive_wording",
+      "description": "Uses identical or copy-pasted enthusiastic phrases across multiple reviews",
+      "psychological_lever": "social_proof",
+      "example_cues": [
+        "Amazing product highly recommended!!!"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        53
+      ]
+    },
+    {
+      "tactic": "reward_lure",
+      "description": "Dangles expiring loyalty points, tax refunds, or cash bonuses to provoke hasty clicks",
+      "psychological_lever": "greed",
+      "example_cues": [
+        "reward points aaj expire ho rahe hain",
+        "tax refund approved"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        45
+      ]
+    },
+    {
+      "tactic": "scarcity",
+      "description": "Creates artificial stock or slot limits to prevent comparison shopping",
+      "psychological_lever": "urgency",
+      "example_cues": [
+        "Only 7 pieces left",
+        "first 100 people only"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        50,
+        57
+      ]
+    },
+    {
+      "tactic": "screen_share",
+      "description": "Asks for screen sharing or remote control",
+      "psychological_lever": "technical_compromise",
+      "example_cues": [
+        "install support app and tell 9 digit code",
+        "share screen to fix payment"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        46,
+        51
+      ]
+    },
+    {
+      "tactic": "secrecy",
+      "description": "Tells victim not to inform family, bank, police or colleagues",
+      "psychological_lever": "isolation",
+      "example_cues": [
+        "kisi ko mat batana",
+        "keep this confidential",
+        "do not discuss with legal team"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        42,
+        43,
+        46,
+        48,
+        55
+      ]
+    },
+    {
+      "tactic": "seller_refusal",
+      "description": "Seller denies defects or refuses refund/replacement after delivering fake or wrong items",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "seller insists it is original and refuses refund"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        57
+      ]
+    },
+    {
+      "tactic": "sender_spoofing",
+      "description": "Spoofs sender ID/caller ID",
+      "psychological_lever": "authority",
+      "example_cues": [
+        "number looked like the bank",
+        "spoofed sender ID"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        45,
+        46
+      ]
+    },
+    {
+      "tactic": "short_url",
+      "description": "Uses shortened or obscured URLs",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "bit[.]ly/reship-now",
+        "shortened tracking URL"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        45,
+        49,
+        52
+      ]
+    },
+    {
+      "tactic": "site_vanished",
+      "description": "Fraudulent storefront website or social page disappears or rebrands shortly after collecting payments",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "website band ho gayi",
+        "page is gone now"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        50,
+        58
+      ]
+    },
+    {
+      "tactic": "small_fee_hook",
+      "description": "Tiny fee used to capture card data or lower guard",
+      "psychological_lever": "deception",
+      "example_cues": [
+        "pay Rs 15 redelivery fee",
+        "pay Rs 1 to activate"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        45,
+        49,
+        52,
+        54
+      ]
+    },
+    {
+      "tactic": "social_proof",
+      "description": "Fake testimonials, reviews, winner lists",
+      "psychological_lever": "social_proof",
+      "example_cues": [
+        "I received my prize from them",
+        "winner list announced"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41,
+        50,
+        53,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "tactic": "stay_on_line",
+      "description": "Keeps victim on the call to prevent verification",
+      "psychological_lever": "isolation",
+      "example_cues": [
+        "call disconnect mat kijiye",
+        "call mat kaato"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        46
+      ]
+    },
+    {
+      "tactic": "stolen_photos",
+      "description": "Uses copied product or profile images",
+      "psychological_lever": "trust",
+      "example_cues": [
+        "official brand photos on 70% off listing"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        57
+      ]
+    },
+    {
+      "tactic": "stonewalling",
+      "description": "Discourages or blocks the buyer from contacting customer support or filing a dispute",
+      "psychological_lever": "isolation",
+      "example_cues": [
+        "Do not contact support",
+        "refuses dispute"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        58
+      ]
+    },
+    {
+      "tactic": "survey_lure",
+      "description": "Reward after answering a survey",
+      "psychological_lever": "greed",
+      "example_cues": [
+        "complete a 2-minute survey to claim cashback"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        54
+      ]
+    },
+    {
+      "tactic": "task_based_hook",
+      "description": "Moves into paid task/deposit scheme",
+      "psychological_lever": "greed",
+      "example_cues": [
+        "deposit Rs 1,000 to unlock review tasks"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        53
+      ]
+    },
+    {
+      "tactic": "too_good_to_be_true",
+      "description": "Unrealistic discount, prize or earnings",
+      "psychological_lever": "greed",
+      "example_cues": [
+        "iPhone 15 only Rs 14,999",
+        "90% off closing sale"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        50,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58
+      ]
+    },
+    {
+      "tactic": "trust_of_known_person",
+      "description": "Uses a hijacked or impersonated familiar person",
+      "psychological_lever": "trust",
+      "example_cues": [
+        "colleague asked favour",
+        "friend asking money"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41,
+        47,
+        51,
+        56
+      ]
+    },
+    {
+      "tactic": "unsolicited_prize",
+      "description": "Claims the recipient won a lottery, car, or lucky draw they never entered",
+      "psychological_lever": "greed",
+      "example_cues": [
+        "KBC lucky draw mein select hua",
+        "won a car in lucky draw"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        55
+      ]
+    },
+    {
+      "tactic": "urgency",
+      "description": "Creates time pressure so the victim acts before thinking",
+      "psychological_lever": "urgency",
+      "example_cues": [
+        "turant bhejiye",
+        "offer expires in 10 minutes",
+        "act today"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        54,
+        55,
+        56,
+        58
+      ]
+    },
+    {
+      "tactic": "viral_forwarding",
+      "description": "Asks victim to forward to contacts",
+      "psychological_lever": "social_proof",
+      "example_cues": [
+        "10 doston ko forward karein",
+        "share with 5 groups"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        54,
+        56
+      ]
+    },
+    {
+      "tactic": "voice_impersonation",
+      "description": "Mimics or AI-clones the voice of a known family member, executive, or official on a call",
+      "psychological_lever": "trust",
+      "example_cues": [
+        "someone using my brother voice",
+        "voice sounded like relative"
+      ],
+      "aliases": [],
+      "used_by_scam_ids": [
+        46
+      ]
+    }
+  ],
+  "scam_chains": [
+    {
+      "chain_id": "CH-P3-01",
+      "name": "Small fee -> parcel accusation",
+      "sequence_scam_ids": [
+        52,
+        8
+      ],
+      "from_id": 52,
+      "from_name": "Fake Delivery-Fee Scam",
+      "to_id": 8,
+      "to_name": "Courier or Parcel-Accusation Scam",
+      "trigger_condition": "SMS fee lure turns into call claiming illegal parcel",
+      "transition_cues": [
+        "small_fee_hook",
+        "urgency",
+        "link_click"
+      ],
+      "prevention_break_point": "Do not pay through message links"
+    },
+    {
+      "chain_id": "CH-P3-02",
+      "name": "Parcel accusation -> digital arrest",
+      "sequence_scam_ids": [
+        8,
+        7
+      ],
+      "from_id": 8,
+      "from_name": "Courier or Parcel-Accusation Scam",
+      "to_id": 7,
+      "to_name": "Digital-Arrest and Police-Impersonation Scam",
+      "trigger_condition": "Caller transfers victim to fake police on video call",
+      "transition_cues": [
+        "urgency",
+        "escalation_chain"
+      ],
+      "prevention_break_point": "Pause and verify independently via official channels."
+    },
+    {
+      "chain_id": "CH-P3-03",
+      "name": "Smishing -> fake e-challan",
+      "sequence_scam_ids": [
+        45,
+        49
+      ],
+      "from_id": 45,
+      "from_name": "Smishing (SMS or Text-Message Phishing)",
+      "to_id": 49,
+      "to_name": "Fake E-Challan or Traffic-Fine Scam",
+      "trigger_condition": "Same SMS+link+APK mechanics",
+      "transition_cues": [
+        "urgency",
+        "link_click",
+        "short_url"
+      ],
+      "prevention_break_point": "Do not tap links in unexpected SMS"
+    },
+    {
+      "chain_id": "CH-P3-04",
+      "name": "Fake RTO APK -> remote device access",
+      "sequence_scam_ids": [
+        49,
+        11
+      ],
+      "from_id": 49,
+      "from_name": "Fake E-Challan or Traffic-Fine Scam",
+      "to_id": 11,
+      "to_name": "Remote-Access Support Scam",
+      "trigger_condition": "Malicious app grants SMS/accessibility access",
+      "transition_cues": [
+        "brand_impersonation",
+        "urgency",
+        "link_click"
+      ],
+      "prevention_break_point": "Do not install any APK from a message"
+    },
+    {
+      "chain_id": "CH-P3-05",
+      "name": "Phishing -> account hijack",
+      "sequence_scam_ids": [
+        44,
+        41
+      ],
+      "from_id": 44,
+      "from_name": "Phishing",
+      "to_id": 41,
+      "to_name": "Social-Media Account Hijacking",
+      "trigger_condition": "Stolen credentials used to take over account",
+      "transition_cues": [
+        "brand_impersonation",
+        "urgency",
+        "link_click"
+      ],
+      "prevention_break_point": "Do not click"
+    },
+    {
+      "chain_id": "CH-P3-06",
+      "name": "Hijack -> fake giveaway",
+      "sequence_scam_ids": [
+        41,
+        56
+      ],
+      "from_id": 41,
+      "from_name": "Social-Media Account Hijacking",
+      "to_id": 56,
+      "to_name": "Fake Social-Media Giveaway",
+      "trigger_condition": "Hijacked account posts giveaway to followers",
+      "transition_cues": [
+        "trust_of_known_person",
+        "otp_request",
+        "payment_request"
+      ],
+      "prevention_break_point": "Never forward OTP/verification codes to anyone, even contacts"
+    },
+    {
+      "chain_id": "CH-P3-07",
+      "name": "Fake giveaway -> hijack",
+      "sequence_scam_ids": [
+        56,
+        41
+      ],
+      "from_id": 56,
+      "from_name": "Fake Social-Media Giveaway",
+      "to_id": 41,
+      "to_name": "Social-Media Account Hijacking",
+      "trigger_condition": "MFA code harvested from giveaway participants",
+      "transition_cues": [
+        "brand_impersonation",
+        "trust_of_known_person",
+        "link_click"
+      ],
+      "prevention_break_point": "Check for the verified account and official announcement"
+    },
+    {
+      "chain_id": "CH-P3-08",
+      "name": "Coupon lure -> phishing",
+      "sequence_scam_ids": [
+        54,
+        44
+      ],
+      "from_id": 54,
+      "from_name": "Fake Cashback or Coupon Offer",
+      "to_id": 44,
+      "to_name": "Phishing",
+      "trigger_condition": "Survey/claim page harvests credentials",
+      "transition_cues": [
+        "too_good_to_be_true",
+        "viral_forwarding",
+        "link_click"
+      ],
+      "prevention_break_point": "Do not forward the message"
+    },
+    {
+      "chain_id": "CH-P3-09",
+      "name": "Prize fee -> legal threat",
+      "sequence_scam_ids": [
+        55,
+        42
+      ],
+      "from_id": 55,
+      "from_name": "Fake Lottery, Lucky-Draw, or Prize Scam",
+      "to_id": 42,
+      "to_name": "Fake Legal Notice or Lawyer Scam",
+      "trigger_condition": "Victim who stops paying receives legal notice",
+      "transition_cues": [
+        "too_good_to_be_true",
+        "advance_fee",
+        "urgency"
+      ],
+      "prevention_break_point": "Do not pay any fee to receive a prize"
+    },
+    {
+      "chain_id": "CH-P3-10",
+      "name": "Vishing -> remote access",
+      "sequence_scam_ids": [
+        46,
+        11
+      ],
+      "from_id": 46,
+      "from_name": "Vishing (Voice-Call Phishing)",
+      "to_id": 11,
+      "to_name": "Remote-Access Support Scam",
+      "trigger_condition": "Caller makes victim install remote tool",
+      "transition_cues": [
+        "authority_impersonation",
+        "urgency",
+        "otp_request"
+      ],
+      "prevention_break_point": "Hang up"
+    },
+    {
+      "chain_id": "CH-P3-11",
+      "name": "Marketplace buyer -> screen share",
+      "sequence_scam_ids": [
+        51,
+        11
+      ],
+      "from_id": 51,
+      "from_name": "OLX or Marketplace Buyer Scam",
+      "to_id": 11,
+      "to_name": "Remote-Access Support Scam",
+      "trigger_condition": "Buyer asks for screen share to 'fix payment'",
+      "transition_cues": [
+        "fake_receipt",
+        "qr_or_collect_request",
+        "screen_share"
+      ],
+      "prevention_break_point": "Never enter UPI PIN to receive money"
+    },
+    {
+      "chain_id": "CH-P3-12",
+      "name": "Fake store -> non-delivery",
+      "sequence_scam_ids": [
+        50,
+        58
+      ],
+      "from_id": 50,
+      "from_name": "Fake Online Store",
+      "to_id": 58,
+      "to_name": "Non-Delivery or Pay-and-Vanish Scam",
+      "trigger_condition": "Typical outcome of fake store",
+      "transition_cues": [
+        "too_good_to_be_true",
+        "urgency",
+        "brand_impersonation"
+      ],
+      "prevention_break_point": "Check domain age and independent reviews"
+    },
+    {
+      "chain_id": "CH-P3-13",
+      "name": "Counterfeit -> non-delivery",
+      "sequence_scam_ids": [
+        57,
+        58
+      ],
+      "from_id": 57,
+      "from_name": "Counterfeit Product Listing",
+      "to_id": 58,
+      "to_name": "Non-Delivery or Pay-and-Vanish Scam",
+      "trigger_condition": "Seller stops responding",
+      "transition_cues": [
+        "brand_impersonation",
+        "too_good_to_be_true",
+        "fake_reviews"
+      ],
+      "prevention_break_point": "Buy from authorised retailers"
+    },
+    {
+      "chain_id": "CH-P3-14",
+      "name": "Non-delivery -> customs/release fee",
+      "sequence_scam_ids": [
+        58,
+        52
+      ],
+      "from_id": 58,
+      "from_name": "Non-Delivery or Pay-and-Vanish Scam",
+      "to_id": 52,
+      "to_name": "Fake Delivery-Fee Scam",
+      "trigger_condition": "Seller demands extra fee to release order",
+      "transition_cues": [
+        "too_good_to_be_true",
+        "payment_request",
+        "fake_tracking"
+      ],
+      "prevention_break_point": "Do not pay any 'extra' shipping or release fee"
+    },
+    {
+      "chain_id": "CH-P3-15",
+      "name": "Spear phishing -> whaling",
+      "sequence_scam_ids": [
+        47,
+        48
+      ],
+      "from_id": 47,
+      "from_name": "Spear Phishing",
+      "to_id": 48,
+      "to_name": "Whaling",
+      "trigger_condition": "Same technique targeted at executives",
+      "transition_cues": [
+        "personalization",
+        "brand_impersonation",
+        "lookalike_domain"
+      ],
+      "prevention_break_point": "Check the full sender address and reply-to"
+    },
+    {
+      "chain_id": "CH-P3-16",
+      "name": "Whaling -> invoice redirection / BEC",
+      "sequence_scam_ids": [
+        48,
+        12
+      ],
+      "from_id": 48,
+      "from_name": "Whaling",
+      "to_id": 12,
+      "to_name": "Business Email Compromise and Invoice Redirection",
+      "trigger_condition": "Executive impersonation drives payment redirection",
+      "transition_cues": [
+        "authority_impersonation",
+        "lookalike_domain",
+        "secrecy"
+      ],
+      "prevention_break_point": "Verify via a separate known channel"
+    },
+    {
+      "chain_id": "CH-P3-17",
+      "name": "Fake reviews -> task scam",
+      "sequence_scam_ids": [
+        53,
+        9
+      ],
+      "from_id": 53,
+      "from_name": "Fake Product Reviews or Review Manipulation",
+      "to_id": 9,
+      "to_name": "Task-Based Job or Deposit Scam",
+      "trigger_condition": "Reviewers invited to deposit for tasks",
+      "transition_cues": [
+        "fake_reviews",
+        "social_proof",
+        "coordinated_accounts"
+      ],
+      "prevention_break_point": "Read 2-3 star reviews first and look for repeated phrasing"
+    },
+    {
+      "chain_id": "CH-P3-18",
+      "name": "Ransomware via targeted phishing",
+      "sequence_scam_ids": [
+        43,
+        48
+      ],
+      "from_id": 43,
+      "from_name": "Ransomware Extortion",
+      "to_id": 48,
+      "to_name": "Whaling",
+      "trigger_condition": "Initial access via spear phishing/whaling",
+      "transition_cues": [
+        "malware_delivery",
+        "fear_threat",
+        "urgency"
+      ],
+      "prevention_break_point": "Disconnect device from Wi-Fi/network immediately"
+    },
+    {
+      "chain_id": "CH-P3-19",
+      "name": "Legal notice -> digital arrest",
+      "sequence_scam_ids": [
+        42,
+        7
+      ],
+      "from_id": 42,
+      "from_name": "Fake Legal Notice or Lawyer Scam",
+      "to_id": 7,
+      "to_name": "Digital-Arrest and Police-Impersonation Scam",
+      "trigger_condition": "Notice caller hands victim to fake police",
+      "transition_cues": [
+        "authority_impersonation",
+        "fear_threat",
+        "urgency"
+      ],
+      "prevention_break_point": "Do not pay or reply under pressure"
+    },
+    {
+      "chain_id": "CH-P3-20",
+      "name": "Whaling -> ransomware extortion",
+      "sequence_scam_ids": [
+        48,
+        43
+      ],
+      "from_id": 48,
+      "from_name": "Whaling",
+      "to_id": 43,
+      "to_name": "Ransomware Extortion",
+      "trigger_condition": "Compromised executive credentials or malicious PDF attachments from whaling deliver ransomware payloads",
+      "transition_cues": [
+        "authority_impersonation",
+        "fake_document",
+        "malware_delivery"
+      ],
+      "prevention_break_point": "Verify executive requests out-of-band and enforce phishing-resistant MFA + offline backups."
+    }
+  ],
+  "scam_similarity": [
+    {
+      "edge_id": "SIM-P3-001",
+      "source_scam_id": 45,
+      "target_scam_id": 49,
+      "relation_type": "variant_of",
+      "similarity_score": 0.727,
+      "shared_tactics": [
+        "apk_install",
+        "brand_impersonation",
+        "credential_harvest",
+        "fear_threat",
+        "link_click",
+        "short_url",
+        "small_fee_hook",
+        "urgency"
+      ],
+      "rationale": "Shares 8 behavioral tactics (apk_install, brand_impersonation, credential_harvest)"
+    },
+    {
+      "edge_id": "SIM-P3-002",
+      "source_scam_id": 49,
+      "target_scam_id": 52,
+      "relation_type": "variant_of",
+      "similarity_score": 0.727,
+      "shared_tactics": [
+        "apk_install",
+        "brand_impersonation",
+        "credential_harvest",
+        "link_click",
+        "lookalike_domain",
+        "short_url",
+        "small_fee_hook",
+        "urgency"
+      ],
+      "rationale": "Shares 8 behavioral tactics (apk_install, brand_impersonation, credential_harvest)"
+    },
+    {
+      "edge_id": "SIM-P3-003",
+      "source_scam_id": 45,
+      "target_scam_id": 52,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.636,
+      "shared_tactics": [
+        "apk_install",
+        "brand_impersonation",
+        "credential_harvest",
+        "link_click",
+        "short_url",
+        "small_fee_hook",
+        "urgency"
+      ],
+      "rationale": "Shares 7 behavioral tactics (apk_install, brand_impersonation, credential_harvest)"
+    },
+    {
+      "edge_id": "SIM-P3-004",
+      "source_scam_id": 50,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.6,
+      "shared_tactics": [
+        "brand_impersonation",
+        "fake_reviews",
+        "off_platform_move",
+        "payment_request",
+        "social_proof",
+        "too_good_to_be_true"
+      ],
+      "rationale": "Shares 6 behavioral tactics (brand_impersonation, fake_reviews, off_platform_move)"
+    },
+    {
+      "edge_id": "SIM-P3-005",
+      "source_scam_id": 50,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.545,
+      "shared_tactics": [
+        "off_platform_move",
+        "payment_request",
+        "prepaid_only",
+        "social_proof",
+        "too_good_to_be_true",
+        "urgency"
+      ],
+      "rationale": "Shares 6 behavioral tactics (off_platform_move, payment_request, prepaid_only)"
+    },
+    {
+      "edge_id": "SIM-P3-006",
+      "source_scam_id": 41,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.5,
+      "shared_tactics": [
+        "credential_harvest",
+        "link_click",
+        "otp_request",
+        "payment_request",
+        "trust_of_known_person",
+        "urgency"
+      ],
+      "rationale": "Shares 6 behavioral tactics (credential_harvest, link_click, otp_request)"
+    },
+    {
+      "edge_id": "SIM-P3-007",
+      "source_scam_id": 42,
+      "target_scam_id": 48,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.5,
+      "shared_tactics": [
+        "authority_impersonation",
+        "fake_document",
+        "fear_threat",
+        "payment_request",
+        "secrecy",
+        "urgency"
+      ],
+      "rationale": "Shares 6 behavioral tactics (authority_impersonation, fake_document, fear_threat)"
+    },
+    {
+      "edge_id": "SIM-P3-008",
+      "source_scam_id": 44,
+      "target_scam_id": 47,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.5,
+      "shared_tactics": [
+        "attachment_malware",
+        "brand_impersonation",
+        "credential_harvest",
+        "link_click",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 6 behavioral tactics (attachment_malware, brand_impersonation, credential_harvest)"
+    },
+    {
+      "edge_id": "SIM-P3-009",
+      "source_scam_id": 44,
+      "target_scam_id": 49,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.462,
+      "shared_tactics": [
+        "brand_impersonation",
+        "credential_harvest",
+        "fear_threat",
+        "link_click",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 6 behavioral tactics (brand_impersonation, credential_harvest, fear_threat)"
+    },
+    {
+      "edge_id": "SIM-P3-010",
+      "source_scam_id": 44,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.462,
+      "shared_tactics": [
+        "brand_impersonation",
+        "credential_harvest",
+        "link_click",
+        "lookalike_domain",
+        "otp_request",
+        "urgency"
+      ],
+      "rationale": "Shares 6 behavioral tactics (brand_impersonation, credential_harvest, link_click)"
+    },
+    {
+      "edge_id": "SIM-P3-011",
+      "source_scam_id": 47,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.462,
+      "shared_tactics": [
+        "brand_impersonation",
+        "credential_harvest",
+        "link_click",
+        "lookalike_domain",
+        "trust_of_known_person",
+        "urgency"
+      ],
+      "rationale": "Shares 6 behavioral tactics (brand_impersonation, credential_harvest, link_click)"
+    },
+    {
+      "edge_id": "SIM-P3-012",
+      "source_scam_id": 42,
+      "target_scam_id": 43,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.417,
+      "shared_tactics": [
+        "deadline",
+        "fear_threat",
+        "payment_request",
+        "secrecy",
+        "urgency"
+      ],
+      "rationale": "Shares 5 behavioral tactics (deadline, fear_threat, payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-013",
+      "source_scam_id": 42,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.385,
+      "shared_tactics": [
+        "escalation_chain",
+        "fake_document",
+        "payment_request",
+        "secrecy",
+        "urgency"
+      ],
+      "rationale": "Shares 5 behavioral tactics (escalation_chain, fake_document, payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-014",
+      "source_scam_id": 44,
+      "target_scam_id": 45,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.385,
+      "shared_tactics": [
+        "brand_impersonation",
+        "credential_harvest",
+        "fear_threat",
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 5 behavioral tactics (brand_impersonation, credential_harvest, fear_threat)"
+    },
+    {
+      "edge_id": "SIM-P3-015",
+      "source_scam_id": 44,
+      "target_scam_id": 52,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.385,
+      "shared_tactics": [
+        "brand_impersonation",
+        "credential_harvest",
+        "link_click",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 5 behavioral tactics (brand_impersonation, credential_harvest, link_click)"
+    },
+    {
+      "edge_id": "SIM-P3-016",
+      "source_scam_id": 47,
+      "target_scam_id": 52,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.385,
+      "shared_tactics": [
+        "brand_impersonation",
+        "credential_harvest",
+        "link_click",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 5 behavioral tactics (brand_impersonation, credential_harvest, link_click)"
+    },
+    {
+      "edge_id": "SIM-P3-017",
+      "source_scam_id": 57,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.364,
+      "shared_tactics": [
+        "off_platform_move",
+        "payment_request",
+        "social_proof",
+        "too_good_to_be_true"
+      ],
+      "rationale": "Shares 4 behavioral tactics (off_platform_move, payment_request, social_proof)"
+    },
+    {
+      "edge_id": "SIM-P3-018",
+      "source_scam_id": 47,
+      "target_scam_id": 49,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.357,
+      "shared_tactics": [
+        "brand_impersonation",
+        "credential_harvest",
+        "link_click",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 5 behavioral tactics (brand_impersonation, credential_harvest, link_click)"
+    },
+    {
+      "edge_id": "SIM-P3-019",
+      "source_scam_id": 50,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.357,
+      "shared_tactics": [
+        "brand_impersonation",
+        "lookalike_domain",
+        "payment_request",
+        "too_good_to_be_true",
+        "urgency"
+      ],
+      "rationale": "Shares 5 behavioral tactics (brand_impersonation, lookalike_domain, payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-020",
+      "source_scam_id": 52,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.357,
+      "shared_tactics": [
+        "brand_impersonation",
+        "credential_harvest",
+        "link_click",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 5 behavioral tactics (brand_impersonation, credential_harvest, link_click)"
+    },
+    {
+      "edge_id": "SIM-P3-021",
+      "source_scam_id": 54,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.357,
+      "shared_tactics": [
+        "brand_impersonation",
+        "link_click",
+        "too_good_to_be_true",
+        "urgency",
+        "viral_forwarding"
+      ],
+      "rationale": "Shares 5 behavioral tactics (brand_impersonation, link_click, too_good_to_be_true)"
+    },
+    {
+      "edge_id": "SIM-P3-022",
+      "source_scam_id": 49,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.333,
+      "shared_tactics": [
+        "brand_impersonation",
+        "credential_harvest",
+        "link_click",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 5 behavioral tactics (brand_impersonation, credential_harvest, link_click)"
+    },
+    {
+      "edge_id": "SIM-P3-023",
+      "source_scam_id": 41,
+      "target_scam_id": 44,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.308,
+      "shared_tactics": [
+        "credential_harvest",
+        "link_click",
+        "otp_request",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (credential_harvest, link_click, otp_request)"
+    },
+    {
+      "edge_id": "SIM-P3-024",
+      "source_scam_id": 41,
+      "target_scam_id": 47,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.308,
+      "shared_tactics": [
+        "credential_harvest",
+        "link_click",
+        "trust_of_known_person",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (credential_harvest, link_click, trust_of_known_person)"
+    },
+    {
+      "edge_id": "SIM-P3-025",
+      "source_scam_id": 43,
+      "target_scam_id": 48,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.308,
+      "shared_tactics": [
+        "fear_threat",
+        "payment_request",
+        "secrecy",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (fear_threat, payment_request, secrecy)"
+    },
+    {
+      "edge_id": "SIM-P3-026",
+      "source_scam_id": 51,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.308,
+      "shared_tactics": [
+        "fake_receipt",
+        "off_platform_move",
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (fake_receipt, off_platform_move, payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-027",
+      "source_scam_id": 44,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.286,
+      "shared_tactics": [
+        "brand_impersonation",
+        "link_click",
+        "qr_or_collect_request",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (brand_impersonation, link_click, qr_or_collect_request)"
+    },
+    {
+      "edge_id": "SIM-P3-028",
+      "source_scam_id": 45,
+      "target_scam_id": 47,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.286,
+      "shared_tactics": [
+        "brand_impersonation",
+        "credential_harvest",
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (brand_impersonation, credential_harvest, link_click)"
+    },
+    {
+      "edge_id": "SIM-P3-029",
+      "source_scam_id": 45,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.286,
+      "shared_tactics": [
+        "brand_impersonation",
+        "link_click",
+        "small_fee_hook",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (brand_impersonation, link_click, small_fee_hook)"
+    },
+    {
+      "edge_id": "SIM-P3-030",
+      "source_scam_id": 47,
+      "target_scam_id": 48,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.286,
+      "shared_tactics": [
+        "cloned_thread",
+        "lookalike_domain",
+        "personalization",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (cloned_thread, lookalike_domain, personalization)"
+    },
+    {
+      "edge_id": "SIM-P3-031",
+      "source_scam_id": 48,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.286,
+      "shared_tactics": [
+        "fake_document",
+        "payment_request",
+        "secrecy",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (fake_document, payment_request, secrecy)"
+    },
+    {
+      "edge_id": "SIM-P3-032",
+      "source_scam_id": 50,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.286,
+      "shared_tactics": [
+        "brand_impersonation",
+        "payment_request",
+        "too_good_to_be_true",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (brand_impersonation, payment_request, too_good_to_be_true)"
+    },
+    {
+      "edge_id": "SIM-P3-033",
+      "source_scam_id": 52,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.286,
+      "shared_tactics": [
+        "brand_impersonation",
+        "link_click",
+        "small_fee_hook",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (brand_impersonation, link_click, small_fee_hook)"
+    },
+    {
+      "edge_id": "SIM-P3-034",
+      "source_scam_id": 53,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.273,
+      "shared_tactics": [
+        "fake_reviews",
+        "payment_request",
+        "social_proof"
+      ],
+      "rationale": "Shares 3 behavioral tactics (fake_reviews, payment_request, social_proof)"
+    },
+    {
+      "edge_id": "SIM-P3-035",
+      "source_scam_id": 42,
+      "target_scam_id": 46,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.267,
+      "shared_tactics": [
+        "authority_impersonation",
+        "fear_threat",
+        "secrecy",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (authority_impersonation, fear_threat, secrecy)"
+    },
+    {
+      "edge_id": "SIM-P3-036",
+      "source_scam_id": 42,
+      "target_scam_id": 49,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.267,
+      "shared_tactics": [
+        "deadline",
+        "fear_threat",
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (deadline, fear_threat, link_click)"
+    },
+    {
+      "edge_id": "SIM-P3-037",
+      "source_scam_id": 45,
+      "target_scam_id": 46,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.267,
+      "shared_tactics": [
+        "apk_install",
+        "fear_threat",
+        "sender_spoofing",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (apk_install, fear_threat, sender_spoofing)"
+    },
+    {
+      "edge_id": "SIM-P3-038",
+      "source_scam_id": 45,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.267,
+      "shared_tactics": [
+        "brand_impersonation",
+        "credential_harvest",
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (brand_impersonation, credential_harvest, link_click)"
+    },
+    {
+      "edge_id": "SIM-P3-039",
+      "source_scam_id": 46,
+      "target_scam_id": 48,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.267,
+      "shared_tactics": [
+        "authority_impersonation",
+        "fear_threat",
+        "secrecy",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (authority_impersonation, fear_threat, secrecy)"
+    },
+    {
+      "edge_id": "SIM-P3-040",
+      "source_scam_id": 49,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.267,
+      "shared_tactics": [
+        "brand_impersonation",
+        "link_click",
+        "small_fee_hook",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (brand_impersonation, link_click, small_fee_hook)"
+    },
+    {
+      "edge_id": "SIM-P3-041",
+      "source_scam_id": 55,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.267,
+      "shared_tactics": [
+        "brand_impersonation",
+        "payment_request",
+        "too_good_to_be_true",
+        "urgency"
+      ],
+      "rationale": "Shares 4 behavioral tactics (brand_impersonation, payment_request, too_good_to_be_true)"
+    },
+    {
+      "edge_id": "SIM-P3-042",
+      "source_scam_id": 50,
+      "target_scam_id": 53,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.231,
+      "shared_tactics": [
+        "fake_reviews",
+        "payment_request",
+        "social_proof"
+      ],
+      "rationale": "Shares 3 behavioral tactics (fake_reviews, payment_request, social_proof)"
+    },
+    {
+      "edge_id": "SIM-P3-043",
+      "source_scam_id": 55,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.231,
+      "shared_tactics": [
+        "brand_impersonation",
+        "payment_request",
+        "too_good_to_be_true"
+      ],
+      "rationale": "Shares 3 behavioral tactics (brand_impersonation, payment_request, too_good_to_be_true)"
+    },
+    {
+      "edge_id": "SIM-P3-044",
+      "source_scam_id": 41,
+      "target_scam_id": 42,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.214,
+      "shared_tactics": [
+        "link_click",
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (link_click, payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-045",
+      "source_scam_id": 41,
+      "target_scam_id": 45,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.214,
+      "shared_tactics": [
+        "credential_harvest",
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (credential_harvest, link_click, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-046",
+      "source_scam_id": 41,
+      "target_scam_id": 51,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.214,
+      "shared_tactics": [
+        "payment_request",
+        "trust_of_known_person",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (payment_request, trust_of_known_person, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-047",
+      "source_scam_id": 41,
+      "target_scam_id": 52,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.214,
+      "shared_tactics": [
+        "credential_harvest",
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (credential_harvest, link_click, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-048",
+      "source_scam_id": 43,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.214,
+      "shared_tactics": [
+        "payment_request",
+        "secrecy",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (payment_request, secrecy, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-049",
+      "source_scam_id": 55,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.214,
+      "shared_tactics": [
+        "payment_request",
+        "too_good_to_be_true",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (payment_request, too_good_to_be_true, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-050",
+      "source_scam_id": 56,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.214,
+      "shared_tactics": [
+        "brand_impersonation",
+        "payment_request",
+        "too_good_to_be_true"
+      ],
+      "rationale": "Shares 3 behavioral tactics (brand_impersonation, payment_request, too_good_to_be_true)"
+    },
+    {
+      "edge_id": "SIM-P3-051",
+      "source_scam_id": 41,
+      "target_scam_id": 49,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "credential_harvest",
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (credential_harvest, link_click, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-052",
+      "source_scam_id": 42,
+      "target_scam_id": 44,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "fear_threat",
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (fear_threat, link_click, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-053",
+      "source_scam_id": 42,
+      "target_scam_id": 45,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "fear_threat",
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (fear_threat, link_click, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-054",
+      "source_scam_id": 42,
+      "target_scam_id": 52,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "escalation_chain",
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (escalation_chain, link_click, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-055",
+      "source_scam_id": 43,
+      "target_scam_id": 46,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "fear_threat",
+        "secrecy",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (fear_threat, secrecy, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-056",
+      "source_scam_id": 43,
+      "target_scam_id": 49,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "deadline",
+        "fear_threat",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (deadline, fear_threat, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-057",
+      "source_scam_id": 44,
+      "target_scam_id": 48,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "fear_threat",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (fear_threat, lookalike_domain, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-058",
+      "source_scam_id": 44,
+      "target_scam_id": 50,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "brand_impersonation",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (brand_impersonation, lookalike_domain, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-059",
+      "source_scam_id": 47,
+      "target_scam_id": 50,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "brand_impersonation",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (brand_impersonation, lookalike_domain, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-060",
+      "source_scam_id": 47,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "brand_impersonation",
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (brand_impersonation, link_click, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-061",
+      "source_scam_id": 48,
+      "target_scam_id": 50,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "lookalike_domain",
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (lookalike_domain, payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-062",
+      "source_scam_id": 50,
+      "target_scam_id": 51,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "off_platform_move",
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (off_platform_move, payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-063",
+      "source_scam_id": 50,
+      "target_scam_id": 52,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "brand_impersonation",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (brand_impersonation, lookalike_domain, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-064",
+      "source_scam_id": 50,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "brand_impersonation",
+        "too_good_to_be_true",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (brand_impersonation, too_good_to_be_true, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-065",
+      "source_scam_id": 52,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "brand_impersonation",
+        "escalation_chain",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (brand_impersonation, escalation_chain, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-066",
+      "source_scam_id": 54,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "brand_impersonation",
+        "too_good_to_be_true",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (brand_impersonation, too_good_to_be_true, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-067",
+      "source_scam_id": 56,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.2,
+      "shared_tactics": [
+        "payment_request",
+        "too_good_to_be_true",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (payment_request, too_good_to_be_true, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-068",
+      "source_scam_id": 42,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.188,
+      "shared_tactics": [
+        "link_click",
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (link_click, payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-069",
+      "source_scam_id": 44,
+      "target_scam_id": 46,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.188,
+      "shared_tactics": [
+        "fear_threat",
+        "otp_request",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (fear_threat, otp_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-070",
+      "source_scam_id": 46,
+      "target_scam_id": 51,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.188,
+      "shared_tactics": [
+        "apk_install",
+        "screen_share",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (apk_install, screen_share, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-071",
+      "source_scam_id": 48,
+      "target_scam_id": 49,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.188,
+      "shared_tactics": [
+        "fear_threat",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (fear_threat, lookalike_domain, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-072",
+      "source_scam_id": 48,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.188,
+      "shared_tactics": [
+        "lookalike_domain",
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (lookalike_domain, payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-073",
+      "source_scam_id": 49,
+      "target_scam_id": 50,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.188,
+      "shared_tactics": [
+        "brand_impersonation",
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (brand_impersonation, lookalike_domain, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-074",
+      "source_scam_id": 51,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.188,
+      "shared_tactics": [
+        "payment_request",
+        "trust_of_known_person",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (payment_request, trust_of_known_person, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-075",
+      "source_scam_id": 46,
+      "target_scam_id": 49,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.176,
+      "shared_tactics": [
+        "apk_install",
+        "fear_threat",
+        "urgency"
+      ],
+      "rationale": "Shares 3 behavioral tactics (apk_install, fear_threat, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-076",
+      "source_scam_id": 53,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.154,
+      "shared_tactics": [
+        "payment_request",
+        "social_proof"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, social_proof)"
+    },
+    {
+      "edge_id": "SIM-P3-077",
+      "source_scam_id": 41,
+      "target_scam_id": 43,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.143,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-078",
+      "source_scam_id": 41,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.143,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-079",
+      "source_scam_id": 43,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.143,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-080",
+      "source_scam_id": 51,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.143,
+      "shared_tactics": [
+        "off_platform_move",
+        "payment_request"
+      ],
+      "rationale": "Shares 2 behavioral tactics (off_platform_move, payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-081",
+      "source_scam_id": 54,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.143,
+      "shared_tactics": [
+        "brand_impersonation",
+        "too_good_to_be_true"
+      ],
+      "rationale": "Shares 2 behavioral tactics (brand_impersonation, too_good_to_be_true)"
+    },
+    {
+      "edge_id": "SIM-P3-082",
+      "source_scam_id": 41,
+      "target_scam_id": 48,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.133,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-083",
+      "source_scam_id": 41,
+      "target_scam_id": 50,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.133,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-084",
+      "source_scam_id": 41,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.133,
+      "shared_tactics": [
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (link_click, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-085",
+      "source_scam_id": 41,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.133,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-086",
+      "source_scam_id": 42,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.133,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-087",
+      "source_scam_id": 43,
+      "target_scam_id": 44,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.133,
+      "shared_tactics": [
+        "fear_threat",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (fear_threat, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-088",
+      "source_scam_id": 43,
+      "target_scam_id": 45,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.133,
+      "shared_tactics": [
+        "fear_threat",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (fear_threat, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-089",
+      "source_scam_id": 43,
+      "target_scam_id": 50,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.133,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-090",
+      "source_scam_id": 43,
+      "target_scam_id": 51,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.133,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-091",
+      "source_scam_id": 48,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.133,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-092",
+      "source_scam_id": 54,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.133,
+      "shared_tactics": [
+        "too_good_to_be_true",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (too_good_to_be_true, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-093",
+      "source_scam_id": 41,
+      "target_scam_id": 46,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "otp_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (otp_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-094",
+      "source_scam_id": 42,
+      "target_scam_id": 47,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (link_click, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-095",
+      "source_scam_id": 42,
+      "target_scam_id": 50,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-096",
+      "source_scam_id": 42,
+      "target_scam_id": 51,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-097",
+      "source_scam_id": 42,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "link_click",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (link_click, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-098",
+      "source_scam_id": 43,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-099",
+      "source_scam_id": 44,
+      "target_scam_id": 51,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "qr_or_collect_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (qr_or_collect_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-100",
+      "source_scam_id": 44,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "brand_impersonation",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (brand_impersonation, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-101",
+      "source_scam_id": 45,
+      "target_scam_id": 48,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "fear_threat",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (fear_threat, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-102",
+      "source_scam_id": 45,
+      "target_scam_id": 50,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "brand_impersonation",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (brand_impersonation, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-103",
+      "source_scam_id": 45,
+      "target_scam_id": 51,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "apk_install",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (apk_install, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-104",
+      "source_scam_id": 45,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "brand_impersonation",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (brand_impersonation, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-105",
+      "source_scam_id": 47,
+      "target_scam_id": 51,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "trust_of_known_person",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (trust_of_known_person, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-106",
+      "source_scam_id": 47,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "brand_impersonation",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (brand_impersonation, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-107",
+      "source_scam_id": 48,
+      "target_scam_id": 51,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-108",
+      "source_scam_id": 48,
+      "target_scam_id": 52,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "lookalike_domain",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (lookalike_domain, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-109",
+      "source_scam_id": 51,
+      "target_scam_id": 52,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "apk_install",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (apk_install, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-110",
+      "source_scam_id": 51,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "qr_or_collect_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (qr_or_collect_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-111",
+      "source_scam_id": 51,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.125,
+      "shared_tactics": [
+        "payment_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (payment_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-112",
+      "source_scam_id": 46,
+      "target_scam_id": 52,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.118,
+      "shared_tactics": [
+        "apk_install",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (apk_install, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-113",
+      "source_scam_id": 46,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.118,
+      "shared_tactics": [
+        "secrecy",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (secrecy, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-114",
+      "source_scam_id": 49,
+      "target_scam_id": 51,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.118,
+      "shared_tactics": [
+        "apk_install",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (apk_install, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-115",
+      "source_scam_id": 49,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.118,
+      "shared_tactics": [
+        "brand_impersonation",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (brand_impersonation, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-116",
+      "source_scam_id": 46,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.111,
+      "shared_tactics": [
+        "otp_request",
+        "urgency"
+      ],
+      "rationale": "Shares 2 behavioral tactics (otp_request, urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-117",
+      "source_scam_id": 41,
+      "target_scam_id": 53,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.071,
+      "shared_tactics": [
+        "payment_request"
+      ],
+      "rationale": "Shares 1 behavioral tactics (payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-118",
+      "source_scam_id": 41,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.071,
+      "shared_tactics": [
+        "payment_request"
+      ],
+      "rationale": "Shares 1 behavioral tactics (payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-119",
+      "source_scam_id": 43,
+      "target_scam_id": 53,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.071,
+      "shared_tactics": [
+        "payment_request"
+      ],
+      "rationale": "Shares 1 behavioral tactics (payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-120",
+      "source_scam_id": 43,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.071,
+      "shared_tactics": [
+        "payment_request"
+      ],
+      "rationale": "Shares 1 behavioral tactics (payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-121",
+      "source_scam_id": 42,
+      "target_scam_id": 53,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.067,
+      "shared_tactics": [
+        "payment_request"
+      ],
+      "rationale": "Shares 1 behavioral tactics (payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-122",
+      "source_scam_id": 42,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.067,
+      "shared_tactics": [
+        "payment_request"
+      ],
+      "rationale": "Shares 1 behavioral tactics (payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-123",
+      "source_scam_id": 44,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.067,
+      "shared_tactics": [
+        "brand_impersonation"
+      ],
+      "rationale": "Shares 1 behavioral tactics (brand_impersonation)"
+    },
+    {
+      "edge_id": "SIM-P3-124",
+      "source_scam_id": 45,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.067,
+      "shared_tactics": [
+        "brand_impersonation"
+      ],
+      "rationale": "Shares 1 behavioral tactics (brand_impersonation)"
+    },
+    {
+      "edge_id": "SIM-P3-125",
+      "source_scam_id": 47,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.067,
+      "shared_tactics": [
+        "brand_impersonation"
+      ],
+      "rationale": "Shares 1 behavioral tactics (brand_impersonation)"
+    },
+    {
+      "edge_id": "SIM-P3-126",
+      "source_scam_id": 48,
+      "target_scam_id": 53,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.067,
+      "shared_tactics": [
+        "payment_request"
+      ],
+      "rationale": "Shares 1 behavioral tactics (payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-127",
+      "source_scam_id": 48,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.067,
+      "shared_tactics": [
+        "payment_request"
+      ],
+      "rationale": "Shares 1 behavioral tactics (payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-128",
+      "source_scam_id": 51,
+      "target_scam_id": 53,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.067,
+      "shared_tactics": [
+        "payment_request"
+      ],
+      "rationale": "Shares 1 behavioral tactics (payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-129",
+      "source_scam_id": 52,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.067,
+      "shared_tactics": [
+        "brand_impersonation"
+      ],
+      "rationale": "Shares 1 behavioral tactics (brand_impersonation)"
+    },
+    {
+      "edge_id": "SIM-P3-130",
+      "source_scam_id": 53,
+      "target_scam_id": 55,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.067,
+      "shared_tactics": [
+        "payment_request"
+      ],
+      "rationale": "Shares 1 behavioral tactics (payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-131",
+      "source_scam_id": 43,
+      "target_scam_id": 47,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.062,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-132",
+      "source_scam_id": 43,
+      "target_scam_id": 52,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.062,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-133",
+      "source_scam_id": 43,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.062,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-134",
+      "source_scam_id": 44,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.062,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-135",
+      "source_scam_id": 45,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.062,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-136",
+      "source_scam_id": 47,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.062,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-137",
+      "source_scam_id": 49,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.062,
+      "shared_tactics": [
+        "brand_impersonation"
+      ],
+      "rationale": "Shares 1 behavioral tactics (brand_impersonation)"
+    },
+    {
+      "edge_id": "SIM-P3-138",
+      "source_scam_id": 52,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.062,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-139",
+      "source_scam_id": 53,
+      "target_scam_id": 56,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.062,
+      "shared_tactics": [
+        "payment_request"
+      ],
+      "rationale": "Shares 1 behavioral tactics (payment_request)"
+    },
+    {
+      "edge_id": "SIM-P3-140",
+      "source_scam_id": 46,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.059,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-141",
+      "source_scam_id": 48,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.059,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-142",
+      "source_scam_id": 49,
+      "target_scam_id": 58,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.059,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-143",
+      "source_scam_id": 46,
+      "target_scam_id": 47,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.056,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-144",
+      "source_scam_id": 46,
+      "target_scam_id": 50,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.056,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-145",
+      "source_scam_id": 46,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0.056,
+      "shared_tactics": [
+        "urgency"
+      ],
+      "rationale": "Shares 1 behavioral tactics (urgency)"
+    },
+    {
+      "edge_id": "SIM-P3-146",
+      "source_scam_id": 44,
+      "target_scam_id": 53,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0,
+      "shared_tactics": [],
+      "rationale": "Shares 0 behavioral tactics ()"
+    },
+    {
+      "edge_id": "SIM-P3-147",
+      "source_scam_id": 45,
+      "target_scam_id": 53,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0,
+      "shared_tactics": [],
+      "rationale": "Shares 0 behavioral tactics ()"
+    },
+    {
+      "edge_id": "SIM-P3-148",
+      "source_scam_id": 46,
+      "target_scam_id": 53,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0,
+      "shared_tactics": [],
+      "rationale": "Shares 0 behavioral tactics ()"
+    },
+    {
+      "edge_id": "SIM-P3-149",
+      "source_scam_id": 46,
+      "target_scam_id": 57,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0,
+      "shared_tactics": [],
+      "rationale": "Shares 0 behavioral tactics ()"
+    },
+    {
+      "edge_id": "SIM-P3-150",
+      "source_scam_id": 47,
+      "target_scam_id": 53,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0,
+      "shared_tactics": [],
+      "rationale": "Shares 0 behavioral tactics ()"
+    },
+    {
+      "edge_id": "SIM-P3-151",
+      "source_scam_id": 49,
+      "target_scam_id": 53,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0,
+      "shared_tactics": [],
+      "rationale": "Shares 0 behavioral tactics ()"
+    },
+    {
+      "edge_id": "SIM-P3-152",
+      "source_scam_id": 52,
+      "target_scam_id": 53,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0,
+      "shared_tactics": [],
+      "rationale": "Shares 0 behavioral tactics ()"
+    },
+    {
+      "edge_id": "SIM-P3-153",
+      "source_scam_id": 53,
+      "target_scam_id": 54,
+      "relation_type": "shared_pretext",
+      "similarity_score": 0,
+      "shared_tactics": [],
+      "rationale": "Shares 0 behavioral tactics ()"
+    }
+  ]
+}

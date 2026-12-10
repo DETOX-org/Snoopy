@@ -1,0 +1,747 @@
+[
+  {
+    "hn_id": "HN-P1-001",
+    "category": "banking_otp",
+    "resembles_scam_ids": [
+      1,
+      11
+    ],
+    "channel": "sms",
+    "language": "en",
+    "text": "Dear Customer, for support regarding your card or UPI dispute, please use the Help section inside your official mobile banking app or call the number printed on the back of your card. Bank staff never ask for OTP or AnyDesk.",
+    "why_benign": "Directs user to the official app and card-back number while explicitly warning against sharing OTP or remote access.",
+    "distinguishing_cues": [
+      "no external link or personal mobile number",
+      "advises checking inside official app",
+      "explicitly rejects OTP and remote-access requests"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "Dear Customer, for support regarding your card or UPI dispute, please use the Help section inside your official mobile banking app or call the number printed on the back of your card. Bank staff never ask for OTP or AnyDesk.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": true
+    }
+  },
+  {
+    "hn_id": "HN-P1-002",
+    "category": "ecommerce_refund",
+    "resembles_scam_ids": [
+      2,
+      3
+    ],
+    "channel": "sms",
+    "language": "en",
+    "text": "Your return for Order #OD-77219 is completed. Rs. 2,499 has been automatically initiated to your original UPI/bank account and will reflect in 3-5 business days. No PIN or action is needed.",
+    "why_benign": "Automatic source-account refund notice with zero links, zero QR codes, and explicit statement that no PIN is required.",
+    "distinguishing_cues": [
+      "automatic refund to original payment method",
+      "no external URL or phone number",
+      "states no PIN or action required"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "Your return for Order #<ID> is completed. <AMOUNT> has been automatically initiated to your original UPI/bank account and will reflect in 3-5 business days. No PIN or action is needed.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": true,
+      "has_otp": true
+    }
+  },
+  {
+    "hn_id": "HN-P1-003",
+    "category": "ecommerce_refund",
+    "resembles_scam_ids": [
+      2,
+      3
+    ],
+    "channel": "whatsapp",
+    "language": "hinglish",
+    "text": "Aapke cancelled order ka Rs. 1,499 refund process ho gaya hai aur 3 din mein original bank account mein aa jayega. Status dekhne ke liye apna official shopping app kholein; kisi bhi QR ya link ki zaroorat nahi hai.",
+    "why_benign": "Confirms automatic refund inside official app with no QR scan, no collect request, and no external URL.",
+    "distinguishing_cues": [
+      "directs user to official app",
+      "no QR scan or UPI PIN requested",
+      "standard multi-day bank settlement timeline"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "Aapke cancelled order ka <AMOUNT> refund process ho gaya hai aur 3 din mein original bank account mein aa jayega. Status dekhne ke liye apna official shopping app kholein; kisi bhi QR ya link ki zaroorat nahi hai.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": true,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-004",
+    "category": "job_offer",
+    "resembles_scam_ids": [
+      4,
+      5
+    ],
+    "channel": "email",
+    "language": "en",
+    "text": "Thank you for applying for Operations Analyst via our official careers portal. Your technical interview is scheduled for Thursday at 11:00 AM. We never charge candidates any registration or document-verification fee.",
+    "why_benign": "Standard interview invitation referencing a scheduled interview with zero upfront fees or personal document demands.",
+    "distinguishing_cues": [
+      "requires actual interview rather than direct joining",
+      "no registration or verification fee",
+      "no urgency payment deadline"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "Thank you for applying for Operations Analyst via our official careers portal. Your technical interview is scheduled for Thursday at 11:00 AM. We never charge candidates any registration or document-verification fee.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-005",
+    "category": "job_offer",
+    "resembles_scam_ids": [
+      4,
+      5,
+      9
+    ],
+    "channel": "whatsapp",
+    "language": "hi",
+    "text": "आपका साक्षात्कार कल सुबह 11 बजे हमारे कार्यालय में निर्धारित है। कृपया केवल अपना रिज्यूमे लाएं; हमारी कंपनी किसी भी प्रकार का पंजीकरण या प्रशिक्षण शुल्क नहीं लेती है।",
+    "why_benign": "In-person scheduled interview notice requiring zero upfront money, no e-stamp penalty, and no Telegram task deposit.",
+    "distinguishing_cues": [
+      "scheduled in-person interview",
+      "explicitly states zero registration/training fee",
+      "no external payment link or UPI ID"
+    ],
+    "split": "held_out_synthetic",
+    "normalized_text": "आपका साक्षात्कार कल सुबह 11 बजे हमारे कार्यालय में निर्धारित है। कृपया केवल अपना रिज्यूमे लाएं; हमारी कंपनी किसी भी प्रकार का पंजीकरण या प्रशिक्षण शुल्क नहीं लेती है।",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-006",
+    "category": "government_notice",
+    "resembles_scam_ids": [
+      6,
+      19
+    ],
+    "channel": "email",
+    "language": "en",
+    "text": "MEA eMigrate Advisory: Before accepting any overseas job offer, verify whether the recruiting agent holds a valid license at hxxps://emigrate[.]gov[.]in and never pay visa fees to personal UPI handles.",
+    "why_benign": "Official government advisory pointing strictly to .gov.in and warning against personal UPI visa payments.",
+    "distinguishing_cues": [
+      "official .gov.in domain",
+      "educational verification guidance",
+      "warns against personal UPI payments"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "MEA eMigrate Advisory: Before accepting any overseas job offer, verify whether the recruiting agent holds a valid license at <URL> and never pay visa fees to personal UPI handles.",
+    "extracted_features": {
+      "has_url": true,
+      "url_tlds": [
+        ".gov.in"
+      ],
+      "url_cues": [
+        "official_gov_tld"
+      ],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-007",
+    "category": "police_legal_notice",
+    "resembles_scam_ids": [
+      7,
+      8
+    ],
+    "channel": "sms",
+    "language": "hi",
+    "text": "साइबर दोस्त जागरूकता संदेश: पुलिस, सीबीआई या आरबीआई कभी भी व्हाट्सएप वीडियो कॉल पर डिजिटल अरेस्ट नहीं करते और न ही जांच के लिए पैसे मांगते हैं। संदिग्ध कॉल 1930 पर रिपोर्ट करें।",
+    "why_benign": "Genuine public-awareness SMS explaining that Digital Arrest does not exist and referencing helpline 1930.",
+    "distinguishing_cues": [
+      "mentions official 1930 helpline",
+      "no threat of arrest or disconnection",
+      "no request for money or video call"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "साइबर दोस्त जागरूकता संदेश: पुलिस, सीबीआई या आरबीआई कभी भी व्हाट्सएप वीडियो कॉल पर डिजिटल अरेस्ट नहीं करते और न ही जांच के लिए पैसे मांगते हैं। संदिग्ध कॉल 1930 पर रिपोर्ट करें।",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-008",
+    "category": "telecom_kyc",
+    "resembles_scam_ids": [
+      7,
+      17
+    ],
+    "channel": "sms",
+    "language": "en",
+    "text": "Telecom Reminder: Your mobile KYC verification is due next month. Please visit your nearest authorized store with original ID or check inside the official carrier app. We do not call asking to press 9.",
+    "why_benign": "Normal telecom reminder pointing to authorized physical store or official app with no immediate disconnection panic.",
+    "distinguishing_cues": [
+      "points to official store or app",
+      "no 2-hour disconnection threat",
+      "no external link or IVR transfer"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "Telecom Reminder: Your mobile KYC verification is due next month. Please visit your nearest authorized store with original ID or check inside the official carrier app. We do not call asking to press 9.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-009",
+    "category": "courier_delivery",
+    "resembles_scam_ids": [
+      8,
+      10
+    ],
+    "channel": "sms",
+    "language": "en",
+    "text": "Courier Update: Your shipment AWB-449102 is out for delivery today. Share the 4-digit delivery code only with the delivery partner at your doorstep after receiving the parcel.",
+    "why_benign": "Normal doorstep delivery OTP notice with no customs contraband accusation, no link, and no advance payment.",
+    "distinguishing_cues": [
+      "no contraband or police threat",
+      "no external payment link",
+      "delivery code shared only in person at doorstep"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "Courier Update: Your shipment <ID> is out for delivery today. Share the 4-digit delivery code only with the delivery partner at your doorstep after receiving the parcel.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-010",
+    "category": "courier_delivery",
+    "resembles_scam_ids": [
+      8,
+      10
+    ],
+    "channel": "sms",
+    "language": "hinglish",
+    "text": "Aapka India Post speed post article aaj deliver hone wala hai. Tracking check karne ke liye official portal hxxps://www[.]indiapost[.]gov[.]in par jayein; koi customs ya clearance fee nahi hai.",
+    "why_benign": "Official .gov.in tracking reminder explicitly stating no customs fee applies.",
+    "distinguishing_cues": [
+      "official .gov.in domain",
+      "no police/customs escalation",
+      "no fee demanded"
+    ],
+    "split": "held_out_synthetic",
+    "normalized_text": "Aapka India Post speed post article aaj deliver hone wala hai. Tracking check karne ke liye official portal <URL> par jayein; koi customs ya clearance fee nahi hai.",
+    "extracted_features": {
+      "has_url": true,
+      "url_tlds": [
+        ".gov.in"
+      ],
+      "url_cues": [
+        "official_gov_tld"
+      ],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-011",
+    "category": "job_offer",
+    "resembles_scam_ids": [
+      9
+    ],
+    "channel": "email",
+    "language": "en",
+    "text": "Freelance Milestone Approved: Your completed design milestone on our verified platform has cleared review and Rs. 12,000 is queued for direct NEFT payout to your bank without any deposit or tax recharge.",
+    "why_benign": "Legitimate freelance payout requiring zero worker deposit, zero credit-score top-up, and no Telegram migration.",
+    "distinguishing_cues": [
+      "direct payout without prepaid deposit",
+      "no credit-score or combo freeze",
+      "no Telegram group redirect"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "Freelance Milestone Approved: Your completed design milestone on our verified platform has cleared review and <AMOUNT> is queued for direct NEFT payout to your bank without any deposit or tax recharge.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": true,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-012",
+    "category": "upi_transaction",
+    "resembles_scam_ids": [
+      10,
+      16
+    ],
+    "channel": "whatsapp",
+    "language": "hinglish",
+    "text": "Hey, kal shaam ko coffee par milte hain? Maine apne purane saved number se message kiya hai—agar urgent ho toh seedha call kar lena, koi paise ya link ki baat nahi hai.",
+    "why_benign": "Normal everyday message from a known friend on their saved number with no emergency loan, gift parcel, or secrecy.",
+    "distinguishing_cues": [
+      "known friend on saved number",
+      "suggests normal in-person meetup or call",
+      "no money or private photo request"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "Hey, kal shaam ko coffee par milte hain? Maine apne purane saved number se message kiya hai—agar urgent ho toh seedha call kar lena, koi paise ya link ki baat nahi hai.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-013",
+    "category": "banking_otp",
+    "resembles_scam_ids": [
+      11,
+      1
+    ],
+    "channel": "sms",
+    "language": "hi",
+    "text": "बैंक सुरक्षा अलर्ट: केवाईसी या रिफंड के लिए कभी भी एनीडेस्क, टीमव्यूअर या क्विकसपोर्ट ऐप डाउनलोड न करें। किसी को 9 अंकों का स्क्रीन शेयर कोड या ओटीपी न बताएं।",
+    "why_benign": "Official bank security awareness alert warning against remote-access apps and OTP sharing.",
+    "distinguishing_cues": [
+      "explicit anti-scam warning",
+      "no link or support callback number",
+      "no demand for code or installation"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "बैंक सुरक्षा अलर्ट: केवाईसी या रिफंड के लिए कभी भी एनीडेस्क, टीमव्यूअर या क्विकसपोर्ट ऐप डाउनलोड न करें। किसी को 9 अंकों का स्क्रीन शेयर कोड या ओटीपी न बताएं।",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-014",
+    "category": "upi_transaction",
+    "resembles_scam_ids": [
+      12,
+      14
+    ],
+    "channel": "email",
+    "language": "en",
+    "text": "Reminder: Invoice #INV-4092 is due next Friday. Please remit via standard ERP approval strictly to our existing registered beneficiary bank account on file; there is no change in our bank details.",
+    "why_benign": "Normal B2B invoice reminder confirming existing ERP beneficiary details with zero bank-change or urgency bypass.",
+    "distinguishing_cues": [
+      "confirms existing account on file",
+      "follows standard ERP approval",
+      "no urgency cutoff bypass"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "Reminder: Invoice #<ID> is due next Friday. Please remit via standard ERP approval strictly to our existing registered beneficiary bank account on file; there is no change in our bank details.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-015",
+    "category": "banking_otp",
+    "resembles_scam_ids": [
+      12,
+      14
+    ],
+    "channel": "whatsapp",
+    "language": "hinglish",
+    "text": "Accounts team, vendor ne email par naye bank details bheje hain toh pehle ERP mein saved unke purane landline number par call karke verify kar lo aur director ka dual approval le lo.",
+    "why_benign": "Internal corporate control reminder enforcing out-of-band phone verification and dual approval.",
+    "distinguishing_cues": [
+      "enforces out-of-band callback verification",
+      "requires dual approval",
+      "no secret bypass payment"
+    ],
+    "split": "held_out_synthetic",
+    "normalized_text": "Accounts team, vendor ne email par naye bank details bheje hain toh pehle ERP mein saved unke purane landline number par call karke verify kar lo aur director ka dual approval le lo.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-016",
+    "category": "upi_transaction",
+    "resembles_scam_ids": [
+      13,
+      15
+    ],
+    "channel": "phone_call",
+    "language": "hi",
+    "text": "पापा मैं अपने इसी पुराने नंबर से बोल रहा हूं, मेरी ट्रेन समय पर पहुंच गई है और मैं घर आ रहा हूं। शाम को मिलते हैं, किसी पैसे की जरूरत नहीं है।",
+    "why_benign": "Normal family call from the relative known saved number with zero distress, secrecy, or money demand.",
+    "distinguishing_cues": [
+      "call from saved family number",
+      "no accident/arrest crisis",
+      "no secrecy or UPI demand"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "पापा मैं अपने इसी पुराने नंबर से बोल रहा हूं, मेरी ट्रेन समय पर पहुंच गई है और मैं घर आ रहा हूं। शाम को मिलते हैं, किसी पैसे की जरूरत नहीं है।",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-017",
+    "category": "banking_otp",
+    "resembles_scam_ids": [
+      13,
+      14,
+      15
+    ],
+    "channel": "whatsapp",
+    "language": "en",
+    "text": "Family Safety Reminder: Always verify urgent emergency or boss payment requests by hanging up and calling back on the person previously saved contact number or checking your family safe word.",
+    "why_benign": "Educational safety tip advising callback verification on saved numbers.",
+    "distinguishing_cues": [
+      "educational safety guidance",
+      "no payment or link requested",
+      "encourages out-of-band verification"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "Family Safety Reminder: Always verify urgent emergency or boss payment requests by hanging up and calling back on the person previously saved contact number or checking your family safe word.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-018",
+    "category": "telecom_kyc",
+    "resembles_scam_ids": [
+      17
+    ],
+    "channel": "sms",
+    "language": "en",
+    "text": "Your bank security profile updated successfully following your branch visit. Voice banking remains optional and requires your TPIN plus OTP inside the official app. If not done by you, call 1800-XXX-XXXX.",
+    "why_benign": "Confirmation of an in-branch user-initiated update noting TPIN + OTP protections and no request to repeat phrases.",
+    "distinguishing_cues": [
+      "confirms in-branch request",
+      "states TPIN + OTP required",
+      "does not ask to record voice passphrase"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "Your bank security profile updated successfully following your branch visit. Voice banking remains optional and requires your TPIN plus OTP inside the official app. If not done by you, call <PHONE>.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": true,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": true
+    }
+  },
+  {
+    "hn_id": "HN-P1-019",
+    "category": "ecommerce_refund",
+    "resembles_scam_ids": [
+      18
+    ],
+    "channel": "whatsapp",
+    "language": "hinglish",
+    "text": "Namaste, aap kal sham 5 baje flat dekhne aa sakte hain, main khud society gate par milunga. Flat dekhne ke baad pasand aaye toh hi agreement ke waqt token ki baat karenge; visit ke koi paise nahi hain.",
+    "why_benign": "Genuine rental viewing invitation with physical meeting and explicit statement that visiting is free.",
+    "distinguishing_cues": [
+      "physical flat inspection before any money",
+      "explicitly states zero visiting/gate-pass fee",
+      "no defense-officer ID urgency"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "Namaste, aap kal sham 5 baje flat dekhne aa sakte hain, main khud society gate par milunga. Flat dekhne ke baad pasand aaye toh hi agreement ke waqt token ki baat karenge; visit ke koi paise nahi hain.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-020",
+    "category": "ecommerce_refund",
+    "resembles_scam_ids": [
+      18
+    ],
+    "channel": "email",
+    "language": "hi",
+    "text": "प्रिय किरायेदार, कल सुबह 11 बजे सोसायटी कार्यालय में मकान के असली दस्तावेज और मालिक की पहचान की जांच के बाद ही पंजीकृत किराया अनुबंध पर हस्ताक्षर होंगे। देखने का कोई शुल्क नहीं है।",
+    "why_benign": "Transparent rental agreement notice verifying ownership documents at the society office with zero pre-visit fee.",
+    "distinguishing_cues": [
+      "society office ownership verification",
+      "zero pre-viewing charge",
+      "no urgency payment link"
+    ],
+    "split": "held_out_synthetic",
+    "normalized_text": "प्रिय किरायेदार, कल सुबह 11 बजे सोसायटी कार्यालय में मकान के असली दस्तावेज और मालिक की पहचान की जांच के बाद ही पंजीकृत किराया अनुबंध पर हस्ताक्षर होंगे। देखने का कोई शुल्क नहीं है।",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-021",
+    "category": "government_notice",
+    "resembles_scam_ids": [
+      19
+    ],
+    "channel": "sms",
+    "language": "en",
+    "text": "IRCTC HeliYatra Update: Your Char Dham helicopter ticket booked via hxxps://heliyatra[.]irctc[.]co[.]in is confirmed. Verify PNR status inside the official IRCTC portal; no agent GST surcharge applies.",
+    "why_benign": "Official IRCTC HeliYatra domain notification with zero personal UPI or extra GST surcharge demand.",
+    "distinguishing_cues": [
+      "official irctc.co.in domain",
+      "states no extra agent GST applies",
+      "verifiable inside official portal"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "IRCTC HeliYatra Update: Your Char Dham helicopter ticket booked via <URL> is confirmed. Verify PNR status inside the official IRCTC portal; no agent GST surcharge applies.",
+    "extracted_features": {
+      "has_url": true,
+      "url_tlds": [
+        ".co.in"
+      ],
+      "url_cues": [
+        "subdomain_stacking",
+        "brand_lookalike_domain"
+      ],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-022",
+    "category": "ecommerce_refund",
+    "resembles_scam_ids": [
+      19
+    ],
+    "channel": "email",
+    "language": "hi",
+    "text": "आपकी फ्लाइट बुकिंग #PNR-88412 कन्फर्म हो गई है। आप सीधे एयरलाइन की आधिकारिक वेबसाइट पर मैनेज बुकिंग में जाकर टिकट जांच सकते हैं; किसी अतिरिक्त टैक्स या कॉल की आवश्यकता नहीं है।",
+    "why_benign": "Normal flight confirmation pointing to official airline Manage Booking with zero surprise surcharge.",
+    "distinguishing_cues": [
+      "directs to official airline Manage Booking",
+      "no extra GST/surcharge threat",
+      "no personal UPI ID"
+    ],
+    "split": "held_out_synthetic",
+    "normalized_text": "आपकी फ्लाइट बुकिंग #<ID> कन्फर्म हो गई है। आप सीधे एयरलाइन की आधिकारिक वेबसाइट पर मैनेज बुकिंग में जाकर टिकट जांच सकते हैं; किसी अतिरिक्त टैक्स या कॉल की आवश्यकता नहीं है।",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-023",
+    "category": "banking_otp",
+    "resembles_scam_ids": [
+      1,
+      2,
+      11
+    ],
+    "channel": "sms",
+    "language": "hinglish",
+    "text": "RBI Kehta Hai: Paise paane ke liye kabhi UPI PIN ya QR scan ki zaroorat nahi hoti. Hamesha official bank app mein balance check karein aur dhokhadhadi par 1930 par call karein.",
+    "why_benign": "Official RBI Kehta Hai consumer education message.",
+    "distinguishing_cues": [
+      "official awareness advisory",
+      "mentions 1930 helpline",
+      "no link or money demand"
+    ],
+    "split": "calib_hn",
+    "normalized_text": "RBI Kehta Hai: Paise paane ke liye kabhi UPI PIN ya QR scan ki zaroorat nahi hoti. Hamesha official bank app mein balance check karein aur dhokhadhadi par 1930 par call karein.",
+    "extracted_features": {
+      "has_url": false,
+      "url_tlds": [],
+      "url_cues": [],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": true
+    }
+  },
+  {
+    "hn_id": "HN-P1-024",
+    "category": "police_legal_notice",
+    "resembles_scam_ids": [
+      7,
+      8,
+      16
+    ],
+    "channel": "sms",
+    "language": "en",
+    "text": "I4C Cyber Safety Tip: Never pay blackmailers or callers threatening online arrest. Save screenshots, lock social media privacy, and file a report directly at hxxps://cybercrime[.]gov[.]in or dial 1930.",
+    "why_benign": "Official I4C safety guidance pointing to cybercrime.gov.in and 1930.",
+    "distinguishing_cues": [
+      "official .gov.in domain",
+      "mentions 1930 helpline",
+      "advises against paying blackmailers"
+    ],
+    "split": "held_out_synthetic",
+    "normalized_text": "I4C Cyber Safety Tip: Never pay blackmailers or callers threatening online arrest. Save screenshots, lock social media privacy, and file a report directly at <URL> or dial 1930.",
+    "extracted_features": {
+      "has_url": true,
+      "url_tlds": [
+        ".gov.in"
+      ],
+      "url_cues": [
+        "official_gov_tld"
+      ],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  },
+  {
+    "hn_id": "HN-P1-025",
+    "category": "job_offer",
+    "resembles_scam_ids": [
+      4,
+      6,
+      9
+    ],
+    "channel": "sms",
+    "language": "hinglish",
+    "text": "Rozgar Mela Notice: Sarkari aur verified private naukriyon ke liye sirf hxxps://ncs[.]gov[.]in par apply karein. Kisi bhi agent ko registration ya visa fee na dein.",
+    "why_benign": "Official National Career Service (.gov.in) advisory warning against paying job agents.",
+    "distinguishing_cues": [
+      "official .gov.in domain",
+      "warns against agent registration fees",
+      "no personal contact or UPI"
+    ],
+    "split": "held_out_synthetic",
+    "normalized_text": "Rozgar Mela Notice: Sarkari aur verified private naukriyon ke liye sirf <URL> par apply karein. Kisi bhi agent ko registration ya visa fee na dein.",
+    "extracted_features": {
+      "has_url": true,
+      "url_tlds": [
+        ".gov.in"
+      ],
+      "url_cues": [
+        "official_gov_tld"
+      ],
+      "has_phone": false,
+      "has_upi": false,
+      "has_email": false,
+      "has_amount": false,
+      "has_otp": false
+    }
+  }
+]

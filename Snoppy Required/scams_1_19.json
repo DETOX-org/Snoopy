@@ -1,0 +1,738 @@
+[
+  {
+    "scam_id": 1,
+    "scam_name": "Fake Customer-Care Number Scam",
+    "what_it_is": "Fraudsters publish phone numbers that appear to belong to a bank, shopping platform, courier, utility provider, government service, or other organisation. A person searching for help contacts the fraudster themselves because the number looks authoritative.",
+    "how_it_unfolds": "The victim searches online or social media for a support number, calls a fraudulent listing, and reaches an impostor who claims to resolve a refund, account, delivery, or service problem. The impostor asks for confidential details, a payment, a verification code, an app installation, or remote access.",
+    "updated_version": "Search-engine manipulation, sponsored listings, copied business profiles, fake support pages, and messages that push users toward a fraudulent number can make the contact appear legitimate.",
+    "how_it_was_exposed": "Research material identifies the pattern through fake support listings and the requests made after contact, such as secrets, payments, or remote access. A listing's presence in search results is not proof that the number belongs to the real organisation.",
+    "what_they_steal": "Passwords, verification codes, identity details, payment credentials, money, device access, and access to related accounts.",
+    "features": "Compare a submitted phone number and its surrounding message with verified contact details and flag lookalike listings or requests for passwords, one-time codes, payment, or remote access. Warn the user to contact the organisation through its independently verified app or website and never share authentication codes.",
+    "keywords": [
+      "fake customer care",
+      "helpline number",
+      "support number",
+      "sponsored listing",
+      "toll free scam",
+      "verify otp",
+      "remote access",
+      "refund helpline"
+    ],
+    "messages": [
+      {
+        "channel": "Search Listing / SMS",
+        "sample_text": "24x7 Customer Care Helpline: 1800-XXX-XXXX. Facing issue with bank KYC, courier refund, or UPI transaction? Call our instant resolution desk now."
+      },
+      {
+        "channel": "WhatsApp / Call",
+        "sample_text": "Sir, to process your pending refund from our customer care desk, please share the 6-digit verification code sent to your mobile or install AnyDesk support."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 1) — Search-engine manipulation & fake support listing analysis"
+      },
+      {
+        "source_type": "Advisory Pattern",
+        "reference": "Cybercrime Helpline & Verified Official App Directory Guidelines"
+      }
+    ]
+  },
+  {
+    "scam_id": 2,
+    "scam_name": "Fake Refund-Agent Scam",
+    "what_it_is": "An impostor claims to be a refund, return, cashback, or complaint-resolution agent for a real or invented company. The scam exploits the expectation that a customer is owed money.",
+    "how_it_unfolds": "The victim reports a problem or responds to a refund message, then is moved to a fake support channel. The agent asks the victim to scan a QR code, approve a payment request, install a helper app, share a code, or reveal personal information under the claim that it is needed to release the refund.",
+    "updated_version": "Fake refund agents may combine cloned customer-care pages, QR codes, remote-access tools, accessibility permissions, or APK files, and may switch from a small refund issue to threats or further fees.",
+    "how_it_was_exposed": "The supplied India-focused research describes fake refund-agent journeys and highlights suspicious support channels, requests for secrets, and actions that are inconsistent with a genuine refund. A real refund should not require the customer to disclose a password or one-time code.",
+    "what_they_steal": "Money, payment authorisation, account credentials, identity information, and device access.",
+    "features": "Inspect refund messages, URLs, QR destinations, and requested actions for combinations such as an incoming-refund claim paired with a payment approval, code request, or remote-access installation. Alert the user that a genuine refund should be verified inside the official service and explain the specific suspicious action before they proceed.",
+    "keywords": [
+      "refund agent",
+      "cashback release",
+      "scan qr to receive",
+      "upi pin for refund",
+      "complaint resolution",
+      "helper app",
+      "refund failed"
+    ],
+    "messages": [
+      {
+        "channel": "WhatsApp",
+        "sample_text": "Hello, I am calling from the Refund Department regarding your failed transaction of Rs. 2,499. Scan this QR code and enter your UPI PIN to credit the refund directly to your bank."
+      },
+      {
+        "channel": "SMS",
+        "sample_text": "Your cashback of Rs. 1,500 is approved! Complete quick agent verification here: http://refund-claim-support[.]in within 15 mins or it will expire."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "India-Focused Research",
+        "reference": "Project Snoopy Scam Database (Entry 2) — Fake refund-agent journeys & QR/UPI deception"
+      },
+      {
+        "source_type": "Payment Safety Rule",
+        "reference": "NPCI / UPI Guideline: PIN is never required to receive money"
+      }
+    ]
+  },
+  {
+    "scam_id": 3,
+    "scam_name": "Fake Customer-Support Scam",
+    "what_it_is": "Fraudsters impersonate an online marketplace or seller-support team to exploit a complaint, order, return, or delivery issue. The contact may begin through a fake helpline, social account, search listing, or unsolicited message.",
+    "how_it_unfolds": "The victim seeks help or replies to a message, then is directed to an impostor who asks for account details, a QR scan, a payment approval, a screen-sharing session, or installation of an app. The attacker may claim that these steps are required to cancel an order or issue a refund.",
+    "updated_version": "Impersonated marketplace accounts combine fake customer-care listings with remote-support apps, malicious APKs, accessibility permissions, and payment-request deception.",
+    "how_it_was_exposed": "The supplied research identifies the pattern through impersonated support channels and requests that a legitimate support agent should not need, including secret codes or unnecessary device control. The user may discover the fraud when the real platform denies the contact or the order remains unresolved.",
+    "what_they_steal": "Money, marketplace credentials, personal data, payment authorisation, and control of the device.",
+    "features": "Check support URLs, social account identities, phone numbers, and messages for mismatches with verified marketplace contact routes, especially when the contact asks for a code, QR scan, payment approval, or remote access. Show a contextual warning and direct the user to open the marketplace app independently instead of following the supplied link or number.",
+    "keywords": [
+      "marketplace support",
+      "seller support",
+      "order cancellation",
+      "return issue",
+      "screen sharing",
+      "fake helpline",
+      "social media support"
+    ],
+    "messages": [
+      {
+        "channel": "Social Media Reply",
+        "sample_text": "We apologize for the delayed delivery! Please DM your order ID and WhatsApp number to @OfficialSupport_HelpDesk so our executive can cancel and refund immediately."
+      },
+      {
+        "channel": "Phone / WhatsApp",
+        "sample_text": "To cancel your accidental order on the shopping portal, download QuickSupport and share the 9-digit session ID so we can process the reversal."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 3) — Impersonated marketplace & seller-support channels"
+      },
+      {
+        "source_type": "Platform Verification",
+        "reference": "In-app official help center verification standard"
+      }
+    ]
+  },
+  {
+    "scam_id": 4,
+    "scam_name": "Fake Job-Offer or Registration-Fee Scam",
+    "what_it_is": "A fraudulent recruiter offers a job or interview but demands registration, document-verification, training, security, or processing fees before employment. The offer imitates a real employer or uses a fictitious company name.",
+    "how_it_unfolds": "The victim receives an offer or recruitment message, submits a CV and identity details, and is told to pay a fee to secure the role. After payment, the recruiter may request additional charges, disappear, or send a fabricated offer letter.",
+    "updated_version": "AI-written job descriptions, cloned employer branding, lookalike domains, messaging-app recruitment, and fabricated digital offer letters can make the offer appear convincing.",
+    "how_it_was_exposed": "The supplied India-focused report describes fee demands and verification steps, including checking whether the employer and recruiter can be confirmed through the company's own careers page. An offer letter or professional-looking logo alone does not establish legitimacy.",
+    "what_they_steal": "Application fees, identity documents, contact details, CV information, and sometimes account credentials.",
+    "features": "Compare recruiter domains and contact details with the employer's verified careers site, and flag advance fees, guaranteed selection, unusual urgency, or requests to move to unofficial channels. Explain the exact red flags and recommend confirming the vacancy directly with the employer before sharing documents or paying.",
+    "keywords": [
+      "registration fee",
+      "job offer letter",
+      "document verification fee",
+      "security deposit job",
+      "guaranteed selection",
+      "hr recruiter",
+      "processing fee"
+    ],
+    "messages": [
+      {
+        "channel": "Email",
+        "sample_text": "Congratulations! Your resume has been shortlisted for Senior Operations Executive. Pay a refundable Rs. 1,950 document-verification fee today to release your final Offer Letter."
+      },
+      {
+        "channel": "WhatsApp",
+        "sample_text": "Urgent hiring at top MNC! Direct joining without interview. Send Aadhaar, PAN, and Rs. 999 portal registration charge to confirm your slot."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "India-Focused Report",
+        "reference": "Project Snoopy Scam Database (Entry 4) — Recruitment advance-fee demands & lookalike domains"
+      },
+      {
+        "source_type": "Verification Guideline",
+        "reference": "Official company careers portal & domain verification check"
+      }
+    ]
+  },
+  {
+    "scam_id": 5,
+    "scam_name": "Fake Work-from-Home Data-Entry Job Scam",
+    "what_it_is": "This scam advertises easy remote work, data entry, form filling, or typing jobs and later invents penalties or fees. It often targets people seeking flexible income or employment quickly.",
+    "how_it_unfolds": "The applicant completes a short task or signs a contract, then receives a claim that accuracy targets were missed and a penalty must be paid. Other variants demand registration or software fees, collect identity documents, or threaten legal action over a fabricated agreement.",
+    "updated_version": "Digital contracts, fake HR portals, automated penalty notices, and messaging-app recruiters can create an appearance of formal employment without a verifiable employer.",
+    "how_it_was_exposed": "The supplied research describes the fee-and-penalty pattern and recommends verifying the company and terms independently. A demand for money to release wages or settle an implausible typing penalty is a warning sign, not proof of a valid debt.",
+    "what_they_steal": "Fees, identity documents, contact details, unpaid labour, and potentially credentials.",
+    "features": "Analyse job advertisements and follow-up messages for upfront charges, penalty clauses, guaranteed earnings, unverifiable employers, and demands to pay before receiving wages. Warn users to verify the employer and contract independently and not to pay a fee or penalty solely because an online recruiter threatens them.",
+    "keywords": [
+      "data entry job",
+      "form filling",
+      "typing work",
+      "accuracy penalty",
+      "work from home",
+      "legal notice penalty",
+      "e-stamp agreement"
+    ],
+    "messages": [
+      {
+        "channel": "WhatsApp / SMS",
+        "sample_text": "Earn Rs. 25,000/month from mobile! Simple PDF-to-Word typing and form filling work. No experience needed. Message HR now to start."
+      },
+      {
+        "channel": "Email / WhatsApp",
+        "sample_text": "LEGAL WARNING: Your submitted data-entry file scored 68% accuracy (below 90% threshold). Pay Rs. 5,500 server maintenance penalty within 4 hours or court notice will be dispatched."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 5) — Data-entry accuracy penalty & fake contract coercion"
+      },
+      {
+        "source_type": "Consumer Protection",
+        "reference": "Employment fraud & non-enforceable digital penalty notice guidance"
+      }
+    ]
+  },
+  {
+    "scam_id": 6,
+    "scam_name": "Overseas Job and Visa Fraud",
+    "what_it_is": "Fraudsters pose as overseas recruiters, placement agencies, visa consultants, or employers and promise jobs abroad. They exploit the complexity and urgency of immigration and recruitment processes.",
+    "how_it_unfolds": "The victim is offered a job or visa pathway, submits passport and personal details, and pays for registration, medical checks, processing, or a supposed work permit. Documents may be forged, and the recruiter may demand repeated fees or disappear.",
+    "updated_version": "Lookalike agency websites, forged offer letters, fake visa portals, copied recruiter profiles, and AI-generated recruitment material can make the process look official.",
+    "how_it_was_exposed": "The supplied report distinguishes verifiable recruitment and official immigration processes from claims made by intermediaries. A fee request, a convincing document, or an agent's claimed connections do not independently prove that a job or visa exists.",
+    "what_they_steal": "Fees, passport and identity details, employment history, contact information, and travel-document data.",
+    "features": "Check recruiter identity, domain age and consistency, employer confirmation, and whether the described visa process matches official government guidance. Warn users when a recruiter promises guaranteed visas or demands repeated unofficial payments, and recommend verification with the employer and relevant official authority.",
+    "keywords": [
+      "overseas job",
+      "work permit",
+      "visa consultant",
+      "guaranteed visa",
+      "abroad placement",
+      "embassy fee",
+      "medical checkup fee"
+    ],
+    "messages": [
+      {
+        "channel": "WhatsApp",
+        "sample_text": "Urgent vacancy in Canada / UAE / Europe! Warehouse & Hospitality staff needed. Free ticket & accommodation. Send passport front/back and Rs. 15,000 visa stamping fee."
+      },
+      {
+        "channel": "Email",
+        "sample_text": "Your Work Visa Approval copy is attached. Deposit $450 immigration clearance fee to our agent account before Friday to avoid visa cancellation."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Report",
+        "reference": "Project Snoopy Scam Database (Entry 6) — Overseas placement & forged visa portal patterns"
+      },
+      {
+        "source_type": "Official Guidance",
+        "reference": "Ministry of External Affairs / eMigrate & Official Embassy Visa Verification"
+      }
+    ]
+  },
+  {
+    "scam_id": 7,
+    "scam_name": "Digital-Arrest and Police-Impersonation Scam",
+    "what_it_is": "Criminals impersonate police, courts, customs, telecom regulators, or other authorities and falsely claim that the victim is implicated in a crime. They use fear and claimed legal authority to isolate the victim and force compliance.",
+    "how_it_unfolds": "The victim receives a call or video call alleging a parcel, identity, SIM, or legal case. The caller may demand secrecy, continuous video presence, identity documents, or immediate payment to avoid arrest, investigation, or public embarrassment.",
+    "updated_version": "Scammers can use spoofed caller IDs, fake digital warrants, uniforms, staged video backgrounds, and handoffs between supposed officials to create a coordinated performance.",
+    "how_it_was_exposed": "The supplied research describes the pressure tactics and notes that synthetic examples are illustrative rather than authentic victim transcripts. Demands to transfer money, stay on a private video call, or keep a supposed investigation secret are key warning signs.",
+    "what_they_steal": "Money, identity documents, contact lists, private information, and control over the victim's decisions.",
+    "features": "Detect combinations of claimed law-enforcement authority, threats of immediate arrest, secrecy demands, prolonged video calls, and requests for payment or sensitive documents. Display a high-priority warning explaining that the message matches an impersonation pattern and advise the user to end contact and verify through an independently found official channel.",
+    "keywords": [
+      "digital arrest",
+      "cbi officer",
+      "cyber crime police",
+      "trai disconnection",
+      "money laundering case",
+      "skype video call",
+      "rbi verification account"
+    ],
+    "messages": [
+      {
+        "channel": "Automated Call / IVR",
+        "sample_text": "TRAI Notice: Your mobile number will be disconnected in 2 hours due to illegal activities and money laundering complaints. Press 9 to speak to Cyber Crime Police."
+      },
+      {
+        "channel": "Video Call / WhatsApp",
+        "sample_text": "You are under Digital Arrest by CBI / Narcotics Bureau. Do not disconnect the video call or inform family members. Transfer your savings to the RBI supervision account for verification."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 7) — Coordinated authority impersonation & digital-arrest coercion"
+      },
+      {
+        "source_type": "Law Enforcement Advisory",
+        "reference": "I4C / Indian Cyber Crime Coordination Centre Advisory on Digital Arrest"
+      }
+    ]
+  },
+  {
+    "scam_id": 8,
+    "scam_name": "Courier Parcel-Accusation Scam",
+    "what_it_is": "An impostor claims that a parcel linked to the victim contains illegal goods, has a delivery problem, or is under investigation. The scam may imitate a courier, customs officer, or police agency.",
+    "how_it_unfolds": "The victim receives a call or message about a parcel, is transferred to a supposed investigator, and is pressured to disclose identity details, install an app, remain on video, or pay a fee to avoid legal consequences.",
+    "updated_version": "Fake courier notices, fabricated case numbers, spoofed numbers, malicious APKs disguised as tracking or challan apps, and digital-arrest threats may be chained together.",
+    "how_it_was_exposed": "The supplied research identifies the escalation from a parcel claim to authority impersonation, secretive calls, and requests for sensitive actions. The user should verify a shipment using the courier's official tracking channel rather than a link or number supplied by the caller.",
+    "what_they_steal": "Identity details, passport or national-ID information, money, device access, and account credentials.",
+    "features": "Check parcel messages for missing tracking details, suspicious links, unexpected APK downloads, threats, and transfers to supposed officials. Warn users to verify tracking independently and never install an app or pay an unofficial fee because a caller threatens arrest.",
+    "keywords": [
+      "parcel seized",
+      "illegal goods",
+      "customs investigation",
+      "fedex dhl courier",
+      "mdma drugs parcel",
+      "transfer to police",
+      "aadhaar linked parcel"
+    ],
+    "messages": [
+      {
+        "channel": "IVR / Phone Call",
+        "sample_text": "This is FedEx / DHL Security. A parcel sent using your Aadhaar number to Taiwan has been seized by Mumbai Customs containing illegal passports and narcotics. Connecting you to Crime Branch."
+      },
+      {
+        "channel": "SMS",
+        "sample_text": "Customs Alert: Your international package is detained under Section 111. Verify ID and pay clearance penalty at http://customs-parcel-verify[.]com immediately."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 8) — Courier-to-law-enforcement escalation pattern"
+      },
+      {
+        "source_type": "Verification Standard",
+        "reference": "Official courier airway-bill tracking & customs verification guidelines"
+      }
+    ]
+  },
+  {
+    "scam_id": 9,
+    "scam_name": "Task-Based Job or Deposit Scam",
+    "what_it_is": "A supposed employer offers simple online tasks, ratings, likes, reviews, or product orders in exchange for quick earnings. The victim is later told to deposit money to unlock tasks, recover a balance, or withdraw a displayed profit.",
+    "how_it_unfolds": "The victim receives a small initial reward or sees a fake earnings dashboard, then is moved to larger prepaid tasks or a group chat. When the victim tries to withdraw, the operator invents taxes, penalties, or account-verification fees and demands more deposits.",
+    "updated_version": "Fake dashboards, staged group testimonials, automated bots, and increasingly large task tiers can make the scheme appear successful at first.",
+    "how_it_was_exposed": "The supplied materials describe task-based job fraud and identify escalating deposits and blocked withdrawals as warning signs. A displayed balance or early small payout is not independent evidence that the platform is genuine.",
+    "what_they_steal": "Deposits, personal details, contact lists, and time spent performing unpaid tasks.",
+    "features": "Detect recruitment messages that combine easy guaranteed earnings with deposits, prepaid tasks, withdrawal unlock fees, or escalating payment tiers. Warn the user that an employer should not require repeated deposits to release wages and recommend stopping payments and independently checking the company.",
+    "keywords": [
+      "prepaid task",
+      "telegram task",
+      "like and subscribe earn",
+      "merchant task",
+      "unlock withdrawal",
+      "credit score penalty",
+      "review rating job"
+    ],
+    "messages": [
+      {
+        "channel": "WhatsApp / Telegram",
+        "sample_text": "Part-time online job! Just like YouTube videos / rate hotels on Google Maps and earn Rs. 150 per task (Rs. 3,000–8,000 daily). Contact our Telegram receptionist to claim your first Rs. 300 bonus."
+      },
+      {
+        "channel": "Telegram Group",
+        "sample_text": "Your VIP Merchant Task #3 is incomplete. Deposit Rs. 25,000 to complete the combo order and unlock your total wallet balance of Rs. 42,800."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 9) — Telegram/WhatsApp prepaid task & escalating deposit tiers"
+      },
+      {
+        "source_type": "Fraud Pattern Analysis",
+        "reference": "Pig-butchering / task-fraud fake dashboard mechanics"
+      }
+    ]
+  },
+  {
+    "scam_id": 10,
+    "scam_name": "Romance Scam",
+    "what_it_is": "A scammer builds an emotional or romantic relationship to obtain money, sensitive information, intimate material, or continued control over the victim. The profile may be stolen, fabricated, or partly AI-generated.",
+    "how_it_unfolds": "The attacker initiates contact on social or dating channels, builds trust over time, and then introduces an emergency, travel problem, gift parcel, investment pitch, or request for intimate images. Repeated requests and excuses may continue after the first payment.",
+    "updated_version": "AI-generated profile images, synthetic voices, fabricated professional or military identities, and staged video or voice messages can support the deception.",
+    "how_it_was_exposed": "The supplied research covers romance fraud, overseas-professional impersonation, and persona fabrication, while noting that synthetic examples are not authentic victim transcripts. Inconsistent identity claims, refusal to verify independently, urgency, secrecy, and escalating requests can expose the pattern.",
+    "what_they_steal": "Money, identity information, intimate images, account access, and personal details about family or friends.",
+    "features": "Analyse conversations for rapid intimacy, repeated emergencies, secrecy, requests for money or intimate images, and identity claims that cannot be independently verified. Offer a discreet, non-judgmental alert with steps to pause contact, verify the person's identity through another channel, and avoid sending money or private material.",
+    "keywords": [
+      "romance fraud",
+      "online relationship",
+      "emergency money transfer",
+      "gift parcel abroad",
+      "love bombing",
+      "overseas doctor engineer",
+      "secrecy request"
+    ],
+    "messages": [
+      {
+        "channel": "Dating App / WhatsApp",
+        "sample_text": "My love, I am stuck at the airport / oil rig and my bank card is frozen. Please wire $1,200 urgently so I can fly to meet you tomorrow—I will pay you back double."
+      },
+      {
+        "channel": "Instagram / Messaging",
+        "sample_text": "I sent you a surprise luxury gift box with cash and jewelry from London. The courier agent will message you—just pay the small customs clearance fee to receive it."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 10) — Romance fraud, overseas-professional personas & emergency lures"
+      },
+      {
+        "source_type": "Victim Support Standard",
+        "reference": "Non-judgmental verification & anti-coercion intervention steps"
+      }
+    ]
+  },
+  {
+    "scam_id": 11,
+    "scam_name": "Remote-Access Support Scam",
+    "what_it_is": "An impostor claims to be technical support, a platform employee, or a helper who needs control of the victim's device to fix a problem or process a refund. Remote-access tools are legitimate software but can be abused in this context.",
+    "how_it_unfolds": "The victim is told to install a remote-support app or browser extension and share a code. The attacker watches the screen, directs the victim to sensitive settings or payment pages, and may steal information or make unauthorised changes.",
+    "updated_version": "Fake support numbers, malicious browser extensions, accessibility permissions, and social engineering around refunds or account recovery can be combined with remote-control tools.",
+    "how_it_was_exposed": "The supplied research identifies unnecessary remote access and requests for authentication secrets as red flags. Installing a familiar remote-support tool is not itself proof of fraud; the surrounding request and caller identity matter.",
+    "what_they_steal": "Device control, passwords, authentication codes, personal files, and access to logged-in accounts.",
+    "features": "Flag support conversations that request remote-control software, accessibility permissions, screen sharing, or authentication codes without a verifiable service reason. Explain the risk and advise users to stop the session, uninstall unneeded tools, and contact the provider through its official app or website.",
+    "keywords": [
+      "anydesk",
+      "teamviewer",
+      "quicksupport",
+      "rustdesk",
+      "remote access",
+      "screen share",
+      "accessibility permission",
+      "9 digit code"
+    ],
+    "messages": [
+      {
+        "channel": "Phone Call",
+        "sample_text": "To update your bank KYC / unblock your account from our server, go to Play Store, install AnyDesk / TeamViewer QuickSupport, and read out the 9-digit address on your screen."
+      },
+      {
+        "channel": "Chat Support",
+        "sample_text": "Our automated system cannot process your refund remotely. Please grant screen-sharing permission so our technician can guide your banking app."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 11) — Abuse of legitimate remote-support tools & screen sharing"
+      },
+      {
+        "source_type": "Security Best Practice",
+        "reference": "Banking & telecom prohibition on remote-access apps for support"
+      }
+    ]
+  },
+  {
+    "scam_id": 12,
+    "scam_name": "Business Email Compromise and Invoice Redirection",
+    "what_it_is": "An attacker impersonates an executive, supplier, or colleague or compromises a real mailbox to redirect a payment or obtain confidential business information. The fraud relies on familiar business relationships and plausible-looking correspondence.",
+    "how_it_unfolds": "The attacker copies an email thread or sends a lookalike message with altered payment instructions, an urgent invoice, or a request for confidential files. A recipient acts on the message before independently verifying the sender or changed details.",
+    "updated_version": "Clone phishing, one-character domain differences, compromised vendor mailboxes, and AI-assisted writing can make fraudulent instructions fit naturally into an existing conversation.",
+    "how_it_was_exposed": "The supplied incident research describes a documented invoice-redirection investigation involving copied correspondence and a lookalike sender domain. The evidence included inconsistencies in sender details and payment instructions, rather than merely the fact that an invoice was received.",
+    "what_they_steal": "Business payments, supplier relationships, confidential correspondence, employee credentials, and commercial information.",
+    "features": "Compare sender domains, reply-to addresses, invoice details, and changed beneficiary instructions against prior trusted records, highlighting last-minute changes or unusual urgency. Prompt the user to verify payment changes using a separate known contact method before approving a transfer or disclosing confidential information.",
+    "keywords": [
+      "business email compromise",
+      "bec",
+      "invoice redirection",
+      "updated bank details",
+      "beneficiary change",
+      "wire transfer urgent",
+      "lookalike domain"
+    ],
+    "messages": [
+      {
+        "channel": "Business Email",
+        "sample_text": "Hi Accounts Team, Please note our primary bank account is undergoing an audit. Kindly remit the pending Invoice #INV-4092 payment to our updated beneficiary account attached below today."
+      },
+      {
+        "channel": "Reply-To Spoof Email",
+        "sample_text": "Following up on the attached vendor statement—please process the wire transfer before 3 PM cutoff and confirm once settled."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Incident Research",
+        "reference": "Project Snoopy Scam Database (Entry 12) — Documented invoice-redirection & lookalike sender domain investigation"
+      },
+      {
+        "source_type": "Corporate Control",
+        "reference": "Out-of-band phone verification policy for vendor bank changes"
+      }
+    ]
+  },
+  {
+    "scam_id": 13,
+    "scam_name": "Cloned Family-Member Voice Scam",
+    "what_it_is": "A caller uses a cloned or imitated voice to pretend to be a relative in distress and demand urgent help. The emotional familiarity of the voice is used to bypass normal verification.",
+    "how_it_unfolds": "The victim hears a supposed relative claiming to be injured, arrested, kidnapped, or in another emergency. The caller pressures the victim to keep the call secret and send money or share sensitive details immediately.",
+    "updated_version": "Voice cloning can be combined with spoofed caller IDs, snippets from public recordings, and a second caller pretending to be an official or intermediary.",
+    "how_it_was_exposed": "The supplied research describes voice-cloning as an enhancement to impersonation and distinguishes the technique from verified evidence of a particular scam's success rate. A familiar voice alone is not reliable proof of identity.",
+    "what_they_steal": "Money, private family information, identity details, and access to family accounts or contacts.",
+    "features": "Detect an urgent request for money or secrecy that relies on voice-only identity, particularly when the caller discourages independent confirmation. Advise the user to hang up and call the family member on a previously saved number or use a family verification phrase before acting.",
+    "keywords": [
+      "ai voice clone",
+      "family emergency call",
+      "relative in trouble",
+      "accident bail money",
+      "unknown number voice",
+      "family safe word"
+    ],
+    "messages": [
+      {
+        "channel": "Phone Call",
+        "sample_text": "Mom/Dad, I'm calling from a stranger's phone—I was in a car accident and police are holding me! Please don't tell anyone, just transfer Rs. 50,000 to this lawyer's UPI right now."
+      },
+      {
+        "channel": "WhatsApp Voice Note",
+        "sample_text": "Hey, my phone fell in water and I'm stuck at the station. Send Rs. 15,000 to my friend's number urgently, I'll call you back once I'm home."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 13) — Synthetic voice cloning & emotional urgency tactics"
+      },
+      {
+        "source_type": "Defense Protocol",
+        "reference": "Callback on saved number & family safe-word verification"
+      }
+    ]
+  },
+  {
+    "scam_id": 14,
+    "scam_name": "Cloned Boss or Executive Voice Scam",
+    "what_it_is": "An attacker imitates a manager or executive by voice to pressure an employee into making a payment, sharing confidential information, or bypassing normal approval procedures.",
+    "how_it_unfolds": "The employee receives a call or voice message that appears to come from a senior colleague and is told to act urgently, keep the request confidential, or use an unusual payment or data-transfer route.",
+    "updated_version": "AI-generated speech, spoofed caller identity, and supporting email or messaging impersonation can make the request appear to be part of a real business process.",
+    "how_it_was_exposed": "The supplied research treats cloned executive voice as a distinct impersonation pattern and notes that synthetic speech capability does not establish a universal detection rate. Unusual urgency and requests that bypass normal controls are practical warning signs.",
+    "what_they_steal": "Company funds, credentials, confidential documents, customer data, and internal access.",
+    "features": "Check urgent voice requests for unusual payment instructions, secrecy, deviations from approval procedures, and conflicts with known business records. Prompt the employee to verify the instruction with the executive through a separate established channel and follow the organisation's normal approval process.",
+    "keywords": [
+      "ceo voice fraud",
+      "executive voice clone",
+      "boss urgent call",
+      "bypass approval",
+      "confidential acquisition payment",
+      "gift cards boss"
+    ],
+    "messages": [
+      {
+        "channel": "Phone / Voice Note",
+        "sample_text": "Hi, I'm stepping into a confidential board meeting and can't email. I need you to authorize an urgent vendor payment immediately and keep this strictly between us until Monday."
+      },
+      {
+        "channel": "WhatsApp Audio",
+        "sample_text": "It's me—I'm travelling and need you to export the client database / send over the quarterly financials to this external consultant address right away."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 14) — Cloned executive voice & control-bypass pressure"
+      },
+      {
+        "source_type": "Enterprise Security",
+        "reference": "Dual-authorization & established internal channel verification"
+      }
+    ]
+  },
+  {
+    "scam_id": 15,
+    "scam_name": "Deepfake Live-Video Impersonation",
+    "what_it_is": "A fraudster uses manipulated or synthetic video to appear to be a trusted person, official, recruiter, or romantic contact. The goal is to make an identity claim feel more convincing during a live interaction.",
+    "how_it_unfolds": "The victim joins a video call and sees a person who appears familiar or authoritative, then is asked to transfer money, share a code, disclose private information, or comply with a threat.",
+    "updated_version": "Deepfake video may be combined with voice cloning, fake uniforms or backgrounds, spoofed contact details, and time pressure; visual realism alone cannot establish authenticity.",
+    "how_it_was_exposed": "The supplied research discusses live-video impersonation and explicitly separates established techniques from assumptions about success rates. Verification through an independent channel remains important even when the video looks convincing.",
+    "what_they_steal": "Money, identity information, authentication codes, private images, and trust-based access.",
+    "features": "Flag a video-call scenario when identity claims are paired with urgent payment, secrecy, authentication-code requests, or instructions to bypass usual verification, without claiming that visual analysis alone proves a deepfake. Recommend confirming the request through a separate trusted channel and provide a clear warning about the suspicious behaviour observed.",
+    "keywords": [
+      "deepfake video call",
+      "face swap scam",
+      "ai video impersonation",
+      "live video fraud",
+      "fake official video",
+      "synthetic face call"
+    ],
+    "messages": [
+      {
+        "channel": "Video Call",
+        "sample_text": "You can see me live on camera right now—this is not a joke. Authorize the corporate transfer immediately while we are on this video call."
+      },
+      {
+        "channel": "Video Call / Chat",
+        "sample_text": "Look, my camera is on so you know it's really me! My connection is weak so I have to hang up in 30 seconds—send the code right now."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 15) — Real-time deepfake video impersonation"
+      },
+      {
+        "source_type": "Verification Principle",
+        "reference": "Behavioral & out-of-band verification over visual realism"
+      }
+    ]
+  },
+  {
+    "scam_id": 16,
+    "scam_name": "AI-Generated Relationship Identity or Catfishing",
+    "what_it_is": "A person creates a false online persona using an invented biography, copied or AI-generated images, and fabricated social proof. The persona may be used for romance fraud, extortion, or to obtain private information.",
+    "how_it_unfolds": "The attacker establishes contact, tells a plausible life story, avoids independent verification, and gradually asks for money, intimate images, access, or help with a supposed emergency.",
+    "updated_version": "AI-generated headshots, synthetic voice messages, fabricated work histories, and coordinated fake profiles can make a persona appear consistent across platforms.",
+    "how_it_was_exposed": "The supplied investigative material covers catfishing and persona fabrication while cautioning that generated examples are illustrative. Image polish or an AI-looking profile alone is not sufficient proof; inconsistent details and behaviour should be considered together.",
+    "what_they_steal": "Money, intimate material, personal information, contact networks, and account access.",
+    "features": "Compare user-provided profile details, image reuse indicators, account history, and conversation behaviour for contradictions or patterns of fabricated identity, while treating any single signal as uncertain. Explain the specific inconsistency and suggest a low-risk verification step before the user shares money, intimate material, or sensitive details.",
+    "keywords": [
+      "ai persona",
+      "catfishing",
+      "fabricated biography",
+      "synthetic headshot",
+      "fake social proof",
+      "avoiding live verification"
+    ],
+    "messages": [
+      {
+        "channel": "Social DM",
+        "sample_text": "Hi! I saw your profile and felt an instant connection. I'm an architect currently working on a private government contract overseas so I can't do live video calls, only text and voice notes."
+      },
+      {
+        "channel": "Messaging App",
+        "sample_text": "I've never felt this close to anyone so fast. Can you send me some private photos or help me cover a temporary bank transfer issue until my contract clears?"
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Investigative Material",
+        "reference": "Project Snoopy Scam Database (Entry 16) — AI-generated personas & multi-signal identity verification"
+      },
+      {
+        "source_type": "OSINT Practice",
+        "reference": "Cross-platform consistency & low-risk identity verification checks"
+      }
+    ]
+  },
+  {
+    "scam_id": 17,
+    "scam_name": "Voice-Authentication Abuse",
+    "what_it_is": "An attacker attempts to use recorded, replayed, or synthetic speech to impersonate a person in a voice-based identity or approval process. It is an abuse technique that may support account takeover or other impersonation scams.",
+    "how_it_unfolds": "The attacker obtains voice samples or a recording and uses them in a call or voice-authentication flow. If the target system accepts the replay or imitation, the attacker may gain access or persuade staff to disclose information.",
+    "updated_version": "AI-generated speech and voice cloning can make old recordings more useful, but actual risk depends on the authentication system and its anti-spoofing controls.",
+    "how_it_was_exposed": "The supplied research discusses voice-authentication abuse as a technique and does not establish that every voice system can be defeated. An unexpected voice-verification request should be assessed in context rather than treated as conclusive evidence of fraud.",
+    "what_they_steal": "Identity assurance, account access, private information, and credentials protected by voice checks.",
+    "features": "Flag unusual requests to authenticate by voice, especially when paired with urgency, account-recovery claims, or instructions to ignore standard checks. Recommend a second independent authentication method and alert the user that a voice match alone may not prove the speaker's identity.",
+    "keywords": [
+      "voice biometrics",
+      "voice authentication",
+      "voice replay",
+      "synthetic speech bypass",
+      "say yes recording",
+      "voiceprint spoofing"
+    ],
+    "messages": [
+      {
+        "channel": "Phone Call",
+        "sample_text": "Hello, we are calling to verify your voice signature for account security. Please repeat the phrase 'My voice is my password' clearly three times."
+      },
+      {
+        "channel": "Helpdesk Call",
+        "sample_text": "I'm locked out of my account and lost my 2FA device, but you can verify my voiceprint right now on this call to reset my email and password."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 17) — Voice-biometric replay & synthetic speech abuse"
+      },
+      {
+        "source_type": "Authentication Standard",
+        "reference": "Multi-factor authentication fallback & anti-spoofing guidelines"
+      }
+    ]
+  },
+  {
+    "scam_id": 18,
+    "scam_name": "Rental and Property Deposit Fraud",
+    "what_it_is": "Fraudsters advertise a property they do not own or are not authorised to rent and use a convincing listing to collect deposits or personal documents. The listing may be copied from a genuine property advertisement.",
+    "how_it_unfolds": "The prospective tenant is shown attractive photos and a plausible story, then pressured to pay a refundable reservation deposit before viewing or verifying ownership. After payment, the advertiser disappears, invents extra fees, or the genuine owner denies the listing.",
+    "updated_version": "Cloned rental sites, bogus credit-check links, fraudulent application forms, and copied identity documents can make the listing and application process appear legitimate.",
+    "how_it_was_exposed": "The supplied property-fraud research identifies pressure to pay before verification, prices that seem unusually attractive, and mismatches between the advertiser and property ownership as warning signs. A listing image or a purported ownership document should be independently checked.",
+    "what_they_steal": "Deposits, identity documents, payslips, contact information, and other tenant application data.",
+    "features": "Compare listing photos and text for reuse, check whether the advertiser's identity and property details are consistent, and flag demands for deposits before an independently verified viewing or ownership check. Warn users not to send money or identity documents until they have confirmed the property and the advertiser through independent channels.",
+    "keywords": [
+      "rental deposit fraud",
+      "flat booking token",
+      "gate pass fee",
+      "army officer landlord",
+      "pay before visit",
+      "fake property listing"
+    ],
+    "messages": [
+      {
+        "channel": "Property Portal / WhatsApp",
+        "sample_text": "2BHK fully furnished flat available at Rs. 9,000/month (all inclusive). I am an Army/CISF officer posted out of station. Pay Rs. 2,000 refundable gate-pass/visiting token so the caretaker can show you the flat."
+      },
+      {
+        "channel": "Email / Chat",
+        "sample_text": "Five other tenants want to book today. Transfer 1 month security deposit now to lock the apartment before our physical inspection tomorrow."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Property-Fraud Research",
+        "reference": "Project Snoopy Scam Database (Entry 18) — Pre-viewing token/deposit lures & cloned listings"
+      },
+      {
+        "source_type": "Tenant Verification",
+        "reference": "In-person inspection & land/society ownership verification rule"
+      }
+    ]
+  },
+  {
+    "scam_id": 19,
+    "scam_name": "Fake Travel Booking or Holiday-Package Fraud",
+    "what_it_is": "A fraudulent travel agent or website advertises a holiday, pilgrimage, flight, or hotel package that is not actually available. The offer may imitate a legitimate provider or use copied travel images and testimonials.",
+    "how_it_unfolds": "The traveller submits dates and identity details, pays an advance or the full price, and receives a fabricated voucher or itinerary. The traveller later learns that no booking exists or is asked to pay additional fees.",
+    "updated_version": "Cloned booking sites, fake social accounts, AI-generated testimonials, search advertisements, and unrelated personal payment accounts can support the deception.",
+    "how_it_was_exposed": "The supplied research identifies nonexistent bookings, copied materials, and payment details inconsistent with a verified provider as indicators. A polished itinerary or voucher does not prove that the airline, hotel, or travel service has a reservation.",
+    "what_they_steal": "Travel payments, identity documents, contact details, and travel plans.",
+    "features": "Check travel offers for unusually large discounts, inconsistent business details, unverified payment recipients, copied content, and missing confirmation from the actual provider. Advise the user to verify the reservation directly with the airline, hotel, or official booking service before paying further fees.",
+    "keywords": [
+      "fake holiday package",
+      "pilgrimage booking scam",
+      "char dham helicopter fraud",
+      "cheap flight voucher",
+      "fake hotel confirmation",
+      "travel agent scam"
+    ],
+    "messages": [
+      {
+        "channel": "Instagram Ad / WhatsApp",
+        "sample_text": "Flash Deal! 5N/6D Kashmir / Bali / Char Dham VIP Helicopter Package at 65% OFF! Limited seats—pay 50% advance via UPI today to receive your confirmed PNR and hotel voucher."
+      },
+      {
+        "channel": "Email / WhatsApp",
+        "sample_text": "Your booking voucher is generated! Please pay an additional Rs. 4,500 GST and peak-season surcharge within 2 hours to keep your flight tickets active."
+      }
+    ],
+    "sources": [
+      {
+        "source_type": "Research Material",
+        "reference": "Project Snoopy Scam Database (Entry 19) — Nonexistent travel vouchers & cloned booking channels"
+      },
+      {
+        "source_type": "Traveller Verification",
+        "reference": "Direct PNR / hotel reservation check via official carrier or property"
+      }
+    ]
+  }
+]

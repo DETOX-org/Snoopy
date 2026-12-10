@@ -1,0 +1,30 @@
+{
+  "schema_version": "2.0.0",
+  "bundle_name": "snoopy_android_runtime_1_78",
+  "generated_at": "2026-12-10T21:36:43.271Z",
+  "source_dataset": "core/dataset/snoopy_scam_dataset_1_78_unified.json",
+  "source_dataset_sha256": "778e6c1fb76a46f53bf973e7ac1fb3d375332b193f1a872354c34ca2f989a2bb",
+  "runtime_asset_file": "snoopy_runtime_1_78.json",
+  "runtime_asset_sha256": "dfa3e645790ef3f2990d0d8298db0ca5524beba949f97059632c2cc4a3584a9e",
+  "runtime_raw_bytes": 585144,
+  "runtime_gzip_bytes": 122030,
+  "counts": {
+    "scams": 78,
+    "stage_flow_steps": 360,
+    "weighted_keywords": 1439,
+    "regex_patterns": 36,
+    "scam_chains": 36,
+    "scam_similarity_edges": 239
+  },
+  "play_store_compliance": {
+    "read_sms_permission": false,
+    "receive_sms_permission": false,
+    "supported_input_surfaces": [
+      "clipboard_paste",
+      "android_share_intent_ACTION_SEND",
+      "opt_in_notification_listener"
+    ],
+    "on_device_only_analysis": true,
+    "synthetic_only_kb": true
+  }
+}

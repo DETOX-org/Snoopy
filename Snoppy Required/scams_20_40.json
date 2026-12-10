@@ -1,0 +1,1817 @@
+[
+  {
+    "scam_id": 20,
+    "scam_name": "Fake Hotel/Airline Customer-Care Number Scam",
+    "victim_reporting_phrasing": [
+      "I searched Google for MakeMyTrip customer care and called the number that appeared on top with the verified-looking listing.",
+      "The man said my hotel refund was stuck and sent an APK on WhatsApp, asking me to install it and share my screen.",
+      "He first made me transfer ₹1 to check my account, and within minutes ₹18 lakh was gone from my savings.",
+      "I only wanted to cancel a booking. I did not share any OTP, still the money got debited.",
+      "Google pe customer care number dekha, wahi number tha, isliye bharosa ho gaya."
+    ],
+    "scammer_keywords_and_triggers": [
+      "customer care number",
+      "24x7 toll-free helpline",
+      "refund stuck in payment gateway",
+      "booking cancellation refund",
+      "install this app to receive refund",
+      "share your screen",
+      "AnyDesk",
+      "TeamViewer QuickSupport",
+      "screen-mirroring APK",
+      "₹1 verification transfer",
+      "amount will be reversed",
+      "share OTP for verification",
+      "approve the UPI request",
+      "do not disconnect the call",
+      "WhatsApp support executive"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "Phone call transcript",
+        "text": "MakeMyTrip customer care, good morning. Your refund of [AMOUNT] is stuck in the payment gateway. To release it, install this support app from [LINK] and share your screen. I will guide you step by step, don't worry."
+      },
+      {
+        "channel": "WhatsApp",
+        "text": "Sir, your hotel booking is cancelled and refund is pending. Please install the app [LINK] and do a ₹1 test transfer to [PHONE] so we can verify your account. After that [AMOUNT] will be credited within 10 minutes."
+      },
+      {
+        "channel": "SMS",
+        "text": "Dear Customer, your refund for booking ID MMTP[digits] is on hold. Contact our 24x7 helpline [PHONE] immediately. Keep your card and UPI details ready. Do not share OTP with anyone."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Poisoned listing: the fraudster seeds a fake helpline through search-engine optimisation, sponsored results, edited Google Maps business details, or replies to complaints on social media, so the number appears above or beside the real brand.",
+      "Stage 2 - Credible contact: the caller answers with the brand name, asks for the booking ID or registered mobile number, and confirms a refund or cancellation problem that sounds exactly like the victim's issue.",
+      "Stage 3 - Channel switch and tooling: the conversation moves to WhatsApp, where the fraudster sends a screen-mirroring APK or asks the victim to install AnyDesk, TeamViewer QuickSupport or a similar remote-access app for 'refund processing'.",
+      "Stage 4 - Account takeover: a ₹1 test transfer or UPI collect request is used to open the payment flow; screen sharing then exposes OTPs, UPI PIN entry, bank app screens and account balances, or the victim approves a debit request believing it is a refund step.",
+      "Stage 5 - Drain and vanish: multiple debits, card charges or loan applications are pushed through in quick succession, the caller keeps the victim on the line, and the number is switched off or the listing removed once the account is emptied."
+    ],
+    "preventive_early_warning_signals": [
+      "The support number came from a search result, Google Maps listing or social-media reply rather than the official app or the brand's verified website.",
+      "A refund is being handled over WhatsApp and requires installing an APK, screen sharing, remote access or a UPI collect approval.",
+      "The agent asks for a ₹1 test transfer, OTP, UPI PIN, card CVV or bank login to 'verify' or 'release' a refund.",
+      "The caller creates urgency, refuses to let the victim call back on an official number, or says the refund will lapse if the call is disconnected."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Same refund pretext and remote-access payload as #2 Fake Refund-Agent Scam; the only difference is that the victim initiates contact through a poisoned customer-care listing.",
+      "Shares APK delivery, screen sharing and accessibility-abuse mechanics with #31 Fake App-Store Listing/Malicious App.",
+      "Uses UPI collect requests and QR payment approval in the same way as #34 QRishing and #21 Fake Ticket Resale.",
+      "Mirrors #3 Fake E-commerce Customer-Support Scam's brand impersonation and off-platform support channel."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Scamsters pose as online travel firm executives, dupe Coimbatore folk",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/coimbatore/scamsters-pose-as-online-travel-firm-executives-dupe-coimbatore-folk/articleshow/123752512.cms",
+        "supports": "Fake MakeMyTrip care number found through search, WhatsApp contact, screen-mirroring APK, ₹1 transfer, about ₹18 lakh lost and roughly 50 victims."
+      },
+      {
+        "title": "Cybercriminals using Fake Customer Care Numbers/Helplines to defraud citizens",
+        "publisher": "Indian Cybercrime Coordination Centre (I4C), MHA",
+        "url": "https://i4c.mha.gov.in/theme/resources/advisories/CybercriminalsusingFakeCustomerCareNumberstodefraudcitizens.pdf",
+        "supports": "SEO poisoning of search results, editing of Google Maps contact details, social-media monitoring, and instructions to transfer funds to fraudster accounts."
+      },
+      {
+        "title": "Fake Customer Care Numbers: How Cyber Fraudsters Are Targeting Consumers Searching For Refunds On Google",
+        "publisher": "ETV Bharat",
+        "url": "https://www.etvbharat.com/en/bharat/fake-customer-care-numbers-how-cyber-fraudsters-are-targeting-consumers-searching-for-refunds-on-google-enn26111403277",
+        "supports": "Scale of financial cyber fraud in India and the search-refund vector used to pull victims toward fake helplines."
+      },
+      {
+        "title": "Cyber Safety DOs and DON'Ts",
+        "publisher": "Indian Cybercrime Coordination Centre (I4C), MHA",
+        "url": "https://i4c.mha.gov.in/cyber-awareness-material/book/DOs%20Donts%20English.pdf",
+        "supports": "Official guidance on not sharing OTPs, card details or remote access with unverified callers."
+      }
+    ]
+  },
+  {
+    "scam_id": 21,
+    "scam_name": "Fake Event/Travel Ticket Resale Scam",
+    "victim_reporting_phrasing": [
+      "I saw an Instagram reel saying two Gold passes were available for the Diljit show, so I messaged the account.",
+      "The seller sent a QR code and I paid ₹28,500, but then he said the payment did not reflect and asked me to pay again.",
+      "I received a BookMyShow confirmation email, but at the gate the ticket was invalid and the seller had blocked me.",
+      "He showed screenshots of other deals and said the ticket would be transferred in 10 minutes if I paid the full amount.",
+      "Usne screenshot bheja tha, sab genuine lag raha tha, isliye maine advance bhej diya."
+    ],
+    "scammer_keywords_and_triggers": [
+      "gold pass",
+      "fan page",
+      "DM for tickets",
+      "sold-out show",
+      "face value",
+      "below face value",
+      "last two tickets",
+      "booking will be transferred",
+      "BookMyShow confirmation",
+      "payment not reflecting",
+      "pay again and I will refund extra",
+      "processing fee",
+      "cancellation charge",
+      "scan this QR",
+      "booked for a friend who cancelled"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "Instagram DM",
+        "text": "Hi, I have 2 Gold passes for the [artist] Ahmedabad show. My friend can't go now. Face value [AMOUNT] each. I will transfer the ticket on BookMyShow after payment. Serious buyers only, no timepass."
+      },
+      {
+        "channel": "WhatsApp",
+        "text": "Payment not reflected on my side sir, maybe bank issue. Please scan this QR [LINK] and pay [AMOUNT] again, I will return the extra immediately. Ticket transfer window closes in 15 minutes."
+      },
+      {
+        "channel": "Email",
+        "text": "From: bookmyshow.confirm@[lookalike-domain] Subject: Your booking is confirmed - 2 Gold Passes for [AMOUNT]. Download your e-ticket at [LINK]. The booking ID cannot be found in the official BookMyShow app."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Scarcity lure: the fraudster posts reels, comments or stories offering 'gold' or 'fan pit' passes for a sold-out concert, cricket match or train, usually claiming a friend cancelled or an extra pair is available.",
+      "Stage 2 - Trust theatre: the victim is moved to WhatsApp and shown screenshots of tickets, past 'successful deals', a masked ID card or a fake booking confirmation to establish that the seller is a genuine fan.",
+      "Stage 3 - Off-platform payment: the seller insists on a personal UPI ID or QR code instead of the official ticketing platform's resale or transfer flow, often asking for full payment before transfer.",
+      "Stage 4 - Excuse loop: after the first payment the seller claims the money did not reflect, the seat lock is expiring, or GST/processing/cancellation charges are needed, and demands a second or third payment.",
+      "Stage 5 - Exit: the ticket is never transferred, the confirmation email is a lookalike or edited screenshot, and the seller blocks the victim or deletes the account."
+    ],
+    "preventive_early_warning_signals": [
+      "The seller will not use the official platform's ticket-transfer or authorised resale feature and insists on personal UPI or QR payment.",
+      "The price is below face value for a sold-out event, or the seller claims a friend cancelled and only two passes remain.",
+      "After payment, the seller says the amount did not reflect and asks for a repeat payment or an extra processing/cancellation fee.",
+      "The confirmation email comes from a lookalike domain, the booking ID cannot be found in the official app, or the seller refuses a live video call at the venue gate."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares QR-code and UPI collect payment mechanics with #34 QRishing and #20 Fake Customer-Care Number Scam.",
+      "Uses a fabricated online persona and stolen or edited ticket screenshots in the same way as #39 Fake Social-Media Profile/Impersonation and #30 Catfishing/Persona Fabrication.",
+      "Exploits scarcity and time pressure like #24 Fake Coaching/Admission Seat Scam, where 'seats closing today' overrides verification.",
+      "Moves the victim off the official platform, a pattern also seen in #3 Fake E-commerce Customer-Support Scam and #25 Fake Recruiter Scam."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Lured by Gold pass to singer Diljit Dosanjh concert, Ahmedabad woman loses Rs 28,500 to cyberscamsters",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/lured-by-gold-pass-to-singer-diljit-dosanjh-concert-ahmedabad-woman-loses-rs-28500-to-cyberscamsters/articleshow/136345778.cms",
+        "supports": "Instagram reel to WhatsApp to QR payment; seller claimed payment failed, demanded repeat payments and added cancellation/processing fees; ₹28,500 lost."
+      },
+      {
+        "title": "I got scammed - Travis Scott India",
+        "publisher": "Reddit r/TravisScottIndia",
+        "url": "https://www.reddit.com/r/TravisScottIndia/comments/1o5zx2i/i_got_scammed_travis_scott/",
+        "supports": "Victim paid ₹4,350, received a fake BookMyShow email, and the seller stopped replying."
+      },
+      {
+        "title": "BookMyShow has a warning for all ticket buyers",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/coldplays-music-of-the-spheres-world-tour-2025-bookmyshow-has-a-warning-for-all-ticket-buyers/articleshow/113604481.cms",
+        "supports": "Official warning that unauthorised platforms and sellers listing concert tickets are illegal and unsafe."
+      },
+      {
+        "title": "IRCTC warns passengers against fake ticketing app",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/aurangabad/irctc-warns-passengers-against-fake-ticketing-app/articleshow/102486297.cms",
+        "supports": "Phishing links pushing a fake IRCTC Rail Connect app, showing the same resale/app-install vector in rail ticketing."
+      }
+    ]
+  },
+  {
+    "scam_id": 22,
+    "scam_name": "Fake Internship Certificate / Registration-Fee Scam",
+    "victim_reporting_phrasing": [
+      "A Google Form was forwarded in our college WhatsApp group for an internship with a certificate and ₹15,000 stipend.",
+      "They asked for ₹250 registration and said it was fully refundable after completion, so I paid.",
+      "There was no offer letter or NDA, only a WhatsApp group where they kept posting motivational messages.",
+      "For two weeks they gave us copy-paste tasks and then the group was deleted without any stipend.",
+      "Form college group mein aaya tha, isliye kisi ne verify nahi kiya."
+    ],
+    "scammer_keywords_and_triggers": [
+      "work from home internship",
+      "certificate and stipend",
+      "registration fee",
+      "refundable security deposit",
+      "Google Form registration",
+      "no interview required",
+      "immediate joining",
+      "WhatsApp group onboarding",
+      "task completion certificate",
+      "offer letter after payment",
+      "ISO certified company",
+      "college collaboration",
+      "certificate verification charge",
+      "limited slots",
+      "stipend credited after 30 days"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "WhatsApp forwarded message",
+        "text": "Internship opportunity for all students! Work from home, certificate + stipend [AMOUNT]/month. No interview. Registration only ₹250 (refundable). Fill this Google Form [LINK]. Limited slots, forward to your classmates."
+      },
+      {
+        "channel": "Email",
+        "text": "Dear Candidate, congratulations! You are selected for the HR internship. Pay the refundable security deposit of [AMOUNT] to UPI [PHONE] to receive your offer letter and joining kit. This amount is refunded with your first stipend."
+      },
+      {
+        "channel": "WhatsApp group",
+        "text": "Good morning interns! Today's task: copy 20 company names into the sheet. Certificate will be issued after the [AMOUNT] verification fee. Share the payment screenshot in this group."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Campus seeding: a Google Form or poster is forwarded through college WhatsApp groups, Telegram channels and student influencers, using a familiar college name, an ISO/startup logo and 'limited slots' to create peer pressure.",
+      "Stage 2 - Low-friction capture: the form collects name, college, phone, UPI ID and a small registration or 'refundable security deposit' of ₹150-₹500, an amount students can pay without asking parents.",
+      "Stage 3 - Fake onboarding: victims are added to a WhatsApp group, given an induction call, and assigned vague copy-paste, data-entry or social-media tasks to simulate a real internship.",
+      "Stage 4 - Fee escalation: the operator invents certificate verification, training kit, ID card or documentation charges, and delays the promised stipend; some victims are asked for a ₹10,000 deposit against a ₹15,000 monthly stipend.",
+      "Stage 5 - Disappearance: the group is deleted or muted, the certificate arrives as a template with an unverifiable logo and no employer address, and the company domain or phone number stops working."
+    ],
+    "preventive_early_warning_signals": [
+      "A fee, deposit or 'refundable security amount' is demanded before an offer letter, interview or signed internship agreement.",
+      "The entire process runs through a Google Form and WhatsApp group with no company email domain, no NDA, no reporting manager and no verifiable office.",
+      "The internship promises unusually high stipend for vague copy-paste work and uses 'no interview' or 'immediate joining' as a selling point.",
+      "The certificate has no verifiable reference number or company address, and the organisation cannot be found on the official AICTE internship portal or the company's own website."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares the advance-fee-before-employment mechanic with #25 Fake Recruiter Scam and the job-offer fee pattern in the existing database.",
+      "Targets students with small 'refundable' payments in the same way as #23 Fake Scholarship/Exam-Paper Leak Scam and #24 Fake Coaching/Admission Seat Scam.",
+      "Uses WhatsApp-only onboarding and a fabricated company identity like #39 Fake Social-Media Profile/Impersonation.",
+      "The certificate-as-proof tactic overlaps with #24's fake admission letters and #31's fake app/store legitimacy signals."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Several Bengaluru students fall prey to online internship scams",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/bengaluru/several-bengaluru-students-fall-prey-to-online-internship-scams/articleshow/121938429.cms",
+        "supports": "Google Form circulated in WhatsApp groups, ₹250-₹500 fee, vague WhatsApp group, no real work and only a certificate template."
+      },
+      {
+        "title": "GU students lose money to internship fraud",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/gu-students-lose-money-to-internship-fraud/articleshow/133041804.cms",
+        "supports": "Students paid ₹10,000 each as a refundable deposit for an internship promising a ₹15,000 monthly stipend."
+      },
+      {
+        "title": "Internship scam disguised as NGO - no offer letter",
+        "publisher": "Reddit r/india",
+        "url": "https://www.reddit.com/r/india/comments/1l4o4x0/internship_scam_disguised_as_ngo_no_offer_letter/",
+        "supports": "₹150 registration fee described as a refundable security deposit, induction call, and no offer letter or NDA."
+      },
+      {
+        "title": "AICTE Internship Portal",
+        "publisher": "All India Council for Technical Education",
+        "url": "https://internship.aicte-india.org/",
+        "supports": "Official portal used to verify internships; AICTE has warned about impersonators running lookalike sites and charging fees."
+      }
+    ]
+  },
+  {
+    "scam_id": 23,
+    "scam_name": "Fake Scholarship / Exam-Paper Leak Scam",
+    "victim_reporting_phrasing": [
+      "I got a message that my scholarship of ₹10,000 was on hold and I must pay ₹499 processing fee before 6 PM.",
+      "The link opened a site exactly like the National Scholarship Portal and asked for my bank details and OTP.",
+      "On Telegram they said the NEET paper was available, pay ₹5,000 booking and ₹25,000 for the PDF.",
+      "After payment the PDF opened blank and the admin blocked me on Telegram.",
+      "Madam called saying scholarship will lapse if I don't share the OTP within ten minutes."
+    ],
+    "scammer_keywords_and_triggers": [
+      "scholarship on hold",
+      "processing fee",
+      "release scholarship amount",
+      "National Scholarship Portal",
+      "OTR number",
+      "bank account verification",
+      "share OTP to credit amount",
+      "last date today",
+      "application will be rejected",
+      "leaked exam paper",
+      "original paper confirmed",
+      "Telegram channel",
+      "booking amount",
+      "password-protected PDF",
+      "guaranteed rank"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "SMS",
+        "text": "Dear student, your scholarship of [AMOUNT] is on hold due to bank verification. Pay ₹499 processing fee at [LINK] before 6 PM today or your application will be rejected. - Scholarship Cell"
+      },
+      {
+        "channel": "Telegram",
+        "text": "NEET 2026 original paper confirmed. Booking ₹5,000. Full PDF ₹25,000. Payment only to UPI [PHONE]. PDF password shared after payment. No timepass, only serious students."
+      },
+      {
+        "channel": "Phone call transcript",
+        "text": "Madam, I am calling from the National Scholarship Portal helpdesk. Your [AMOUNT] is approved but your account is not verified. Tell me the OTP you received and I will release it right now."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Anxiety trigger: the fraudster exploits a real scholarship deadline, counselling date or exam window, sending SMS, WhatsApp or Telegram messages that claim the victim's money, rank or paper is at immediate risk.",
+      "Stage 2 - Lookalike channel: the victim is pushed to a cloned scholarship portal, a lookalike government domain or a Telegram channel that mimics an official helpline, complete with logos, forms and fake notices.",
+      "Stage 3 - Small paid unlock: a modest processing, verification or 'paper booking' fee is demanded, low enough to feel routine and urgent; exam-leak variants ask ₹5,000 to reserve a paper and ₹12,500-₹50,000 for the full PDF.",
+      "Stage 4 - Credential or file trap: scholarship variants collect bank account, card and OTP details to 'credit' the amount; exam-leak variants deliver a password-protected or blank PDF after payment and demand more money to open it.",
+      "Stage 5 - Block and exit: the account is drained or the PDF is useless, the caller/channel blocks the victim, and the lookalike site or Telegram group disappears or renames itself."
+    ],
+    "preventive_early_warning_signals": [
+      "A government scholarship is said to require a processing, verification or release fee; official portals such as scholarships.gov.in do not ask for money to credit a scholarship.",
+      "The link's domain is not scholarships.gov.in or the official state portal, even if the page copies the logo and layout.",
+      "Someone asks for an OTP, card number, CVV or bank password to 'release' a scholarship or verify an account.",
+      "A Telegram channel claims to sell a leaked exam paper; leaked-paper offers are illegal and almost always end in a blank, password-protected or unrelated PDF after payment."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares the small student-facing fee and urgency model with #22 Fake Internship Certificate/Registration-Fee Scam and #24 Fake Coaching/Admission Seat Scam.",
+      "Uses lookalike government portals and credential harvesting like #33 Fake CAPTCHA/ClickFix and #36 Pharming/DNS Hijacking.",
+      "The OTP-and-bank-details call script overlaps with #20 Fake Customer-Care Number Scam and #2 Fake Refund-Agent Scam.",
+      "The Telegram 'guaranteed paper' persona mirrors #39 Fake Social-Media Profile/Impersonation and #30 Catfishing/Persona Fabrication."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Cops warn parents, students about scholarship fraud",
+        "publisher": "The Times of India (Chennai)",
+        "url": "https://timesofindia.indiatimes.com/city/chennai/cops-warn-parents-students-about-scholarship-fraud/articleshow/131101985.cms",
+        "supports": "Police warning on processing-fee demands and collection of OTP, card and bank details in the name of scholarships."
+      },
+      {
+        "title": "Fake papers, Telegram, stolen logins: how fraudsters use tech to make a killing out of NEET anxiety",
+        "publisher": "ThePrint",
+        "url": "https://theprint.in/india/fake-papers-telegram-stolen-logins-how-fraudsters-use-tech-to-make-a-killing-out-of-neet-anxiety/2960696/",
+        "supports": "Telegram channels, ₹5,000 booking payments, password-protected PDFs priced ₹12,500-₹50,000, blank files and blocking after payment."
+      },
+      {
+        "title": "National Scholarship Portal",
+        "publisher": "Government of India",
+        "url": "https://scholarships.gov.in/",
+        "supports": "Official portal for scholarship applications and OTR registration; used to verify that a link or fee demand is fake."
+      }
+    ]
+  },
+  {
+    "scam_id": 24,
+    "scam_name": "Fake Coaching/Admission Seat Scam",
+    "victim_reporting_phrasing": [
+      "An agent showed us a furnished office and promised a confirmed MBBS seat in a private college under management quota.",
+      "We paid ₹15 lakh as donation and got a provisional admission letter with a college seal.",
+      "He said the management quota seats were closing that day and we must pay the balance before evening.",
+      "After the transfer the office shut and his phone switched off; the college said no such admission was ever made.",
+      "Agent ne office dikhaya, letter pe college ka seal tha, hum believe kar gaye."
+    ],
+    "scammer_keywords_and_triggers": [
+      "confirmed seat",
+      "management quota",
+      "NRI quota",
+      "direct admission",
+      "no NEET required",
+      "donation",
+      "seat-blocking amount",
+      "provisional admission letter",
+      "college affiliation",
+      "UGC approved",
+      "counselling round closing",
+      "pay today",
+      "refund if not allotted",
+      "agent",
+      "cloned college website"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "WhatsApp",
+        "text": "Congratulations! Confirmed MBBS seat at [college] under management quota. Only 2 seats left. Pay seat-blocking amount [AMOUNT] today to the account shared below. Direct admission, no counselling needed."
+      },
+      {
+        "channel": "Phone call transcript",
+        "text": "I am from the admission cell of [college]. Your daughter's NEET score is low, but we can adjust her under NRI quota. Don't discuss with anyone, these seats are unofficial. Transfer [AMOUNT] before 5 PM."
+      },
+      {
+        "channel": "Email attachment",
+        "text": "Subject: Provisional Admission Letter - MBBS 2026. The attached letter carries a college seal and claims UGC/AICTE approval, but has no verifiable reference number and asks for the balance [AMOUNT] before document verification."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Lead generation: agents approach families through coaching-centre contacts, Telegram/WhatsApp admission groups and 'direct admission' ads, using real college names and low-rank anxiety to start a conversation.",
+      "Stage 2 - Credibility theatre: the family is invited to a furnished office, shown brochures, fake ID cards and 'past success' letters, and given a cloned college website or a WhatsApp account dressed up as an admission counsellor.",
+      "Stage 3 - Seat urgency: the agent claims only one or two management/NRI quota seats remain, that the counselling round is closing, or that a 'blocking amount' must be paid today to hold the seat.",
+      "Stage 4 - Document forgery: a provisional admission letter, fee receipt or allotment screenshot is issued with a fake seal and claims of UGC/AICTE approval; payment is routed to a personal or consultancy account rather than the college's official account.",
+      "Stage 5 - Disappearance or refund loop: the office closes, numbers go dead, or the family is told the seat failed and a refund will come after counselling, while the agents keep demanding balance payments or new 'documentation' fees."
+    ],
+    "preventive_early_warning_signals": [
+      "A seat is 'guaranteed' without the official counselling process, or the agent claims to have management/NRI quota seats that are not visible in the official allotment system.",
+      "Payment is demanded to a personal account, consultancy or UPI ID instead of the college/university's verified account, often as a 'donation' or 'seat-blocking amount'.",
+      "The admission letter, fee receipt or website cannot be verified by calling the college's official number or checking the official domain; lookalike domains differ by a letter or extension.",
+      "The agent creates secrecy and urgency: 'don't tell anyone', 'seats closing today', 'pay before 5 PM', or refuses a campus visit and official meeting."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares the education-anxiety and small-fee-to-large-fee escalation with #23 Fake Scholarship/Exam-Paper Leak Scam and #22 Fake Internship Certificate/Registration-Fee Scam.",
+      "Uses fake recruiters, fabricated documents and personal-account payments like #25 Fake Recruiter Scam.",
+      "Deploys cloned college websites and impersonated admission staff in the same way as #36 Pharming/DNS Hijacking and #39 Fake Social-Media Profile/Impersonation.",
+      "The 'pay today or lose the seat' urgency mirrors #21 Fake Event/Travel Ticket Resale Scam's scarcity pressure."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Furnished offices, fake promises: how MBBS admission gang duped families",
+        "publisher": "The Times of India (Gurgaon)",
+        "url": "https://timesofindia.indiatimes.com/city/gurgaon/furnished-offices-fake-promises-how-mbbs-admission-gang-duped-families/articleshow/136082113.cms",
+        "supports": "Furnished offices, promises of MBBS seats, about 30 aspirants and ₹4.7 crore cheated."
+      },
+      {
+        "title": "BTech grad arrested for running Rs 100cr NEET admission scam across six states",
+        "publisher": "The Times of India (Lucknow)",
+        "url": "https://timesofindia.indiatimes.com/city/lucknow/btech-grad-arrested-for-running-rs100cr-neet-admission-scam-across-six-states/articleshow/125599372.cms",
+        "supports": "Fake consultancies and cloned college websites used to sell admission seats across multiple states."
+      },
+      {
+        "title": "UGC issues advisory on fake universities, asks students to check list before taking admission",
+        "publisher": "The Times of India (Education)",
+        "url": "https://timesofindia.indiatimes.com/education/news/ugc-issues-advisory-on-fake-universities-asks-students-to-check-list-before-taking-admission/articleshow/135959583.cms",
+        "supports": "Official UGC advisory directing students to verify universities and admission claims before paying."
+      },
+      {
+        "title": "University Grants Commission",
+        "publisher": "UGC",
+        "url": "https://www.ugc.gov.in/",
+        "supports": "Official source for the list of fake universities and recognised institutions."
+      }
+    ]
+  },
+  {
+    "scam_id": 25,
+    "scam_name": "Fake Recruiter / Fake Placement Scam",
+    "victim_reporting_phrasing": [
+      "A woman contacted me on WhatsApp saying she was an HR executive from Genpact and my profile was shortlisted.",
+      "They conducted interviews on video call, sent an offer letter on company letterhead and even gave an office address.",
+      "They asked for ₹3.20 lakh as a backdoor placement fee, promising that my salary would start in two weeks.",
+      "After joining there was no salary, and when I asked they sent a termination letter and stopped replying.",
+      "Offer letter dekh ke genuine laga, email domain bhi company jaisa tha."
+    ],
+    "scammer_keywords_and_triggers": [
+      "HR executive",
+      "profile shortlisted",
+      "work from home",
+      "backdoor placement",
+      "seat confirmation",
+      "offer letter",
+      "joining kit",
+      "training fee",
+      "document verification charge",
+      "salary account",
+      "lookalike company domain",
+      "interview scheduled",
+      "laptop deposit",
+      "guaranteed placement",
+      "refundable placement deposit"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "WhatsApp",
+        "text": "Hi, I am Priyanka from Genpact HR. Your profile is shortlisted for the [role]. Interview is tomorrow on [LINK]. Salary [AMOUNT] per month. Confirm your interest and keep your documents ready."
+      },
+      {
+        "channel": "Email",
+        "text": "From: hr@genpact-careers.[lookalike-domain] Subject: Offer Letter - [role]. Attachment: offer.pdf. Congratulations, your joining date is [date]. Pay the placement processing amount of [AMOUNT] to the account below to activate your employee ID."
+      },
+      {
+        "channel": "Phone call transcript",
+        "text": "Sir, your offer is confirmed, but the company needs a refundable training deposit of [AMOUNT]. Pay today or the seat will go to another candidate. You can claim it back with your first salary."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Lead sourcing: the fraudster builds a fake HR persona on WhatsApp, LinkedIn or a job portal, uses a real company name such as Genpact, Enquero or HCL, and tells the job seeker that their CV has been shortlisted.",
+      "Stage 2 - Sham recruitment: one or more interviews are conducted on video call, a forged offer letter on company letterhead is issued, and a rented office or fake address is provided to make the employer look real.",
+      "Stage 3 - Paid placement: the victim is told to pay ₹2-4 lakh as a backdoor placement fee, training deposit, laptop deposit or document-verification charge, usually to a consultancy or personal account rather than the company's payroll account.",
+      "Stage 4 - Fake onboarding: the victim is given a joining date, employee ID and sometimes a training session, but the salary is delayed with excuses and access is revoked when the victim asks questions.",
+      "Stage 5 - Exit: a termination letter is sent, the HR persona blocks the victim, the office is vacated and the fake domain or phone number stops working."
+    ],
+    "preventive_early_warning_signals": [
+      "Any employer or placement agent asks for money before or after an offer letter, whether called a training fee, backdoor fee, laptop deposit or refundable placement charge.",
+      "The recruiter's email domain is a lookalike of the real company domain, or the offer letter cannot be confirmed by calling the company's official HR number.",
+      "The interview and offer are handled entirely through WhatsApp or a consultancy, with pressure to pay today to hold the seat.",
+      "The salary is routed through a consultancy or the victim is asked to use a personal account, and the office address is a temporary rented space."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares the advance-fee-before-employment mechanic with #22 Fake Internship Certificate/Registration-Fee Scam and the job-offer fee pattern in the existing database.",
+      "Uses fake company domains, forged documents and impersonated HR staff like #39 Fake Social-Media Profile/Impersonation and #24 Fake Coaching/Admission Seat Scam.",
+      "The 'pay today or lose the seat' urgency mirrors #21 Fake Event/Travel Ticket Resale Scam and #24.",
+      "Overlaps with #9 Task-Based Job/Deposit Scam when the fake employer shifts from a placement fee to task-based deposits."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Cyberabad police arrest five for job fraud scheme deceiving job seekers with fake offers from multinational companies",
+        "publisher": "The Hindu",
+        "url": "https://thehindu.com/news/cities/Hyderabad/cyberabad-police-arrest-five-for-job-fraud-scheme-deceiving-job-seekers-with-fake-offers-from-multinational-companies/article70495562.ece",
+        "supports": "Fake HR personas, sham interviews, forged Genpact/Enquero offer letters, fake offices and ₹2-4 lakh 'backdoor placement' fees; one victim paid ₹3.20 lakh."
+      },
+      {
+        "title": "Fake job offer: Student duped of Rs 44,000 in online scam",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/indore/fake-job-offer-student-duped-of-rs-44000-in-online-scam/articleshow/132186707.cms",
+        "supports": "A data-entry job lure followed by staged payment demands during a fake recruitment process."
+      },
+      {
+        "title": "Advisory on Job Scam",
+        "publisher": "Indian Cybercrime Coordination Centre (I4C), MHA",
+        "url": "https://i4c.mha.gov.in/theme/resources/advisories/Advisory_on_Job_Scam_dated_31_May_2024-amended.pdf",
+        "supports": "Official advisory on fake job offers, registration fees and recruitment fraud."
+      },
+      {
+        "title": "An enticing offer and the shocker that followed: Delhi man duped of Rs 11 lakh",
+        "publisher": "The Economic Times",
+        "url": "https://economictimes.indiatimes.com/news/india/an-enticing-offer-and-the-shocker-that-followed-delhi-man-duped-of-rs-11-lakh-heres-what-happened/printarticle/115439359.cms",
+        "supports": "Unsolicited recruitment email, fake university/company correspondence and repeated fee demands."
+      }
+    ]
+  },
+  {
+    "scam_id": 26,
+    "scam_name": "Sextortion / Intimate-Video Blackmail",
+    "victim_reporting_phrasing": [
+      "I got a video call from an unknown number on WhatsApp and the woman on screen started undressing.",
+      "Within minutes they sent a screen recording of the call and threatened to send it to my Facebook friends.",
+      "They demanded ₹50,000, and every time I paid they increased the amount.",
+      "One caller said he was from Crime Branch and I would be arrested if I did not pay.",
+      "Maine dar ke maare paise bhej diye, phir bhi unki demand kam nahi hui."
+    ],
+    "scammer_keywords_and_triggers": [
+      "video call",
+      "naked video",
+      "screen recording",
+      "I will send it to your contacts",
+      "Facebook friends",
+      "Instagram followers",
+      "make it viral",
+      "Crime Branch",
+      "FIR against you",
+      "deletion fee",
+      "pay now",
+      "last warning",
+      "Telegram link",
+      "your family will see",
+      "morphed photo"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "WhatsApp",
+        "text": "I have recorded your video. I will send it to all your Facebook friends and your office. Pay [AMOUNT] within 30 minutes if you want it deleted. Don't block me, I have already saved the files."
+      },
+      {
+        "channel": "Phone call transcript",
+        "text": "This is Crime Branch. A case has been registered against you for obscene content. Pay [AMOUNT] to settle the matter or we will arrest you and inform your family. Stay on the call."
+      },
+      {
+        "channel": "Telegram",
+        "text": "Your video is here [LINK]. We will upload it on porn sites tonight. ₹25,000 now and we delete everything. This is your last chance, don't involve police."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Contact and lure: the fraudster approaches through a dating app, Instagram, Facebook or a random WhatsApp video call, often using a stolen or AI-generated female persona and a scripted intimate conversation.",
+      "Stage 2 - Capture: the call is recorded without consent, or the victim is persuaded to send an intimate image; the fraudster may also harvest the victim's friend list, workplace and family contacts from social media.",
+      "Stage 3 - Threat: the victim is shown the recording or morphed image and told it will be sent to family, employers or posted publicly unless money is paid immediately.",
+      "Stage 4 - Escalating extraction: payments are demanded through UPI, gift cards or crypto; after the first payment the fraudster invents a 'deletion fee', 'server fee' or 'police settlement' and keeps increasing the amount.",
+      "Stage 5 - Re-victimization: the content is never deleted, the victim may be passed to another extortionist, and the demands continue until the victim stops paying and reports the account."
+    ],
+    "preventive_early_warning_signals": [
+      "An unknown person initiates a video call and quickly steers it toward nudity or an intimate conversation.",
+      "Immediately after the call, the person claims to have a recording and demands money to delete it.",
+      "The extortionist demands secrecy, tells the victim not to involve police or family, and sets a short deadline.",
+      "The payment request moves to UPI, gift cards or crypto and the amount rises after the first transfer."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares the threat-and-secrecy model with #40 Morphed-Photo Blackmail and #27 Virtual Kidnapping.",
+      "Uses fake police authority in the same way as #7 Digital-Arrest and Police-Impersonation Scam.",
+      "Relies on stolen or AI-generated persona material like #30 Catfishing/Persona Fabrication and #39 Fake Social-Media Profile/Impersonation.",
+      "The first small payment followed by escalating demands mirrors #21 Fake Ticket Resale and #24 Fake Admission Seat Scam."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Hyderabad sextortion case: Software engineer stripped on video call; duped of Rs 1.7 lakh",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/hyderabad/hyderabad-sextortion-case-software-engineer-stripped-on-video-call-duped-of-rs-1-7-lakh-investigation-on/articleshow/123515298.cms",
+        "supports": "Video-call stripping, recording-based blackmail and repeated payment demands."
+      },
+      {
+        "title": "Three arrested from Mewat in sextortion racket that duped Delhi man of Rs 14 lakh",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/delhi/three-arrested-from-mewat-in-sextortion-racket-that-duped-delhi-man-of-rs-14-lakh/articleshow/121651639.cms",
+        "supports": "Fraudsters posing as Crime Branch officers and using a compromising WhatsApp video call to extort ₹14 lakh."
+      },
+      {
+        "title": "Dating app video call turns into sextortion trap, Bengaluru man loses Rs 2.2 lakh",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/bengaluru/dating-app-video-call-turns-into-sextortion-trap-bengaluru-man-loses-rs-2-2-lakh/articleshow/136111536.cms",
+        "supports": "Dating-app contact escalating to a recorded video call and blackmail."
+      },
+      {
+        "title": "Cybersurakshini - Cyber Safety for Women",
+        "publisher": "Indian Cybercrime Coordination Centre (I4C), MHA",
+        "url": "https://i4c.mha.gov.in/cyber-awareness-material/book/Cybersurakshini-english.pdf",
+        "supports": "Official guidance on intimate-image misuse, sextortion and reporting channels."
+      }
+    ]
+  },
+  {
+    "scam_id": 27,
+    "scam_name": "Virtual Kidnapping / Fake Abduction Ransom",
+    "victim_reporting_phrasing": [
+      "I got a call saying my daughter had been kidnapped and I must pay ₹5 lakh immediately.",
+      "A boy was crying on the phone and it sounded exactly like my son.",
+      "They told me not to call the police or talk to anyone, and to keep the call connected.",
+      "They sent a photo of my child with a gun to my WhatsApp and said they would kill him.",
+      "Maine paise bhej diye bina school confirm kiye, baad mein pata chala bachcha class mein tha."
+    ],
+    "scammer_keywords_and_triggers": [
+      "your child is with us",
+      "kidnapped",
+      "ransom",
+      "don't call police",
+      "keep the line open",
+      "AI voice",
+      "crying voice",
+      "photo proof",
+      "last warning",
+      "we will kill him",
+      "come alone",
+      "no police",
+      "pay within one hour",
+      "UPI transfer",
+      "proof of life"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "Phone call transcript",
+        "text": "Listen carefully. Your son is with us. Arrange [AMOUNT] in one hour. Don't call police or we will hurt him. Keep this call connected and don't try to call his phone."
+      },
+      {
+        "channel": "WhatsApp",
+        "text": "Proof attached. If you want him alive, send [AMOUNT] to [PHONE]. No police, no questions. You will get him back after the money is received."
+      },
+      {
+        "channel": "Voice note with AI-cloned child voice",
+        "text": "Mummy, please save me, they are beating me... [crying] ... Pay [AMOUNT] now, they are saying they will cut my hand."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Reconnaissance: the fraudster gathers the child's name, school, daily routine and a sample of the child's voice from social-media posts, school videos or a previous scam call.",
+      "Stage 2 - Shock call: a caller claims the child is kidnapped, plays a crying voice or AI-cloned voice in the background and sends an altered photo or short video as 'proof of life'.",
+      "Stage 3 - Isolation: the victim is told to stay on the call, not to contact the child or police, and to arrange money alone; the fraudster keeps the line busy so the child's real phone appears unreachable.",
+      "Stage 4 - Ransom extraction: money is demanded through UPI, bank transfer or a mule account, often in multiple installments as the 'ransom' or for 'food and transport' of the child.",
+      "Stage 5 - Exit: once the money is sent, the caller hangs up or switches off the number; the victim later discovers the child is safe at school, home or with relatives."
+    ],
+    "preventive_early_warning_signals": [
+      "The caller demands that the victim stay on the line and not verify the child's safety through the school, family or a second phone.",
+      "The 'proof' is a photo, voice note or short video that could be old, edited or AI-generated, and the caller refuses to answer a verification question.",
+      "The ransom is demanded through a personal UPI ID or mule account with a short deadline and threats of violence.",
+      "The child's phone is switched off or unanswered because the scammer is keeping the victim's line engaged and the child is actually safe."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Uses the same fear-and-isolation playbook as #7 Digital-Arrest and Police-Impersonation Scam.",
+      "Shares AI voice cloning and altered-media tactics with #40 Morphed-Photo Blackmail and #26 Sextortion.",
+      "The fake authority/urgency script overlaps with #20 Fake Customer-Care Number Scam and #24 Fake Admission Seat Scam.",
+      "Relies on personal data harvested from social media, a pattern also seen in #30 Catfishing and #39 Fake Social-Media Profile/Impersonation."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Goa Police warn people against 'e-kidnappers'",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/goa/do-not-pay-e-kidnappers-confirm-if-your-child-is-safe-first-warn-police/articleshow/111066635.cms",
+        "supports": "Calls claiming a child is kidnapped or in police custody, followed by ransom demands; police advise confirming the child's safety first."
+      },
+      {
+        "title": "Cybercrooks use AI to pull off fake kidnappings, seek ransom",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/cybercrooks-use-ai-to-pull-off-fake-kidnappings-seek-ransom/articleshow/108508233.cms",
+        "supports": "AI voice cloning of a youth pleading for help and a ₹5 lakh ransom demand."
+      },
+      {
+        "title": "Criminals Using Altered Proof-of-Life Media to Extort Victims in Virtual Kidnapping for Ransom Scams",
+        "publisher": "FBI",
+        "url": "https://www.fbi.gov/investigate/cyber/alerts/2025/criminals-using-altered-proof-of-life-media-to-extort-victims-in-virtual-kidnapping-for-ransom-scams",
+        "supports": "Text-message-based virtual kidnapping, altered proof-of-life media and ransom demands."
+      },
+      {
+        "title": "Beware of Virtual Kidnapping Ransom Scam",
+        "publisher": "NIH Office of Research Services",
+        "url": "https://ors.od.nih.gov/News/Pages/Beware-of-Virtual-Kidnapping-Ransom-Scam.aspx",
+        "supports": "Pattern of calls claiming a family member is held captive, with demands for immediate payment."
+      }
+    ]
+  },
+  {
+    "scam_id": 28,
+    "scam_name": "Fake Charity / Disaster-Relief Donation Scam",
+    "victim_reporting_phrasing": [
+      "I got a WhatsApp forward with a donation link for flood victims and a UPI QR code.",
+      "The page had photos of children and a hospital and said every rupee would be matched.",
+      "I donated ₹5,000, then they added me to a group asking for more for medicines.",
+      "The UPI ID was 'Pmcare@sbi' and I thought it was the Prime Minister's fund.",
+      "Ramzan donation bola tha, baad mein GST ka chakkar mein ₹72,000 nikal liye."
+    ],
+    "scammer_keywords_and_triggers": [
+      "donate now",
+      "flood relief",
+      "cyclone relief",
+      "COVID fund",
+      "PM CARES",
+      "registered NGO",
+      "every rupee matched",
+      "UPI ID",
+      "scan this QR",
+      "80G receipt",
+      "urgent help",
+      "medical fund",
+      "orphan child",
+      "share with 10 friends",
+      "tax benefit"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "WhatsApp",
+        "text": "URGENT: 200 families affected by floods in [state]. Donate [AMOUNT] via UPI [PHONE] or scan [LINK]. Every rupee will be matched by a donor. Share with 10 friends and help us reach the goal."
+      },
+      {
+        "channel": "Fake donation page",
+        "text": "PM CARES Fund - Donate now. Enter your card details and OTP at [LINK] to receive an 80G receipt. Your contribution will be matched 2x for the next one hour."
+      },
+      {
+        "channel": "Phone call transcript",
+        "text": "Sir, we are from an NGO distributing ration for Ramzan. You can donate [AMOUNT] in your name. Also, a GST refund of ₹4 lakh is pending in your name; pay the processing fee and we will release it."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Emotional trigger: the fraudster uses a real disaster, festival or medical emergency, with stolen photos of victims, to create urgency and moral pressure.",
+      "Stage 2 - Fake charitable presence: a cloned NGO website, a lookalike UPI ID such as 'Pmcare@sbi' instead of 'PMCARES@SBI', or a social-media page with fake registration and 80G claims is set up.",
+      "Stage 3 - Donation capture: the victim is asked to scan a QR code, approve a UPI collect request, or enter card and OTP details on a fake donation page; a small 'matching' pledge is used to increase the amount.",
+      "Stage 4 - Escalation: after the first donation the victim is added to a group and asked for more for medicines, transport or 'GST clearance', with fake receipts and beneficiary updates.",
+      "Stage 5 - Disappear: the page or UPI ID is blocked, no receipt or tax certificate arrives, and the money is routed through mule accounts."
+    ],
+    "preventive_early_warning_signals": [
+      "The donation UPI ID differs from the official one by a letter, word or case, or the page asks for card details and OTP instead of a normal UPI payment.",
+      "The appeal creates extreme urgency and asks the donor to share it with a fixed number of friends before verifying the NGO.",
+      "The organisation cannot be matched to a registered NGO, a physical address or an official 80G certificate, and the donation goes to a personal account.",
+      "A charity call shifts into a GST refund, lottery or processing-fee story, which is a separate scam bundled with the donation ask."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares emotional storytelling, stolen images and urgent donation appeals with #29 Crowdfunding Fraud.",
+      "Uses UPI IDs, QR codes and collect requests in the same way as #34 QRishing and #20 Fake Customer-Care Number Scam.",
+      "The lookalike government/UPI identity overlaps with #36 Pharming/DNS Hijacking and #39 Fake Social-Media Profile/Impersonation.",
+      "The 'small payment now, bigger benefit later' structure mirrors #23 Fake Scholarship and #24 Fake Admission Seat Scam."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Bengaluru: Woman duped of ₹72,270 in fake Ramzan charity and GST scam",
+        "publisher": "The Hindu",
+        "url": "https://thehindu.com/news/national/karnataka/bengaluru-woman-duped-of-72270-in-fake-ramzan-charity-and-gst-scam/article71772896.ece",
+        "supports": "WhatsApp charity appeal for Ramzan, collection of 36 people's details, then a fake ₹4 lakh GST refund story and ₹72,270 in UPI transfers."
+      },
+      {
+        "title": "Fake UPI address found registered under 'PM Care Fund', FIR lodged",
+        "publisher": "The Hindu",
+        "url": "https://thehindu.com/news/cities/Delhi/fake-upi-address-found-registered-under-pm-care-fund-fir-lodged/article31201398.ece",
+        "supports": "Lookalike UPI ID 'Pmcare@sbi' versus the official 'PMCARES@SBI' used to collect donations."
+      },
+      {
+        "title": "Man gets link for donation and charity on WhatsApp, loses over Rs 1 lakh after clicking on it",
+        "publisher": "India Today",
+        "url": "https://www.indiatoday.in/technology/news/story/man-gets-link-for-donation-and-charity-on-whatsapp-loses-over-rs-1-lakh-after-clicking-on-it-2688616-2025-03-04",
+        "supports": "WhatsApp charity link leading to a malicious app, fake wallet and ₹1.11 lakh in transfers."
+      }
+    ]
+  },
+  {
+    "scam_id": 29,
+    "scam_name": "Crowdfunding Fraud / Fake Medical Fundraiser",
+    "victim_reporting_phrasing": [
+      "I saw a Ketto campaign for a child's SMA treatment and donated ₹10,000.",
+      "The photos and medical papers looked real, and a doctor friend had shared it.",
+      "Later I found the child had died months ago but the campaign was still collecting money.",
+      "One campaign was raising ₹33 lakh for a surgery that usually costs ₹2 lakh.",
+      "Maine socha seedha hospital ko paisa jayega, lekin platform ne campaigner ko de diya."
+    ],
+    "scammer_keywords_and_triggers": [
+      "medical fundraiser",
+      "Ketto",
+      "Milaap",
+      "Impact Guru",
+      "save my child",
+      "rare disease",
+      "hospital bill",
+      "matching donation",
+      "anonymous donor",
+      "80G receipt",
+      "urgent surgery",
+      "every minute counts",
+      "share please",
+      "direct transfer to avoid fees",
+      "doctor's letter attached"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "WhatsApp",
+        "text": "My 2-year-old is fighting SMA. We need [AMOUNT] for the injection. Please donate at [LINK]. Every minute counts. Hospital papers and doctor's letter are attached. Share with your friends."
+      },
+      {
+        "channel": "Campaign page",
+        "text": "Help [name] fight cancer. Goal [AMOUNT]. ₹X raised. An anonymous donor will match your donation 2x for the next 24 hours. Donate via UPI [PHONE] or the button below."
+      },
+      {
+        "channel": "Email/DM after donation",
+        "text": "Thank you for donating. The hospital now needs [AMOUNT] more for ICU. Please transfer directly to this account to avoid platform fees and delays. We will send the bill later."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Story sourcing: the fraudster steals a patient's photos, medical reports and emotional story from social media, hospitals or earlier campaigns, or invents a rare-disease case.",
+      "Stage 2 - Platform credibility: the campaign is hosted on a real crowdfunding platform with weak verification, or on a cloned site, and is promoted through doctors, influencers and WhatsApp groups to borrow trust.",
+      "Stage 3 - Donation capture: donors pay through the platform, a UPI ID or a QR code; fake 'anonymous donors' and matching pledges are used to inflate the target and encourage larger donations.",
+      "Stage 4 - Off-platform escalation: donors are told the platform charges fees or the hospital needs money urgently, and are pushed to transfer directly to a personal or campaigner account with fake bills.",
+      "Stage 5 - Exit: the patient is discharged or dead, the campaign continues or is deleted, the funds are withdrawn and the donors have no verifiable hospital receipt."
+    ],
+    "preventive_early_warning_signals": [
+      "The patient, hospital or doctor cannot be independently reached to confirm the case, and the campaign refuses to share a hospital billing desk contact.",
+      "The fundraiser asks for a direct transfer to a personal account or UPI ID 'to avoid platform fees', instead of the platform's verified payment flow.",
+      "The goal is far above the standard cost of the procedure, or the campaign continues to collect after the patient's death or discharge.",
+      "Large anonymous donations and matching pledges appear to inflate the total, and no updated hospital bills or utilisation certificate is provided."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares stolen patient imagery, emotional pressure and donation capture with #28 Fake Charity/Disaster-Relief Donation Scam.",
+      "Uses QR codes, UPI IDs and direct-transfer requests like #34 QRishing and #20 Fake Customer-Care Number Scam.",
+      "The fake medical documents and doctor endorsements overlap with #24 Fake Admission Seat Scam's forged paperwork.",
+      "Relies on impersonated patients, doctors or influencers in the same way as #30 Catfishing and #39 Fake Social-Media Profile/Impersonation."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Beneficiary dead but crowdfunding continues",
+        "publisher": "Pune Mirror",
+        "url": "https://www.punemirror.com/city/crime/beneficiary-dead-but-crowdfunding-continues",
+        "supports": "Campaigns on Ketto, Milaap and Impact Guru continued collecting money in the name of a deceased child; police suspected several crores."
+      },
+      {
+        "title": "Think before pledging your money to crowdfunding websites",
+        "publisher": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/cities/mumbai-news/think-before-pledging-your-money-to-crowdfunding-websites-101661367818448.html",
+        "supports": "Doctor-led exposure of campaigns raising ₹33 lakh for a ₹2 lakh surgery, patients already discharged, and anonymous donations used to inflate totals."
+      },
+      {
+        "title": "Ketto and Milaap statements on crowdfunding scam",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/india/ketto-and-milaap-statements-on-crowdfunding-scam/articleshow/93884704.cms",
+        "supports": "Platform responses after campaigns were flagged and removed for discrepancies."
+      },
+      {
+        "title": "Fake fundraising campaigns tarnish growing crowdfunding concept in India",
+        "publisher": "The News Minute",
+        "url": "https://www.thenewsminute.com/telangana/fake-fundraising-campaigns-tarnish-growing-crowdfunding-concept-india-153349",
+        "supports": "Reported fake medical fundraisers and platform verification gaps."
+      }
+    ]
+  },
+  {
+    "scam_id": 30,
+    "scam_name": "Catfishing / Fabricated Persona Romance Scam",
+    "victim_reporting_phrasing": [
+      "I matched with Monisha on Tinder and we started talking on WhatsApp every night.",
+      "She said she was a doctor in Chennai and needed money for her mother's hospital treatment.",
+      "The photos looked real, and she even sent voice notes and short video calls.",
+      "I sent ₹27 lakh over eight months before I found out the profile was run by a man.",
+      "Shaadi profile pe 'Kinjal Patel' likha tha, do saal tak trust kiya."
+    ],
+    "scammer_keywords_and_triggers": [
+      "dating app match",
+      "marriage proposal",
+      "doctor",
+      "army officer",
+      "NRI",
+      "sick mother",
+      "hospital emergency",
+      "customs clearance",
+      "visa fee",
+      "gift from abroad",
+      "video call",
+      "voice note",
+      "send money",
+      "I love you",
+      "trust me"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "Dating app / WhatsApp",
+        "text": "Hi, I am Monisha, a doctor in Chennai. I feel a real connection with you. My mother is in ICU and I need [AMOUNT] for her treatment until my salary clears. I will return it next week."
+      },
+      {
+        "channel": "WhatsApp",
+        "text": "The hospital is asking for [AMOUNT] today. Please transfer to my friend's account [PHONE], I don't have access to my own account right now. I will explain everything when we meet."
+      },
+      {
+        "channel": "Email/DM",
+        "text": "I am an army officer posted in [location]. I need [AMOUNT] for emergency leave and customs clearance for a gift. I will come to India and marry you next month, I promise."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Persona creation: the fraudster builds an attractive, credible identity using stolen or AI-generated photos, a fake profession such as doctor, army officer or NRI, and a backstory tailored to the victim's profile.",
+      "Stage 2 - Grooming: daily conversation on WhatsApp, voice notes and short video calls create emotional dependency, future promises and a sense of exclusivity; the victim is encouraged to keep the relationship private.",
+      "Stage 3 - First crisis: a hospital emergency, customs fee, visa problem or business loss is introduced, and a small, urgent amount is requested with a promise of repayment.",
+      "Stage 4 - Escalation: the emergencies repeat, the fraudster introduces fake family members or doctors, sends forged documents, and asks for larger amounts to a friend's or relative's account.",
+      "Stage 5 - Exit: the victim is blocked or the persona is exposed, often after the victim asks to meet in person; the money has already moved through mule accounts."
+    ],
+    "preventive_early_warning_signals": [
+      "The person refuses a live video call, an in-person meeting or any independent verification of their profession and workplace.",
+      "A financial emergency appears early in the relationship, especially before the first meeting, and the money is requested to a third party's account.",
+      "The story keeps changing, the photos look too polished or are reused, and the person asks the victim to keep the relationship secret from family.",
+      "The victim is encouraged to send money for hospital, customs, visa or travel costs with a promise of repayment that never comes."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Uses fabricated identities, stolen photos and emotional grooming like #39 Fake Social-Media Profile/Impersonation and #26 Sextortion.",
+      "The fake emergency donation story overlaps with #28 Fake Charity and #29 Crowdfunding Fraud.",
+      "The fake professional persona overlaps with #25 Fake Recruiter and #24 Fake Admission Seat Scam.",
+      "The request to send money to a third party mirrors #20 Fake Customer-Care Number Scam and #21 Fake Ticket Resale."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Two arrested for cheating man of ₹27 lakh through dating app",
+        "publisher": "The Hindu",
+        "url": "https://www.thehindu.com/news/cities/chennai/two-arrested-for-cheating-man-of-27-lakh-through-dating-app/article71693274.ece",
+        "supports": "Tinder profile 'Monisha', WhatsApp conversations and ₹27 lakh extracted under various pretexts."
+      },
+      {
+        "title": "Online romance trap in Lucknow: Man duped of Rs 1.92 crore by 'woman' who turned out to be a man",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/lucknow/online-romance-trap-in-lucknow-man-duped-of-rs-1-92-crore-by-woman-who-turned-out-to-be-a-man/articleshow/126520060.cms",
+        "supports": "Long-running WhatsApp romance and a ₹1.92 crore loss."
+      },
+      {
+        "title": "Gujarat man poses as 'dream bride', dupes 10 friends",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/catfishing-scam-gujarat-man-dupes-10-pals-of-lakhs-posing-as-their-dream-bride-victim-spots-beneficiary-as-accuseds-father/articleshow/125996393.cms",
+        "supports": "Fake bride persona 'Kinjal Patel', multiple victims and lakhs collected over years."
+      },
+      {
+        "title": "Two arrested for posing as women and cheating man of Rs 4.5 lakh with marriage promise",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/noida/two-arrested-for-posing-as-women-and-cheating-man-of-rs-4-5-lakh-with-marriage-promise/articleshow/122305538.cms",
+        "supports": "Fake profiles on Facebook, Instagram and WhatsApp used to befriend and extract money."
+      }
+    ]
+  },
+  {
+    "scam_id": 31,
+    "scam_name": "Fake App-Store Listing / Malicious APK Scam",
+    "victim_reporting_phrasing": [
+      "I downloaded an SBI Card update APK sent on WhatsApp and installed it.",
+      "The app looked exactly like my bank app and asked for my card number and PIN.",
+      "Within minutes my phone was controlled remotely and ₹6.97 lakh was debited.",
+      "I searched for the app on Google Play but the listing had a similar name and logo.",
+      "Bank ka app samajh ke install kiya, permission di, phir phone hang hone laga."
+    ],
+    "scammer_keywords_and_triggers": [
+      "APK update",
+      "bank app",
+      "KYC completion",
+      "credit card limit increase",
+      "customer support app",
+      "install from unknown sources",
+      "accessibility permission",
+      "screen sharing",
+      "OTP",
+      "SBI",
+      "HDFC",
+      "Kotak",
+      "e-challan",
+      "official app download",
+      "instant loan"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "WhatsApp",
+        "text": "Dear customer, your SBI Card is blocked. Install this update APK [LINK] to complete KYC and restore your limit. Do not share the OTP with anyone. Our executive will call you after installation."
+      },
+      {
+        "channel": "SMS",
+        "text": "Your electricity bill of [AMOUNT] is unpaid. Download the official app [LINK] and pay today to avoid disconnection. Installation takes 2 minutes."
+      },
+      {
+        "channel": "Fake app-store page",
+        "text": "SBI Card Secure v2.1 - Download now. 4.8 stars. Requires SMS, accessibility and overlay permissions. Install from [LINK]. Official bank partner."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Lure: the fraudster sends a message about a blocked card, KYC update, unpaid bill, e-challan, loan approval or government scheme, and provides a link that looks like a bank or app-store page.",
+      "Stage 2 - Delivery: the victim is pushed to download an APK from WhatsApp, SMS, Telegram or a third-party site, bypassing the official Google Play or Apple App Store review.",
+      "Stage 3 - Permission capture: the app requests SMS, notification, accessibility, overlay or device-admin permissions that let it read OTPs, draw over other apps and control the screen.",
+      "Stage 4 - Credential and OTP theft: a fake login screen captures card numbers, PINs and passwords, while the malware intercepts SMS OTPs or records the screen during banking.",
+      "Stage 5 - Drain: the fraudster transfers money, makes card purchases, opens loan apps in the victim's name or locks the device; the app may uninstall itself or hide its icon."
+    ],
+    "preventive_early_warning_signals": [
+      "A bank, government or utility app is offered as an APK link in WhatsApp, SMS or Telegram instead of the official app store.",
+      "The app asks for accessibility, device-admin, overlay or SMS permissions that a banking app does not need.",
+      "The message creates urgency about a blocked card, KYC deadline, unpaid bill or e-challan and asks the victim to install immediately.",
+      "The app's developer name, download count or reviews do not match the real bank, or the listing appeared through a sponsored link rather than a direct search."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares APK delivery, screen sharing and permission abuse with #20 Fake Customer-Care Number Scam.",
+      "Uses fake login pages and credential capture like #32 Browser-in-the-Browser and #35 Clone Phishing.",
+      "The fake app-store listing overlaps with #33 Fake CAPTCHA/ClickFix, which also delivers malware through a trusted-looking prompt.",
+      "The OTP interception and account takeover mechanics overlap with #38 WhatsApp Account Takeover and #34 QRishing."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Fake bank app, fake SIM: How a click on 'download file' on WhatsApp lured Delhi CA into losing ₹75,000",
+        "publisher": "Hindustan Times",
+        "url": "https://www.hindustantimes.com/india-news/fake-bank-app-fake-sim-how-a-click-on-download-file-on-whatsapp-lured-delhi-ca-into-losing-rs-75000-101770784211954.html",
+        "supports": "Fake Kotak Mahindra Bank APK sent on WhatsApp, credit-limit lure, full phone access and ₹75,694 in transactions."
+      },
+      {
+        "title": "57-year-old downloads fake banking app, loses 7 lakh",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/ahmedabad/57-year-old-downloads-fake-banking-app-loses-7-lakh/articleshow/118742534.cms",
+        "supports": "Fake banking app sent via WhatsApp and ₹6.97 lakh lost."
+      },
+      {
+        "title": "Youth held for creating fake banking APKs linked to Rs 64cr cyber fraud",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/kanpur/youth-held-for-creating-fake-banking-apks-linked-to-rs-64cr-cyber-fraud/articleshow/132590557.cms",
+        "supports": "AI-generated fake banking APKs sold to fraudsters in Jamtara and other regions, linked to a ₹64 crore fraud."
+      },
+      {
+        "title": "Sophisticated RTO/eChallan themed Android Malware Campaign",
+        "publisher": "CERT-In",
+        "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBADV01&CACODE=CICA-2026-3492",
+        "supports": "Malicious 'RTO Challan.apk' campaigns and official guidance not to install APKs from WhatsApp, SMS or random websites."
+      }
+    ]
+  },
+  {
+    "scam_id": 32,
+    "scam_name": "Browser-in-the-Browser (BitB) Phishing",
+    "victim_reporting_phrasing": [
+      "I clicked 'Sign in with Google' on a document-sharing link and a popup opened with the Google login page.",
+      "The address bar in the popup showed accounts.google.com, so I entered my password.",
+      "It was not a real browser window; it was a fake window drawn inside the page.",
+      "The next day my Gmail and Drive were accessed from another location.",
+      "Popup bilkul real lag raha tha, lock icon bhi tha."
+    ],
+    "scammer_keywords_and_triggers": [
+      "sign in with Google",
+      "Microsoft login",
+      "single sign-on",
+      "shared document",
+      "DocuSign",
+      "Adobe Acrobat",
+      "secure file",
+      "popup login",
+      "address bar",
+      "padlock",
+      "iframe",
+      "OAuth consent",
+      "session expired",
+      "verify your account",
+      "view document"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "Email",
+        "text": "You have received a secure document via DocuSign. Sign in with your Microsoft account to view it: [LINK]. This link expires in 24 hours."
+      },
+      {
+        "channel": "Fake popup on a phishing page",
+        "text": "Sign in to continue to [app]. accounts.google.com. Use your Google Account. Email or phone. Forgot password? Next. The window shows a padlock and a URL bar; the page address is [LINK]."
+      },
+      {
+        "channel": "WhatsApp/Slack",
+        "text": "Please review the attached contract before tonight. Click 'Sign in with Google' on the page [LINK] to access it. It's urgent, the client is waiting."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Lure: the victim receives an email, WhatsApp message or calendar invite about a shared document, invoice, e-signature or cloud file that requires login.",
+      "Stage 2 - Landing page: the link opens a real-looking app or document page with a 'Sign in with Google/Microsoft' button, often using the real brand's logo and layout.",
+      "Stage 3 - Fake browser window: clicking the button opens a popup drawn with HTML/CSS that imitates a browser window, including a title bar, padlock and address bar showing the real provider's domain.",
+      "Stage 4 - Credential and MFA capture: the victim types the password and OTP into an iframe controlled by the attacker; the credentials or session cookie are relayed to the real service in real time.",
+      "Stage 5 - Account takeover: the attacker accesses email, cloud storage, social accounts or banking, and may use the hijacked account to phish the victim's contacts."
+    ],
+    "preventive_early_warning_signals": [
+      "A login popup appears from an unsolicited document or invoice link, especially when the victim did not initiate a sign-in.",
+      "The popup cannot be dragged outside the browser tab, its address bar behaves oddly, or the password manager does not recognise the login page.",
+      "The page asks for a password and OTP immediately after a 'shared document' or 'secure file' lure.",
+      "The victim receives an unexpected MFA prompt or login alert shortly after interacting with the page."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares credential harvesting and real-time MFA relay with #35 Clone Phishing and #36 Pharming/DNS Hijacking.",
+      "The fake trusted-brand window overlaps with #31 Fake App-Store Listing and #33 Fake CAPTCHA/ClickFix.",
+      "Account takeover is then used to phish contacts, a pattern also seen in #38 WhatsApp Account Takeover and #39 Fake Social-Media Profile/Impersonation.",
+      "The document/invoice lure mirrors #35 Clone Phishing and business email compromise."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Browser In The Browser (BITB) Attack",
+        "publisher": "mrd0x",
+        "url": "https://mrd0x.com/browser-in-the-browser-phishing-attack/",
+        "supports": "Original technical explanation of drawing a fake browser window with HTML/CSS and an iframe to spoof a legitimate domain."
+      },
+      {
+        "title": "What is a browser-in-the-browser (BitB) attack?",
+        "publisher": "Kaspersky",
+        "url": "https://www.kaspersky.com/blog/browser-in-the-browser-attack/44163",
+        "supports": "How BitB imitates Google, Microsoft and Facebook login windows and why the URL bar cannot be trusted in the popup."
+      },
+      {
+        "title": "Browser-in-the-browser phishing campaign chains DocuSign, Adobe and Microsoft trust",
+        "publisher": "Barracuda",
+        "url": "https://blog.barracuda.com/2026/09/08/browser-in-the-browser-phishing-docusign-adobe-microsoft",
+        "supports": "Real-world campaign using DocuSign and Adobe themes to deliver BitB credential harvesting."
+      },
+      {
+        "title": "This browser-in-the-browser attack is perfect for phishing",
+        "publisher": "The Register",
+        "url": "https://www.theregister.com/security/2022/03/18/this-browser-in-the-browser-attack-is-perfect-for-phishing/1095140",
+        "supports": "Independent coverage of the technique and its near-indistinguishable fake login windows."
+      }
+    ]
+  },
+  {
+    "scam_id": 33,
+    "scam_name": "Fake CAPTCHA / ClickFix Malware Scam",
+    "victim_reporting_phrasing": [
+      "A website said I was not a robot and asked me to press Win+R, then Ctrl+V, then Enter.",
+      "I thought it was a normal verification step, so I did it.",
+      "A PowerShell window flashed and then closed.",
+      "Later my browser had a new extension and my crypto wallet was empty.",
+      "Captcha ke naam pe command paste kar di, kuch samajh nahi aaya."
+    ],
+    "scammer_keywords_and_triggers": [
+      "verify you are human",
+      "I'm not a robot",
+      "press Win+R",
+      "Ctrl+V",
+      "press Enter",
+      "paste this command",
+      "PowerShell",
+      "Terminal",
+      "fix browser error",
+      "Cloudflare Turnstile",
+      "browser update",
+      "video codec missing",
+      "copy and paste",
+      "Run dialog",
+      "security check"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "Fake CAPTCHA web page",
+        "text": "Verification required on [LINK]. To confirm you are human: 1) Press Win+R 2) Press Ctrl+V 3) Press Enter. Do not close this page. The verification will complete automatically."
+      },
+      {
+        "channel": "Fake error popup",
+        "text": "Your browser is out of date. Copy this command from [LINK] and run it in Terminal to install the security update: [command]. This fix is required to play the video."
+      },
+      {
+        "channel": "Email/chat",
+        "text": "The video won't play because the codec is missing. Run the fix at [LINK] and paste the command in PowerShell. It only takes 10 seconds."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Lure: the victim lands on a fake CAPTCHA, fake browser error, missing codec page or crypto-price site that claims a human verification or security update is required.",
+      "Stage 2 - Instruction: the page displays step-by-step instructions to open the Windows Run dialog or Terminal and paste a command that has already been placed on the clipboard.",
+      "Stage 3 - Execution: the command downloads a PowerShell or shell script, removes the Mark-of-the-Web, and installs an infostealer, RAT, browser extension or remote-access tool.",
+      "Stage 4 - Persistence: scheduled tasks, browser extensions or startup entries keep the malware running and allow the attacker to reconnect.",
+      "Stage 5 - Exfiltration: browser cookies, passwords, crypto wallets, screenshots and session tokens are stolen and used for account takeover or resale."
+    ],
+    "preventive_early_warning_signals": [
+      "A CAPTCHA or verification page asks the user to press Win+R, open Terminal or paste a command, which no real CAPTCHA requires.",
+      "The clipboard already contains a command that the page tells the user to paste, or the page insists on a precise sequence of key presses.",
+      "The prompt appears after a fake browser error, missing codec, Cloudflare check or crypto-price search, creating a false sense of technical necessity.",
+      "A new browser extension, scheduled task or security warning appears shortly after the interaction."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Delivers malware through a trusted-looking prompt in the same way as #31 Fake App-Store Listing/Malicious APK.",
+      "Shares fake browser/security UI and credential theft with #32 Browser-in-the-Browser.",
+      "The fake error and urgent fix overlap with #20 Fake Customer-Care Number Scam and #35 Clone Phishing.",
+      "The infostealer payload can enable #38 WhatsApp Account Takeover and #39 Fake Social-Media Profile/Impersonation by stealing session cookies."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "ClickFix campaign targets crypto users with AI coding agent",
+        "publisher": "Microsoft Security Blog",
+        "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent",
+        "supports": "Fake CAPTCHA, Win+R/Ctrl+V/Enter steps, PowerShell execution and browser-extension implant."
+      },
+      {
+        "title": "Copy, Paste, Compromised: How ClickFix Attacks Work and How CrowdStrike Stops Them",
+        "publisher": "CrowdStrike",
+        "url": "https://www.crowdstrike.com/en-us/blog/how-clickfix-attacks-work-and-how-to-stop-them/",
+        "supports": "ClickFix mechanics and the 563% increase in fake-CAPTCHA lures in 2025."
+      },
+      {
+        "title": "Ongoing ClickFix Campaign",
+        "publisher": "Cyber Security Agency of Singapore",
+        "url": "https://csa.gov.sg/alerts-and-advisories/alerts/al-2025-068",
+        "supports": "Fake error dialogs and CAPTCHA prompts that trick victims into copying and pasting commands."
+      },
+      {
+        "title": "ClickFix distributing Vidar Stealer via WordPress",
+        "publisher": "Australian Cyber Security Centre",
+        "url": "https://cyber.gov.au/advisory/clickfix-distributing-vidar-stealer-via-wordpress-targeting-australian-infrastructure",
+        "supports": "ClickFix fake-CAPTCHA lures delivering an infostealer."
+      }
+    ]
+  },
+  {
+    "scam_id": 34,
+    "scam_name": "QRishing / Malicious QR Payment Scam",
+    "victim_reporting_phrasing": [
+      "I was selling a mattress online and the buyer sent a QR code to receive payment.",
+      "I scanned it and entered my UPI PIN, but ₹3.97 lakh got debited instead.",
+      "The QR code at the restaurant was pasted over the original one.",
+      "I scanned a QR in a wedding invitation and it opened a fake UPI payment page.",
+      "QR scan kiya, PIN daala, paisa kat gaya — receive karne ke liye tha."
+    ],
+    "scammer_keywords_and_triggers": [
+      "scan QR to receive",
+      "UPI PIN",
+      "payment request",
+      "merchant QR",
+      "collect request",
+      "refund",
+      "parking meter",
+      "menu QR",
+      "wedding invitation",
+      "electricity bill",
+      "enter amount to receive",
+      "money will be credited",
+      "scan and approve",
+      "payment failed",
+      "scan again"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "OLX/WhatsApp",
+        "text": "I am sending a QR code to make the payment. Scan it and enter your UPI PIN to receive [AMOUNT]. It is a collect request, not a debit. I will send the screenshot after payment."
+      },
+      {
+        "channel": "Restaurant table sticker",
+        "text": "Scan to view menu and pay [AMOUNT]. If the page asks for your UPI PIN, enter it to confirm your order. The amount will be adjusted against your bill."
+      },
+      {
+        "channel": "SMS/email",
+        "text": "Your electricity bill of [AMOUNT] is pending. Scan this QR [LINK] to pay immediately or the connection will be cut today. Ignore if already paid."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Placement: a malicious QR code is placed on a parking meter, restaurant menu, donation poster, wedding invitation, electricity bill or online marketplace listing, or sent directly in chat.",
+      "Stage 2 - Cover story: the victim is told the QR is for receiving money, viewing a menu, paying a bill, claiming a refund or joining an event.",
+      "Stage 3 - Redirect: the QR opens a fake UPI page, a collect request or a payment link with the amount pre-filled and the payee name disguised.",
+      "Stage 4 - Authorization: the victim enters the UPI PIN believing it is verification or receipt; the payment is authorized and debited instantly.",
+      "Stage 5 - Exit: the fraudster's account or QR is abandoned, the victim's bank dispute is difficult because the payment was authorized, and the money moves through mule accounts."
+    ],
+    "preventive_early_warning_signals": [
+      "Someone asks the victim to scan a QR code and enter a UPI PIN to receive money; entering a PIN always pays, never receives.",
+      "The QR sticker looks pasted over an original code, or the payee name shown after scanning does not match the merchant.",
+      "The amount and payee are pre-filled and the page rushes the victim to approve before checking.",
+      "A QR from an unsolicited message, invitation or bill leads to a UPI app or a shortened link instead of the expected official page."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares UPI collect and QR payment mechanics with #20 Fake Customer-Care Number Scam, #21 Fake Ticket Resale and #28 Fake Charity.",
+      "Uses a fake payment page or merchant identity like #36 Pharming/DNS Hijacking and #39 Fake Social-Media Profile/Impersonation.",
+      "The 'payment failed, scan again' loop mirrors #21 Fake Ticket Resale and #24 Fake Admission Seat Scam.",
+      "The QR can deliver a malicious app or link, overlapping with #31 Fake App-Store Listing/Malicious APK."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Pune techie lists used mattress online for Rs 15,000, receives QR code, loses Rs 3.97 lakh",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/pune/pune-techie-lists-used-mattress-online-for-rs-15000-receives-qr-code-from-prospective-buyer-scans-it-repeatedly-after-being-told-transactions-failed-and-loses-rs-3-97-lakh/articleshow/136156057.cms",
+        "supports": "QR sent to receive payment, repeated scans after 'failed' messages, and ₹3.97 lakh debited."
+      },
+      {
+        "title": "Pune techie tries to sell laptop online, duped of Rs 40,000",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/pune/techie-tries-to-sell-laptop-online-duped-of-rs-40000/articleshow/80427342.cms",
+        "supports": "Buyer sent a QR code and asked the seller to accept a payment request; ₹40,000 lost."
+      },
+      {
+        "title": "QR code scam: 19-year-old arrested for tampering with merchant codes",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/delhi/qr-code-scam-19-year-old-arrested-for-tampering-with-merchant-codes-rs-1-40-lakh-diverted-from-delhis-shop/amp_articleshow/126135063.cms",
+        "supports": "Tampered merchant QR codes diverting ₹1.40 lakh from a Delhi shop."
+      },
+      {
+        "title": "QR code scam cases rising in India: what is happening, how to stay safe",
+        "publisher": "India Today",
+        "url": "https://www.indiatoday.in/technology/features/story/qr-code-scam-cases-rising-in-india-what-is-happening-how-to-stay-safefeature-2426017-2023-08-24",
+        "supports": "Overview of QR scams where scanning and entering a PIN debits money instead of crediting it."
+      }
+    ]
+  },
+  {
+    "scam_id": 35,
+    "scam_name": "Clone Phishing / Business Email Compromise",
+    "victim_reporting_phrasing": [
+      "I got an email that looked exactly like my supplier's previous invoice, with the same signature and email thread.",
+      "The only change was the bank account number in the attached PDF.",
+      "Our accounts team transferred ₹43 lakh to the new account.",
+      "Later the supplier said they never sent that email or changed their bank details.",
+      "Email thread same tha, sirf bank details badle the."
+    ],
+    "scammer_keywords_and_triggers": [
+      "updated bank details",
+      "revised invoice",
+      "same email thread",
+      "attached invoice",
+      "wire transfer",
+      "NEFT/RTGS",
+      "vendor payment",
+      "director approval",
+      "urgent payment",
+      "spoofed sender",
+      "lookalike domain",
+      "ignore previous mail",
+      "kindly update our account",
+      "payment due today",
+      "confirm the UTR"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "Email",
+        "text": "Dear Sir, please find attached our revised invoice with updated bank details. Kindly ignore the previous account number. Payment of [AMOUNT] is due today. - Accounts, [vendor name]"
+      },
+      {
+        "channel": "Email reply in an existing thread",
+        "text": "This is a follow-up to our earlier mail. Our bank has changed after the audit; remit [AMOUNT] to A/c [number], IFSC [code]. Please confirm once done and share the UTR."
+      },
+      {
+        "channel": "WhatsApp",
+        "text": "Sir, our company account is under audit. Please transfer the [AMOUNT] to this alternate account [PHONE] and share the screenshot. Director has already approved it, no need to call the office."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Reconnaissance: the fraudster reads a compromised or spoofed mailbox, studies real invoices, email signatures, payment cycles and the names of directors or accounts staff.",
+      "Stage 2 - Clone: a real email or thread is copied with the same subject, logo, signature and quoted history, but the sender address is a lookalike domain or a spoofed display name.",
+      "Stage 3 - Payload: a revised invoice, bank-letter PDF or plain-text instruction introduces a new account number and asks the victim to ignore the previous details.",
+      "Stage 4 - Approval bypass: urgency, a fake director email or a 'don't call, I'm in a meeting' line prevents the accounts team from calling the vendor on a known number to verify.",
+      "Stage 5 - Transfer and exit: the money is sent to a mule account, the real vendor denies the change, and the fraudster withdraws or layers the funds before the bank can recall them."
+    ],
+    "preventive_early_warning_signals": [
+      "A vendor's bank details change in the middle of an existing email thread, especially with a PDF invoice and a request to ignore the previous account.",
+      "The sender's domain is a lookalike, the display name and address do not match, or the reply-to address differs from the visible sender.",
+      "The email creates urgency and tells the accounts team not to call the vendor or to bypass the usual approval chain.",
+      "The new account is in a different name or bank, and the request arrives just before a payment deadline or long holiday."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Uses lookalike domains, impersonated executives and forged documents like #39 Fake Social-Media Profile/Impersonation and #25 Fake Recruiter.",
+      "Shares credential phishing and account takeover with #32 Browser-in-the-Browser and #36 Pharming/DNS Hijacking.",
+      "The invoice/payment redirection overlaps with #20 Fake Customer-Care Number Scam and #24 Fake Admission Seat Scam.",
+      "The urgent payment and approval-bypass script mirrors #27 Virtual Kidnapping and #7 Digital-Arrest scams."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Fraudsters dupe firm of Rs 43 lakh by sending cloned email in Pune",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/pune/fraudsters-dupe-firm-of-rs-43l-by-sending-cloned-email/articleshow/88096923.cms",
+        "supports": "Cloned email and changed bank details used to divert ₹43.09 lakh from an agro-processing company."
+      },
+      {
+        "title": "Pune: Pharmacy company cheated of Rs 1.9 crore via phishing attack",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/pune/pharma-company-cheated-of-1-9-crore-via-phishing-attack/articleshow/89535543.cms",
+        "supports": "Lookalike email address, new bank account and a ₹1.9 crore transfer."
+      },
+      {
+        "title": "Identity theft: ONGC falls prey to cyber fraud, loses Rs 197 crore",
+        "publisher": "The Indian Express",
+        "url": "https://indianexpress.com/article/business/companies/identity-theft-ongc-falls-prey-to-cyber-fraud-loses-rs-197-crore",
+        "supports": "Duplicated official email address with minor changes used to convince a client to pay a fraudster."
+      },
+      {
+        "title": "Mail con leaves south Mumbai company's clients Rs 1.7 crore poorer",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/mumbai/mail-con-leaves-south-mumbai-companys-clients-rs-1-7-crore-poorer/articleshow/65508796.cms",
+        "supports": "Email spoofing and impersonation of a publishing house to redirect client payments."
+      }
+    ]
+  },
+  {
+    "scam_id": 36,
+    "scam_name": "Pharming / DNS Hijacking",
+    "victim_reporting_phrasing": [
+      "I typed my bank's website address correctly, but the page looked slightly different.",
+      "I logged in and entered my OTP; later I saw a transaction I never made.",
+      "The Wi-Fi router at home had been hacked and was sending me to a fake bank site.",
+      "The domain name in the address bar was correct, so I did not suspect anything.",
+      "Address bar sahi tha, isliye maine login kar liya."
+    ],
+    "scammer_keywords_and_triggers": [
+      "DNS poisoning",
+      "DNS hijacking",
+      "router compromise",
+      "fake bank login",
+      "correct URL",
+      "HTTPS padlock",
+      "credentials",
+      "OTP",
+      "session hijack",
+      "cached DNS",
+      "hosts file",
+      "rogue DNS server",
+      "site maintenance",
+      "security alert",
+      "account will be blocked"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "Fake bank login page",
+        "text": "Welcome to [bank] Net Banking. Due to scheduled maintenance, please re-enter your user ID, password and OTP at [LINK] to restore access. Your session will expire in 10 minutes."
+      },
+      {
+        "channel": "SMS",
+        "text": "Your [bank] account will be blocked today due to incomplete KYC. Verify at [LINK] to continue using net banking. Do not ignore this message."
+      },
+      {
+        "channel": "Email",
+        "text": "Security alert: an unusual login was detected on your account. Confirm your identity at [LINK] within 30 minutes or your account will be frozen."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Infrastructure compromise: the fraudster poisons a DNS cache, changes the router's DNS settings, hijacks a domain registrar account or compromises a legitimate website's server.",
+      "Stage 2 - Redirection: the victim types the correct bank or service address, but the DNS lookup resolves to an attacker-controlled IP address hosting a lookalike site.",
+      "Stage 3 - Credential capture: the fake site presents a login page, often with a valid HTTPS certificate and copied branding, and asks for user ID, password and OTP.",
+      "Stage 4 - Session hijack: the stolen credentials and OTP are used immediately on the real bank site, or the session cookie is relayed to bypass MFA.",
+      "Stage 5 - Exit: funds are transferred, the DNS record is restored or the fake site is taken down, and the victim sees the genuine site on the next visit."
+    ],
+    "preventive_early_warning_signals": [
+      "The login page asks for extra information such as a full card number, PIN or OTP when the usual flow does not, or shows a maintenance/security warning.",
+      "The browser shows a certificate warning, an unusual issuer, or a domain that is correct but resolves to an unexpected page.",
+      "The home router still uses the default admin password or has had its DNS settings changed without the owner's knowledge.",
+      "The victim receives an OTP or login alert they did not initiate, or is logged out of a banking session unexpectedly."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares credential harvesting and fake login pages with #32 Browser-in-the-Browser and #35 Clone Phishing.",
+      "The rogue network redirection overlaps with #37 Evil-Twin Wi-Fi, which also intercepts traffic through a fake access point.",
+      "The fake bank page and OTP capture mirror #31 Fake App-Store Listing/Malicious APK and #38 WhatsApp Account Takeover.",
+      "The lookalike domain and brand impersonation overlap with #39 Fake Social-Media Profile/Impersonation and #20 Fake Customer-Care Number Scam."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Stay Alert for Pharming Fraud and Protect Your Online Security",
+        "publisher": "Axis Bank",
+        "url": "https://axis.bank.in/fraud-awareness/types-of-scams/stay-alert-for-pharming-fraud-and-protect-your-online-security",
+        "supports": "Bank explainer on DNS spoofing, DNS cache poisoning and pharming redirection to fake banking sites."
+      },
+      {
+        "title": "Explained: What is Pharming online scam and tips to stay safe",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/explained-what-is-pharming-online-scam-and-tips-to-stay-safe/articleshow/113547631.cms",
+        "supports": "Pharming mechanics, malicious code on servers and DNS redirection."
+      },
+      {
+        "title": "What Is Pharming Attack and How To Protect Yourself",
+        "publisher": "Razorpay",
+        "url": "https://razorpay.com/learn/pharming-attack",
+        "supports": "Case example of a bank's DNS records being changed to hijack online operations."
+      },
+      {
+        "title": "Hackers exploiting router vulnerabilities to hack bank accounts through DNS hijacking",
+        "publisher": "The Hacker News",
+        "url": "https://thehackernews.com/2014/02/hackers-exploiting-router.html",
+        "supports": "Router-based DNS hijacking used to intercept online banking traffic."
+      }
+    ]
+  },
+  {
+    "scam_id": 37,
+    "scam_name": "Evil-Twin Wi-Fi / Rogue Hotspot",
+    "victim_reporting_phrasing": [
+      "I connected to free airport Wi-Fi with the same name as the official network.",
+      "It asked me to sign in with my Google account to get internet.",
+      "I entered my email password and OTP.",
+      "Later my social media account was accessed and private photos were stolen.",
+      "Free Wi-Fi ka naam same tha, isliye connect kar liya."
+    ],
+    "scammer_keywords_and_triggers": [
+      "free Wi-Fi",
+      "airport Wi-Fi",
+      "cafe hotspot",
+      "captive portal",
+      "sign in with Google",
+      "SSID",
+      "fake access point",
+      "password",
+      "OTP",
+      "VPN",
+      "network requires authentication",
+      "free internet",
+      "Wi-Fi Pineapple",
+      "connect automatically",
+      "session expired"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "Captive portal",
+        "text": "Welcome to [airport] Free Wi-Fi. Sign in with your Google account to continue. Enter your email and password at [LINK] to accept the terms and get internet access."
+      },
+      {
+        "channel": "Available Wi-Fi list",
+        "text": "Networks detected: Airport_Free_WiFi, Airport_Free_WiFi_5G, Airport_Guest, Free_Airport_WiFi. The strongest open network has no password and asks for a social-media login at [LINK]."
+      },
+      {
+        "channel": "Popup after connection",
+        "text": "Your session has expired. Re-enter your bank credentials at [LINK] to reconnect. This is a secure network and your details are protected."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Rogue access point: the fraudster sets up a portable hotspot or Wi-Fi Pineapple with the same or a very similar SSID as the legitimate airport, cafe or hotel network.",
+      "Stage 2 - Connection: the stronger signal and familiar name cause the victim to connect manually or automatically; existing saved networks may also be impersonated.",
+      "Stage 3 - Captive portal: a fake login page asks for a Google, Microsoft, social-media or bank login, sometimes with an OTP step, to 'activate' the free internet.",
+      "Stage 4 - Credential and traffic capture: the attacker harvests passwords, OTPs, cookies and unencrypted traffic, and may redirect the victim to fake banking or email pages.",
+      "Stage 5 - Account takeover: the stolen credentials are used to access social media, email, cloud storage or banking, and private data may be copied or leaked."
+    ],
+    "preventive_early_warning_signals": [
+      "Two or more Wi-Fi networks share the same or a near-identical name, especially one with a stronger signal and no password.",
+      "The captive portal asks for an email, social-media or bank password and OTP just to provide internet access.",
+      "The connection shows a certificate warning, redirects to an unusual domain, or asks the user to install a profile or app.",
+      "The device auto-connects to an open network the user did not select, or the browser session behaves unexpectedly after connecting."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares network interception and fake login pages with #36 Pharming/DNS Hijacking.",
+      "The fake Google/Microsoft login overlaps with #32 Browser-in-the-Browser and #35 Clone Phishing.",
+      "Stolen credentials are used for account takeover in the same way as #38 WhatsApp Account Takeover and #39 Fake Social-Media Profile/Impersonation.",
+      "The free-internet lure and malicious app install overlap with #31 Fake App-Store Listing/Malicious APK."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Man behind in-flight Evil Twin WiFi attacks gets 7 years in prison",
+        "publisher": "BleepingComputer",
+        "url": "https://bleepingcomputer.com/news/security/man-behind-in-flight-evil-twin-wifi-attacks-gets-7-years-in-prison",
+        "supports": "Rogue access points using legitimate SSIDs on flights and airports, fake phishing pages and stolen credentials/photos."
+      },
+      {
+        "title": "Beware of the Evil Twin Wi-Fi scam",
+        "publisher": "NBC Bay Area",
+        "url": "https://www.nbcbayarea.com/investigations/consumer/beware-of-the-evil-twin-wi-fi-scam/3650190/",
+        "supports": "Rogue Wi-Fi access points that mimic legitimate airport and public networks to steal credentials."
+      },
+      {
+        "title": "How criminals steal data over the air",
+        "publisher": "Kaspersky",
+        "url": "https://kaspersky.co.in/blog/how-criminals-steal-data-over-the-air/6389",
+        "supports": "Rogue Wi-Fi and automatic network connection risks."
+      },
+      {
+        "title": "What Is Evil Twin Phishing?",
+        "publisher": "Okta",
+        "url": "https://www.okta.com/pt-br/identity-101/evil-twin-attack/",
+        "supports": "Definition and mechanics of fake Wi-Fi access points and credential-harvesting portals."
+      }
+    ]
+  },
+  {
+    "scam_id": 38,
+    "scam_name": "WhatsApp Account Takeover",
+    "victim_reporting_phrasing": [
+      "I got a call saying my WhatsApp would be deactivated and I must share the OTP to keep it active.",
+      "I shared the six-digit code and my WhatsApp logged out.",
+      "The hacker messaged my contacts asking for money urgently.",
+      "My uncle sent ₹20,000 thinking it was me.",
+      "OTP share kar diya, phir account hack ho gaya."
+    ],
+    "scammer_keywords_and_triggers": [
+      "WhatsApp verification code",
+      "six-digit OTP",
+      "account deactivation",
+      "re-registration",
+      "read the code to me",
+      "dial this code",
+      "WhatsApp support",
+      "account hacked",
+      "urgent money",
+      "friend in need",
+      "new number",
+      "don't call, message only",
+      "verify your identity",
+      "account will be deleted",
+      "share the code"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "Phone call transcript",
+        "text": "I am from WhatsApp support. Your account will be deleted today. You will receive a six-digit code on this phone; read it to me to verify your identity. Call me back on [PHONE] if the line drops."
+      },
+      {
+        "channel": "WhatsApp from a hijacked account",
+        "text": "Hi, I am stuck at the airport. My wallet was stolen. Can you send [AMOUNT] urgently to [PHONE]? I will return it tomorrow. Don't call, my phone is dead."
+      },
+      {
+        "channel": "SMS",
+        "text": "Your WhatsApp verification code for [PHONE] is [code]. Do not share this code with anyone. If you did not request this, ignore this message."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Pretext: the fraudster calls or messages the victim posing as WhatsApp support, a friend, a courier or a group admin, and claims the account will be deactivated or needs verification.",
+      "Stage 2 - OTP capture: the victim is asked to read out the six-digit WhatsApp code, dial a code, or enter it on a fake verification page; sometimes the attacker triggers the code by attempting a login.",
+      "Stage 3 - Takeover: the attacker registers the victim's number on a new device, completes verification and locks the victim out of the account.",
+      "Stage 4 - Exploitation: the attacker messages the victim's contacts with urgent money requests, spreads phishing links, or steals personal and business information from chats.",
+      "Stage 5 - Lockout and recovery: the victim cannot log in, contacts are already targeted, and account recovery takes time while the fraudster creates new personas."
+    ],
+    "preventive_early_warning_signals": [
+      "Anyone asks for the six-digit WhatsApp verification code, even if they claim to be from WhatsApp support, a bank or a friend.",
+      "A WhatsApp code arrives without the victim initiating a login, or the victim is asked to dial a USSD code to 'receive money' or 'reactivate' the account.",
+      "The account suddenly logs out, the phone number is re-registered, or contacts report strange messages from the victim's number.",
+      "The caller creates urgency, says the account will be deleted today, and tells the victim not to discuss it with anyone."
+    ],
+    "cross_scam_pattern_similarities": [
+      "The stolen account is used to impersonate the victim and request money, exactly like #39 Fake Social-Media Profile/Impersonation.",
+      "OTP capture and account takeover overlap with #31 Fake App-Store Listing/Malicious APK and #36 Pharming/DNS Hijacking.",
+      "The urgent 'friend in need' message mirrors #27 Virtual Kidnapping and #30 Catfishing romance emergencies.",
+      "The fake support caller script overlaps with #20 Fake Customer-Care Number Scam and #7 Digital-Arrest scams."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Watch out: WhatsApp verification code scam hijacks accounts and scams contacts",
+        "publisher": "The Times of India (Pune)",
+        "url": "https://timesofindia.indiatimes.com/city/pune/watch-out-whatsapp-verification-code-scam-hijacks-accounts-and-scams-contacts/articleshow/114293896.cms",
+        "supports": "Verification-code trick, account hijack and contacts sending ₹5,000-₹10,000 believing they were helping a friend."
+      },
+      {
+        "title": "Ex-DGP's WhatsApp a/c hacked, ex-gunman falls for money request",
+        "publisher": "The Times of India (Chandigarh)",
+        "url": "https://timesofindia.indiatimes.com/city/chandigarh/ex-dgps-whatsapp-a/c-hacked-ex-gunman-falls-for-money-request/articleshow/129910538.cms",
+        "supports": "Victim asked to dial a code to receive money; OTP captured and WhatsApp account taken over."
+      },
+      {
+        "title": "Cyber Safety DOs and DON'Ts",
+        "publisher": "Indian Cybercrime Coordination Centre (I4C), MHA",
+        "url": "https://i4c.mha.gov.in/cyber-awareness-material/book/DOs%20Donts%20English.pdf",
+        "supports": "Official guidance never to share an OTP or verification code, including codes received without requesting them."
+      },
+      {
+        "title": "Locked Out of WhatsApp? Stay Alert - It Could Be a Scam",
+        "publisher": "Safer Internet India",
+        "url": "https://www.saferinternetindia.com/locked-out-of-whatsapp-stay-alert-it-could-be-a-scam/",
+        "supports": "Account takeover after sharing the six-digit verification code."
+      }
+    ]
+  },
+  {
+    "scam_id": 39,
+    "scam_name": "Fake Social-Media Profile / Impersonation",
+    "victim_reporting_phrasing": [
+      "Someone created a fake profile with my uncle's name and photo and messaged me for money.",
+      "The account had the same display picture and a similar username with an extra dot.",
+      "He said he was stuck in a meeting and needed ₹20,000 urgently.",
+      "My friend's account was hacked and the imposter asked all his contacts for money.",
+      "Profile dekh ke laga real hai, photo aur bio same thi."
+    ],
+    "scammer_keywords_and_triggers": [
+      "duplicate profile",
+      "same display picture",
+      "new account",
+      "friend request",
+      "urgent money",
+      "I will return tomorrow",
+      "don't call",
+      "similar username",
+      "hacked account",
+      "investment tip",
+      "army officer",
+      "lottery winner",
+      "verification badge",
+      "send screenshot",
+      "family emergency"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "WhatsApp",
+        "text": "Hi beta, this is your uncle. I am in a meeting and can't talk. Please send [AMOUNT] to [PHONE] urgently, I will return it tomorrow. Don't tell anyone at home, I will explain later."
+      },
+      {
+        "channel": "Instagram DM",
+        "text": "Hello, I am [celebrity/officer]. I am selecting 50 fans for a gift. Pay [AMOUNT] processing fee at [LINK] to claim your reward. Verify your identity before the slot closes."
+      },
+      {
+        "channel": "Facebook",
+        "text": "Your friend [name] has created a new account after losing access. Send a friend request at [LINK] and message for an urgent help. This is the only active account now."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Reconnaissance: the fraudster copies photos, bio, family names, workplace and mutual friends from a real profile, or takes over an existing account.",
+      "Stage 2 - Clone: a lookalike profile is created with the same display picture and a username that differs by a dot, extra letter or number.",
+      "Stage 3 - Trust: a friend request or message arrives from a familiar identity, often with a believable reason for the new account or a hacked-account story.",
+      "Stage 4 - Request: the imposter asks for urgent money, gift-card codes, an OTP or an investment, and insists on secrecy or says a call is not possible.",
+      "Stage 5 - Exit: the profile is blocked or deleted, the money is moved through mule accounts, and the real person discovers the impersonation later."
+    ],
+    "preventive_early_warning_signals": [
+      "A friend or relative messages from a new account or a username that differs slightly from the known one.",
+      "The person asks for urgent money, gift cards or an OTP and refuses a voice or video call to verify.",
+      "The request is wrapped in secrecy ('don't tell anyone at home') or a story that explains why the old account is unavailable.",
+      "The profile has few posts, a recent creation date, or photos that can be reverse-searched to another person."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares fake personas and stolen photos with #30 Catfishing/Persona Fabrication and #26 Sextortion.",
+      "The hijacked-account money request overlaps with #38 WhatsApp Account Takeover.",
+      "The fake authority/celebrity persona overlaps with #25 Fake Recruiter and #24 Fake Admission Seat Scam.",
+      "The OTP and credential requests mirror #31 Fake App-Store Listing and #36 Pharming/DNS Hijacking."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Man booked for social media impersonation fraud",
+        "publisher": "Deccan Chronicle",
+        "url": "https://deccanchronicle.com/nation/crime/man-booked-for-social-media-impersonation-fraud-883448",
+        "supports": "Fake profile of an influencer 'Meghana Raghupatruni', romantic manipulation and money extracted for hospital and rent."
+      },
+      {
+        "title": "Bengaluru cyber fraud: Juvenile held for impersonating IPS officer on Facebook",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-cyber-fraud-juvenile-held-for-impersonating-ips-officer-on-facebook-duping-people-of-money/articleshow/133711470.cms",
+        "supports": "Fake IPS officer profile used to dupe people of money."
+      },
+      {
+        "title": "Fake social media ID of Amroha SP linked to cybercriminals in Odisha, Rajasthan",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/city/meerut/fake-social-media-id-of-amroha-sp-linked-to-cybercriminals-in-odisha-rajasthan/articleshow/122075281.cms",
+        "supports": "Fake profile using a senior police officer's photograph to send friend requests and money demands."
+      },
+      {
+        "title": "Can someone create a fake social media profile in your name? FAQs on legal remedies",
+        "publisher": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/legal/news/can-someone-create-a-fake-social-media-profile-in-your-name-faqs-on-legal-remedies/articleshow/136159285.cms",
+        "supports": "Legal remedies and reporting steps for impersonation profiles."
+      }
+    ]
+  },
+  {
+    "scam_id": 40,
+    "scam_name": "Morphed-Photo Blackmail / AI Image Extortion",
+    "victim_reporting_phrasing": [
+      "I got a WhatsApp message with a morphed nude photo of me and a demand for ₹50,000.",
+      "The photo was made from my Instagram pictures using AI.",
+      "They threatened to send it to my family and post it on Facebook.",
+      "I paid once, but they kept asking for more.",
+      "Meri normal photo se morphed image bana di, phir blackmail kiya."
+    ],
+    "scammer_keywords_and_triggers": [
+      "morphed photo",
+      "AI-generated image",
+      "nude picture",
+      "Instagram photos",
+      "screenshot",
+      "send to your family",
+      "post on Facebook",
+      "make it viral",
+      "FIR",
+      "pay now",
+      "delete the photo",
+      "last warning",
+      "I have your contacts",
+      "your life will be ruined",
+      "deletion fee"
+    ],
+    "realistic_incoming_message_samples": [
+      {
+        "channel": "WhatsApp",
+        "text": "I have made a photo of you using your Instagram pictures. Pay [AMOUNT] or I will send it to your family and colleagues. I have your contact list. Don't block me, I will create a new ID."
+      },
+      {
+        "channel": "Instagram DM",
+        "text": "Your morphed photo is ready. ₹25,000 or it goes viral today. Send to [PHONE] and I will delete it. This is your last chance."
+      },
+      {
+        "channel": "Email",
+        "text": "We have compromising images of you. Transfer [AMOUNT] to [PHONE] within 24 hours or we will publish them on porn sites and send them to your employer."
+      }
+    ],
+    "step_by_step_attack_anatomy": [
+      "Stage 1 - Image sourcing: the fraudster downloads public Instagram, Facebook or WhatsApp display pictures, or screenshots from stories and tagged photos.",
+      "Stage 2 - Fabrication: AI or photo-editing tools are used to create a nude or obscene image, sometimes with a fake video, that looks convincing at a glance.",
+      "Stage 3 - Threat: the image is sent to the victim with a demand for money and a threat to share it with family, friends, employers or on social media.",
+      "Stage 4 - Payment extraction: the victim is pushed to pay through UPI, crypto or gift cards; after the first payment the fraudster demands a 'deletion fee', 'server fee' or more money for the next image.",
+      "Stage 5 - Re-victimization: the image is never deleted, the fraudster may share it with other extortionists or create new accounts, and the demands continue until the victim reports and stops paying."
+    ],
+    "preventive_early_warning_signals": [
+      "An unknown account sends a morphed or obscene image and demands money to delete it.",
+      "The extortionist threatens to send the image to family, employers or social media and sets a short deadline.",
+      "The payment demand moves to UPI, crypto or gift cards and increases after the first transfer.",
+      "The account is newly created, uses a stolen profile picture, and refuses a call or any verification."
+    ],
+    "cross_scam_pattern_similarities": [
+      "Shares intimate-image blackmail and escalating payment demands with #26 Sextortion.",
+      "Uses AI-generated or altered media like #27 Virtual Kidnapping and stolen personas like #30 Catfishing.",
+      "The fake account and contact-list threat overlap with #39 Fake Social-Media Profile/Impersonation and #38 WhatsApp Account Takeover.",
+      "The 'pay to delete' loop mirrors #21 Fake Ticket Resale and #24 Fake Admission Seat Scam."
+    ],
+    "real_world_source_references": [
+      {
+        "title": "Man blackmails women with morphed photos",
+        "publisher": "The Hindu (Delhi)",
+        "url": "https://thehindu.com/news/cities/Delhi/man-blackmails-women-with-morphed-photos/article24586432.ece",
+        "supports": "Morphed photos used to blackmail women contacted on social media; accused arrested by the cyber crime unit."
+      },
+      {
+        "title": "Man uses AI to create obscene images of woman, blackmails family to fund wedding expenses",
+        "publisher": "Gujarat Samachar (English)",
+        "url": "https://english.gujaratsamachar.com/news/ahmedabad/man-uses-ai-to-create-obscene-images-of-woman-blackmails-family-to-fund-wedding-expenses-three-held-64741034769",
+        "supports": "AI-generated morphed images of a complainant's daughter and a demand starting at ₹10 lakh, later increased."
+      },
+      {
+        "title": "Case against stalker for harassing woman with morphed photos",
+        "publisher": "The Times of India (Hyderabad)",
+        "url": "https://timesofindia.indiatimes.com/city/hyderabad/case-against-stalker-for-harassing-woman-with-morphed-photos/articleshow/122982465.cms",
+        "supports": "Stalker using morphed photos to blackmail a woman."
+      },
+      {
+        "title": "Man arrested for morphing woman's photos, blackmailing her on Instagram",
+        "publisher": "The Hindu (Chennai)",
+        "url": "https://thehindu.com/news/cities/Chennai/man-arrested-for-morphing-womans-photos-blackmailing-her-on-instagram/article71794865.ece",
+        "supports": "Morphed photos of a woman and her family used for Instagram blackmail."
+      }
+    ]
+  }
+]
